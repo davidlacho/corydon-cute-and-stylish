@@ -528,6 +528,24 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Ram Motorsports Spectacular",
+      "url": "/blog-ram-motorsports-spectacular-winnipeg.html",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "time": "2 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
+      "title": "Ram Motorsports Spectacular",
+      "url": "/blog-ram-motorsports-spectacular-winnipeg.html",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "time": "2 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Candlelight: Vivaldi, then Valentine's Classical Romance",
       "url": "/blog-candlelight-concerts-winnipeg.html",
       "start": "2027-02-12",

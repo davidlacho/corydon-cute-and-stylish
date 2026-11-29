@@ -7,6 +7,106 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-11-29
+
+**Part 1, businesses verified (6, the stalest in the ledger, all previously
+2026-11-11).** Five confirmed open, one left as it was. All six dated today.
+
+- **Starbucks, 946 Corydon Ave**: open. An active Uber Eats storefront names
+  the location "Starbucks (Corydon & Stafford)" at that address. A retail
+  directory carries Monday to Saturday hours, but has no Sunday entry and
+  conflicts with the hours another directory shows for the Tuxedo Park store at
+  2025 Corydon, so no hours were added to any page.
+- **Sushi Ya, 659 Corydon Ave**: open. A live online-ordering storefront carries
+  the address and same-day ordering hours. A reservations site adds lunch and
+  dinner windows but states its own data is user-submitted, so no hours were
+  added.
+- **The Roost, 651 Corydon Ave**: open. theroostwpg.com still resolves and
+  serves a page with no closure notice, and a menu directory carries the
+  651 Corydon address. Two directories disagree on closing time (12.30 a.m.
+  against 2 a.m.), so no hours were added. A user-generated page asking whether
+  the restaurant has closed is a prompt, not a notice, and was not treated as
+  evidence. This one matters: it is named on five pages.
+- **Wako Sushi Café, 875 Corydon Ave**: open, unchanged. Nothing anywhere
+  reports a closure, and two directories carry the address. An online-ordering
+  page reads "Opens Oct 5" with no year, which looks like a stale snapshot
+  rather than a status, so no hours were added.
+- **Capital K Distillery, 3-1680 Dublin Ave**: open. A Rady JCC event listing
+  put a ticketed distillery tour and tasting at the Dublin Avenue address on
+  March 5, 2026, and trade listings still carry the tasting and cocktail rooms
+  there.
+- **The Mighty Kiwi Juice Bar & Eatery, 709 Corydon Ave**: **left as `closed`.**
+  A delivery listing for the Corydon address is still live, but delivery pages
+  outlive storefronts and nothing dated supports a reopening. The entry's
+  `pages` array is empty, so no page on the site names it and nothing was
+  changed. **Owner action if convenient:** if the Corydon shop is in fact
+  trading, the entry should be flipped back to `open`.
+
+**Ledger housekeeping.** The new post names one commercial business, Hargrave
+St. Market, already in the ledger, so this filename was appended to its `pages`.
+Platinum Parking, ParkMobile, ParkWhiz and Ticketmaster are named on the post
+but are a parking operator and ticketing platforms, which the ledger's scope
+does not cover. Backfill sweep: `blog-winnipeg-airport-arrival-guide.html` read
+and moved to "Swept" with no new entries; the only commercial names on it are
+taxi, rideshare and national car-rental brands, all outside ledger scope.
+
+**Part 2, new post.** `blog-ram-motorsports-spectacular-winnipeg.html`, "Monster
+Trucks Winnipeg 2027: February 6 and 7 Tickets". Form: one-day plan, which none
+of the last three posts used (host's notes, explainer, question and answer).
+Every fact comes from the arena's own pages read today: the two event pages for
+February 6 and February 7, the fan guide, the parking page and the transit page.
+Provenance is in `post-sources.md`. The page's own angle is that both shows are
+2 p.m. matinees, so the day is planned forwards from parking rather than
+backwards from a late finish, and the no-re-entry rule decides the order of
+lunch and the pit party.
+
+**What the arena has not published, and so is not on the page.** No pit-party
+opening time, no doors time and no ticket price for these two dates. A 2026
+edition page on the same site carries $15 for kids 12 and under and $25 and up
+otherwise; those are last February's figures and were deliberately left out.
+The title leads with "Monster Trucks Winnipeg" rather than the sponsor name,
+because that is what a visitor types.
+
+**The top of the Events queue was dropped, not skipped.** `princess-proms-winnipeg`
+has now failed to confirm on three runs. The 2026-11-28 note asked this run to
+either confirm the date by phone on 204-949-3999 or drop the entry. The sandbox
+cannot place a call, and the evidence has only got weaker: centennialconcerthall.com's
+home page was read today and lists one event, Young and Strange, with no
+Princess Proms anywhere on it, and the tour's own official pages still carry no
+Winnipeg date. A resale listing naming the hall with no date is not a source.
+The entry has been removed from the Events queue. **Owner action if you want it
+chased:** a call to the hall's box office on 204-949-3999 would settle whether a
+Winnipeg date exists at all.
+
+**Part 2b, events calendar.** 102 entries after this run.
+
+- Added: **two entries for the Ram Motorsports Spectacular**, February 6 and
+  February 7, 2027, both 2 p.m. at Canada Life Centre, both `confirmed` from the
+  arena's own event pages, pointing at the new post.
+- Stale: **Candlelight: Hans Zimmer, then Queen and the Beatles** ended
+  November 28, one day ago. It is a dated night in a series whose later
+  editions (December, January, February and March) are already on the calendar,
+  so there is nothing to roll it over to. It stays until it is more than 30 days
+  past and becomes removable on 2026-12-28.
+- Typical entries inside 60 days were all five rechecked on 2026-11-27 and found
+  unannounced. The nearest of them, Arctic Glacier Winter Park, was rechecked
+  today: theforks.com still announces no 2026-27 season dates and offers only a
+  skating-trail-and-park conditions page. All five stay `typical`.
+- Events queue: **one entry added**, `leaf-after-dark-winnipeg`, confirmed
+  December 9, 2026 to January 21, 2027 at The Leaf from Assiniboine Park's own
+  events listing read today. The existing `assiniboine-park-trolls-winnipeg`
+  entry was corrected rather than duplicated: the same listing confirms TROLLS:
+  Save the Humans runs November 29, 2026 to February 13, 2027 inside the Zoo,
+  with weekend activities to February 7, and **Zoo Lights runs November 29 to
+  January 3**, so that post will cover both dated things when it is written.
+
+**Pages changed.** `blog-ram-motorsports-spectacular-winnipeg.html` (new),
+`articles-data.js`, `articles_data.json`, `blog.html`, `sitemap.xml`,
+`events-data.js`, `events.html`, `llms.txt`, the business ledger, the sweep
+list, `post-ideas.md` and `post-sources.md`.
+
+---
+
 ## 2026-11-28
 
 **Part 1, businesses verified (6, the stalest in the ledger).** Four confirmed

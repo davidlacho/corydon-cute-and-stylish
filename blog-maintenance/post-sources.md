@@ -16,6 +16,66 @@ Newest first.
 
 ---
 
+## blog-ram-motorsports-spectacular-winnipeg.html (published 2026-11-29)
+
+All read 2026-11-29.
+
+- **Dates, times and what is in the show.** The arena's own two event pages,
+  `canadalifecentre.ca/calendar-events/the-ram-motorsports-spectacular/`
+  (February 6, 2027, 2 p.m.) and
+  `canadalifecentre.ca/calendar-events/the-ram-motorsports-spectacular-2/`
+  (February 7, 2027, 2 p.m.). Both carry the 40th Anniversary Tour billing, the
+  seven named trucks (Rockstar, Sheer Insanity, Identity Theft, Mixed Up,
+  Spitfire, Roughneck, Crude Behavior), the head-to-head then freestyle format
+  on a course of junk cars, the freestyle motocross and Radical Jump Contest,
+  the returning mini monster trucks, the free pre-show pit party included with
+  every ticket, monster truck rides at an unstated price, "special pricing for
+  kids 12 and under" with no amounts, and the on-sale of Friday October 9 at
+  10 a.m. through Ticketmaster. The arena's `/events` index confirms both dates
+  and both 2 p.m. starts independently.
+- **Not published anywhere, so not stated on the page:** a pit-party opening
+  time, a doors time, and any ticket price for these two dates. A 2026-edition
+  page on the same site carries $15 for kids 12 and under and $25 and up for
+  everyone else, but that is the February 2026 run, not this one, so those
+  figures were deliberately left out.
+- **Bag rule, gates, prohibited items, re-entry, age rule.**
+  `canadalifecentre.ca/fanguide/`: bags restricted to 4 x 6 x 1.5 inches, no
+  on-site bag check, medical and childcare/diaper bags exempt; X-ray screening
+  at Gate 1 (Portage and Donald), Gate 3 (Graham and Hargrave) and Gate 6
+  (Cityplace Skywalk); no re-entry, with emergency, childcare and medical
+  exceptions decided case by case; hard-sided bottles and air horns prohibited,
+  empty soft-sided bottles allowed; for events other than Jets and Moose games
+  the performer sets the age requirement, confirmed on 204-987-7825 or
+  info@tnse.com.
+- **Parking and drop-off.** `canadalifecentre.ca/plan-your-visit/parking/`:
+  the Platinum Parking partnership with over 1,700 stalls to reserve in
+  advance, booked through ParkMobile or ParkWhiz with no app download; drop-off
+  zones on the Donald Street curb lanes between Portage and Graham, Donald
+  south of Graham, and sections of Portage near Carlton, Hargrave, Donald and
+  Smith, with the Donald west-side curb lane between Portage and Graham
+  reserved for Transit Plus.
+- **Transit.** `canadalifecentre.ca/plan-your-visit/transit-information/` for
+  "up to 58 routes servicing Canada Life Centre", with the caveat that not all
+  run for every event. The BLUE line routing (Southwest Transitway, then
+  Portage) and the 2026 adult fare of $3.45 cash / $3.10 peggo e-cash carry
+  over from the 2026-11-01 and 2026-11-28 runs' Winnipeg Transit checks.
+- **Daylight.** Two sources were needed because the first was wrong.
+  timeanddate.com's Winnipeg February 2027 table rendered an hour off (sunrise
+  8:54, sunset 6:31 p.m.), and sunrise-sunset.org's Winnipeg page states a
+  UTC-5 offset, which Winnipeg does not use in February. A Winnipeg forecast
+  table gives February 6 as sunrise 07:52 and sunset 17:32 with about nine
+  hours forty minutes of light, and The Weather Network has Winnipeg's first
+  6 p.m. sunset of the year on February 23, which is consistent, as is the
+  5.24 p.m. February 2 sunset already on `blog-simple-plan-winnipeg.html`. The
+  page states "near 7.52 a.m." and "around 5.30 p.m." rather than exact times.
+- **Distances from the house** come from the verified table in
+  `AGENT-INSTRUCTIONS.md`: Canada Life Centre 10 min / 3.9 km by road, Corydon
+  Avenue about a 10 minute walk / 700 m south. Nothing was interpolated.
+- **Hargrave St. Market** at 242 Hargrave Street in True North Square is
+  carried over from `blog-hargrave-st-market.html` and its ledger entry.
+
+---
+
 ## blog-simple-plan-winnipeg.html (published 2026-11-28)
 
 - **Date, start time, on-sale and ticket seller:** the Canada Life Centre's own

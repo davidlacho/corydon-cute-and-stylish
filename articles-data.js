@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-ram-motorsports-spectacular-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-11-29",
+    "title": "Monster Trucks Winnipeg 2027: February 6 and 7 Tickets",
+    "image": "https://images.unsplash.com/photo-1617168073088-12c89361e7f1?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A monster truck in mid-air over a dirt course inside an arena, all four wheels off the ground",
+    "description": "The Ram Motorsports Spectacular brings seven monster trucks to Canada Life Centre on February 6 and 7, 2027, both at 2 p.m. Pit party, bags, gates and parking.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>November 29, 2026</span>"
+  },
+  {
     "url": "/blog-simple-plan-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-11-28",
