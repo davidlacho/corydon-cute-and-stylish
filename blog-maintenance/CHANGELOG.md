@@ -130,6 +130,8 @@ sitemap `<lastmod>` bumped. Title and slug unchanged.
   order rule was followed and nothing was reordered, but the two December entries
   are the time-sensitive ones.
 
+**pa11y, WCAG2AA, run against the live pages after the deploy:** blog-wso-m-is-for-music-winnipeg.html, blog.html, events.html, blog-winnipeg-new-music-festival.html, blog-hilary-duff-winnipeg.html, blog-winterruption-winnipeg.html and blog-simple-plan-winnipeg.html. Seven pages checked, seven clean, no errors and nothing to re-test. The GitHub Pages build for this run finished successfully and all three changed pages answer 200 on staywinnipeg.ca.
+
 ## 2026-11-29
 
 **Part 1, businesses verified (6, the stalest in the ledger, all previously
