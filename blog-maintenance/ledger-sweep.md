@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-art-gallery.html
 - blog-winnipeg-best-new-food-spots.html
 - blog-winnipeg-blue-bombers.html
 - blog-winnipeg-bookstores-record-shops.html
@@ -87,6 +86,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-art-gallery.html (2026-11-30, no new entries: the post names the Winnipeg Art Gallery and Qaumajuq, which are institutions, and refers to the gallery's cafe and gift shop without naming either, so there is nothing in ledger scope on it.)
 - blog-winnipeg-airport-arrival-guide.html (2026-11-29, no new entries: the only commercial names on it are taxi, rideshare and national car-rental brands, which are outside ledger scope)
 - blog-winnipeg-48-hour-itinerary.html (2026-11-28, one page appended, no new entries: The Forks Market was already in the ledger, so this filename went on its pages. Everything else the post names is out of ledger scope by the ledger's own convention: The Forks National Historic Site, Assiniboine Park, The Leaf and the Exchange District are parks and districts, and the Canadian Museum for Human Rights, Qaumajuq, the Winnipeg Art Gallery and the St. Boniface Cathedral are institutions. The post names no restaurant, cafe, bar or shop by name.)
 - blog-wine-beer-spirits-near-corydon-airbnb.html (2026-11-27, three added: River & Osborne Liquor Mart at 469 River Ave, Grant Park Liquor Mart at 1120 Grant Ave and Grant Park Shopping Centre, which holds the second. The post names nothing else commercial; the rest is Manitoba liquor-retail rules and the liquormarts.ca pointer.)

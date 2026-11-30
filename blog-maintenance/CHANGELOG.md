@@ -7,6 +7,129 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-11-30
+
+**Part 1, businesses verified (6, the stalest batch, all last checked
+2026-11-11).** No page changes were needed; all six stand as the ledger has them,
+and all six were stamped 2026-11-30.
+
+- **Cibo Waterfront Café**, 339 Waterfront Dr: open. Active OpenTable listing
+  with lunch and dinner service and the same phone number on an AAA listing.
+- **Clay Oven Restaurant**, 1 Portage Ave E: open. Downtown Winnipeg BIZ listing,
+  an active OpenTable page under "Clay Oven Downtown at Shaw Park" and an Uber
+  Eats brand page. Published hours disagree across the listings, which is why
+  the group-dining page quotes none.
+- **Hy's Steakhouse**, One Lombard Place: open. The chain's own location page
+  (hyssteakhouse.com/locations/winnipeg) carries the address, hours and phone,
+  and OpenTable reviews from August 2026 have management replies.
+- **Ichiban Japanese Steakhouse & Sushi Bar**, 189 Carlton St: open. The Lakeview
+  Hotels page for the building lists evening service Wednesday to Sunday and AAA
+  lists the restaurant. One Sluurpy page shows "closed" while asking readers to
+  confirm whether it has shut, which is not evidence either way.
+- **King's Head Pub**, 120 King St: open. It took part in Doors Open Winnipeg on
+  May 30 and 31, 2026 and Songkick lists 2026 shows at the venue.
+- **Chez-Nous (formerly Chaise Café & Lounge)**, 271 Provencher Blvd:
+  **unverified, left unchanged.** Three searches found no listing under the
+  Chez-Nous name; OpenTable and the other directories still carry 271 Provencher
+  as Chaise Cafe, with a private room, banquet service and current reviews. No
+  evidence of a closure, and the rename was sourced on 2026-11-11. The page copy
+  already names both ("if you knew it as Chaise, it is the same address"), so a
+  reader finds the place either way. **Owner action if you want it settled:** a
+  call to 204-504-4012 would confirm which name is on the door.
+
+**Ledger backfill sweep.** `blog-winnipeg-art-gallery.html` swept: no new
+entries. The post names the Winnipeg Art Gallery and Qaumajuq, both institutions,
+and mentions a cafe and gift shop without naming either.
+
+**Part 2, new post.** `blog-wso-m-is-for-music-winnipeg.html`, "WSO M is for
+Music 2027: Jan 9 Family Concert, Ages 6-9". First entry of the Events queue,
+taken as written. The Refresh queue is empty, so the every-third-run refresh rule
+was skipped. Form is **comparison**: the 2 p.m. Saturday family concert set
+against the orchestra's 7:30 p.m. evening concerts the same month, on start time
+against bedtime and January darkness, what a child gets in the room, and who can
+buy a seat. The last three posts were a one-day plan, host's notes and an
+explainer, so comparison was free; it was chosen over question and answer because
+the sibling WSO post of 2026-11-21 is a question and answer and the two would
+have read as the same page.
+
+Everything on the page is the orchestra's own, read today: Saturday January 9,
+2027 at 2 p.m., Centennial Concert Hall, Armand Singh Birk conducting, Shauna
+Johannesen bringing her story to the stage, commissioned by the Vancouver
+Symphony Orchestra, ages 6 to 9 recommended, Sistema as pre-concert activities
+partner and Long and McQuade sponsoring the instrument petting zoo. **No public
+ticket price is published anywhere on wso.ca**, including the booking page, so
+none is quoted and the box office number is given instead; the $23.50 that a
+listing site carries is not the orchestra's figure. **No start time is published
+for the pre-concert activities either**, and the post says so rather than
+guessing. The one fact a visitor will not find framed elsewhere is that the same
+show plays twice on Friday January 8 as school concerts for Grades 1 to 3, at $8
+a student before October 30 and $9 after, with the 10:30 a.m. performance already
+sold out, which is why the Saturday is the only date a visiting family can buy.
+
+Note for anyone reading the diff: "instrument petting zoo" is the orchestra's own
+name for letting children handle a violin or a trumpet. It has nothing to do with
+animals and does not touch the pet rule.
+
+Hero: Unsplash photo-1745328597533-3df3e5db2dec, a full orchestra on a concert
+hall stage seen from the balcony, checked unused across `articles-data.js`,
+`articles_data.json` and `blog.html`, HTTP 200, and viewed before use. Registered
+through the full checklist; `check-blog-listing.py` prints OK at 199 posts.
+
+**Correction: the solar API we have been using is an hour out in winter.**
+`api.sunrise-sunset.org` returned sunset 5:47 p.m. for Winnipeg on 2027-01-09 and
+a solar noon of 1:35 p.m., which is daylight time applied to a January date;
+`api.sunrisesunset.io` repeats it and admits it in the response
+(`utc_offset: -300` for a UTC-6 city in January), and timeanddate.com rendered
+through `WebFetch` agreed with them. Winnipeg's solar noon in early January is
+near 12:35 p.m. CST, so the real sunset is 4:47 p.m., confirmed by computing the
+hour angle directly. Two live pages carried the uncorrected figure and were fixed
+today: `blog-hilary-duff-winnipeg.html` (January 30, 2027, 6:19 p.m. to 5:19
+p.m.) and `blog-winterruption-winnipeg.html` (January 20 and 22, 6:03 and 6:06
+p.m. to 5:03 and 5:06 p.m.). `blog-simple-plan-winnipeg.html` had the right
+February 2 figure typed as "5.24 p.m." and now reads 5:24 p.m. Day lengths are
+unaffected by the offset and were left alone. The method is written up in
+`post-sources.md`: subtract an hour from these APIs for a CST date, or read the
+UTC field and convert.
+
+**Refresh: `blog-winnipeg-new-music-festival.html`.** Triggered by Part 2b step
+3, not by the refresh queue. wnmf.ca now publishes "JAN 28 - FEB 5" for WNMF
+2027, and the post still said only "late January" and described the 2026 run.
+The opening paragraph, the meta and JSON-LD description, the daylight sentence
+and the closing line were updated to the announced window; the description copies
+in `articles-data.js`, `articles_data.json` and `blog.html` were synced and the
+sitemap `<lastmod>` bumped. Title and slug unchanged.
+
+**Part 2b, events calendar.** 104 entries after this run, 103 upcoming.
+
+- Added: **WSO M is for Music**, January 9, 2027, 2 p.m., Centennial Concert
+  Hall, confirmed, pointing at the new post.
+- Confirmed: **Winnipeg New Music Festival** moved from typical January 20 to 28
+  to confirmed **January 28 to February 5, 2027** on the festival's own front
+  page, with the post refreshed to match.
+- Rolled over: **Winnipeg Christmas Market** ended November 29. The market has run
+  under Signatures Shows since 1979 on the last Thursday-to-Sunday of November, so
+  the entry moved to typical **November 25 to 28, 2027**, same venue. The post was
+  not touched.
+- Stale and left: **Candlelight: Hans Zimmer, then Queen and the Beatles**, which
+  ended November 28. Later editions of the series are already on the calendar, so
+  there is nothing to roll it to; it becomes removable on 2026-12-28.
+- Checked and still typical: Arctic Glacier Winter Park (theforks.com lists no
+  opening date for this winter yet). The other typical entries inside 60 days are
+  the river trail, the snow maze and the warming huts, all weather-dependent and
+  none announced.
+- The array was re-sorted by start date, which the script had been warning about.
+- Queue refill: one event added, **Nurse John at the Burton Cummings Theatre,
+  Sunday January 24, 2027 at 7 p.m.**, from the theatre's own events listing. The
+  arena's own listing shows nothing else in the window that is not already
+  covered, and the theatre's December dates are all either covered or inside two
+  weeks.
+- **Note on queue order for the next run:** the Events queue is no longer
+  chronological. `assiniboine-park-trolls-winnipeg` covers Zoo Lights, which has
+  been running since November 29, and `leaf-after-dark-winnipeg` opens December 9,
+  yet both sit below `wso-beethoven-sibelius-winnipeg` (January 23). The fixed
+  order rule was followed and nothing was reordered, but the two December entries
+  are the time-sensitive ones.
+
 ## 2026-11-29
 
 **Part 1, businesses verified (6, the stalest in the ledger, all previously

@@ -16,6 +16,82 @@ Newest first.
 
 ---
 
+## blog-wso-m-is-for-music-winnipeg.html (published 2026-11-30)
+
+Read 2026-11-30 with `WebFetch`. wso.ca loaded without trouble.
+
+- **Date, time, venue, people and age guidance** (wso.ca, the orchestra's own
+  event page at wso.ca/whats-on/ck1-m-is-for-music/, and its what's-on listing):
+  Saturday January 9, 2027 at 2 p.m., Centennial Concert Hall, in the Kids
+  Concerts series. Armand Singh Birk conducts. Shauna Johannesen, described as a
+  writer, actor and director, brings her story to the stage; the character is
+  Sarah T. Murdoch, convinced that M is for Meh. The production was commissioned
+  by the Vancouver Symphony Orchestra. "Recommended for ages 6 to 9, but younger
+  children are welcome too." The page lists no repertoire and no running time.
+  Sistema is named as Pre-concert Activities Partner and Long and McQuade as the
+  Instrument Petting Zoo sponsor, with **no start time given for either**, which
+  is why the post tells readers to ask the box office.
+- **No public ticket price exists on any WSO page.** The event page carries only
+  a Book Tickets link, and the booking page (my.wso.ca/3804/3805) shows the date
+  and time with no figure at any level. A todocanada.ca listing quotes $23.50;
+  that is not the orchestra's own number and is not on the page.
+- **The Friday school performances** (wso.ca/musical-discoveries): the same show
+  plays Friday January 8, 2027 at 10:30 a.m. (sold out) and 1 p.m. at the
+  Manitoba Centennial Concert Hall, 555 Main St, for Grades 1 to 3, at $8 a
+  student if ordered by Friday October 30, 2026 and $9 after, one chaperone free
+  per ten students including the teacher, special needs assistants free,
+  additional chaperones $10.
+- **The next kids concert** (wso.ca/whats-on/ck2-note-neighbours/): Note
+  Neighbours, Saturday April 10, 2027 at 2 p.m., Centennial Concert Hall,
+  "recommended for ages 9 to 12".
+- **Evening alternatives in the same month** (wso.ca what's-on listing): From the
+  Inside Out January 14 to 16, 2027 and Beethoven's Violin Concerto with
+  Sibelius' Symphony No. 1 on January 23 and 24, 2027, all at the same hall.
+- **Box office hours, parkade, clearance and the Main Street bus routes**
+  (FX2, FX3, F8, D16, 43, stops 10629 and 10635) are the Centennial Concert Hall
+  facts already sourced on this site in November 2026 and carried over unchanged.
+- **Daylight:** sunset 4:47 p.m. and 8 h 23 m of light on 2027-01-09. See the
+  timezone note below; the API's own figure was an hour late.
+
+### Solar API daylight-saving error, found 2026-11-30
+
+`api.sunrise-sunset.org` returns Winnipeg winter times **one hour late**: for
+2027-01-09 it gave sunset 5:47 p.m. and a solar noon of 1:35 p.m., which is
+central daylight time applied to a January date. `api.sunrisesunset.io` makes
+the same mistake and states it outright, returning `utc_offset: -300` for a
+January date in a UTC-6 city, and the timeanddate.com page rendered through
+`WebFetch` agreed with them. Winnipeg sits at longitude -97.14, so solar noon in
+early January falls near 12:35 p.m. CST and sunset near 4:47 p.m.; that figure
+was confirmed by computing the hour angle directly. Subtract one hour from what
+these APIs return for a CST date, or read the UTC field and convert.
+
+Two live pages had published the uncorrected figure and were fixed today:
+`blog-hilary-duff-winnipeg.html` (January 30, 2027: 6:19 p.m. corrected to
+5:19 p.m.) and `blog-winterruption-winnipeg.html` (January 20 and 22, 2027:
+6:03 and 6:06 p.m. corrected to 5:03 and 5:06 p.m.). The day lengths those posts
+quote are unaffected by the offset and were left alone.
+`blog-simple-plan-winnipeg.html` had the right figure for February 2 written as
+"5.24 p.m."; the punctuation was fixed. `blog-warming-huts-red-river-trail.html`
+(5:16 p.m. on January 30) and `blog-winnipeg-new-music-festival.html` were
+already correct, and `blog-wso-from-the-inside-out-winnipeg.html` had caught the
+same problem on 2026-11-21 and used the UTC figure.
+
+---
+
+## blog-winnipeg-new-music-festival.html (dates refreshed 2026-11-30)
+
+wnmf.ca, read 2026-11-30: the festival's own front page gives "JAN 28 - FEB 5"
+under "WNMF 2027", with "More info will be available soon" and no venue stated
+for 2027; the box office address on the page is 555 Main Street. The post had
+said only that the festival "falls in late January" and described the 2026 run
+of January 21 to 29, so the opening paragraph, the meta and JSON-LD description
+and the daylight sentence were updated to the announced window, and the calendar
+entry moved from typical January 20 to 28 to confirmed January 28 to February 5.
+Sunsets for the new window: 5:16 p.m. on January 28 and 5:29 p.m. on February 5,
+both CST and both corrected for the API error noted above.
+
+---
+
 ## blog-ram-motorsports-spectacular-winnipeg.html (published 2026-11-29)
 
 All read 2026-11-29.

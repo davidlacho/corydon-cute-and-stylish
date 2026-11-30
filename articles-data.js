@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-wso-m-is-for-music-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-11-30",
+    "title": "WSO M is for Music 2027: Jan 9 Family Concert, Ages 6-9",
+    "image": "https://images.unsplash.com/photo-1745328597533-3df3e5db2dec?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A full symphony orchestra on a concert hall stage seen from the balcony",
+    "description": "The Winnipeg Symphony plays M is for Music at 2 p.m. on Saturday January 9, 2027, Centennial Concert Hall, for ages 6 to 9, with an instrument petting zoo.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>November 30, 2026</span>"
+  },
+  {
     "url": "/blog-ram-motorsports-spectacular-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-11-29",
@@ -469,7 +479,7 @@ const ARTICLES_DATA = [
     "title": "Winnipeg New Music Festival 2027: Dates, Passes, Venues",
     "image": "https://images.unsplash.com/photo-1794318567210-e8c1b4ad3416?q=80&w=1200&auto=format&fit=crop",
     "imageAlt": "Close-up of a cellist's hand drawing a bow across the strings",
-    "description": "The Winnipeg New Music Festival runs in late January: how the WSO programmes the week, how the festival pass works, and which hall each concert sits in.",
+    "description": "The Winnipeg New Music Festival runs January 28 to February 5, 2027: how the WSO programmes the week, how the festival pass works and which hall each concert sits in.",
     "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>October 4, 2026</span>"
   },
   {

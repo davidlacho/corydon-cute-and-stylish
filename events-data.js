@@ -29,14 +29,6 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Winnipeg Christmas Market",
-      "url": "/blog-winnipeg-holiday-markets.html",
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "venue": "RBC Convention Centre",
-      "status": "confirmed"
-    },
-    {
       "title": "Canad Inns Winter Wonderland drive-through lights",
       "url": "/blog-canad-inns-winter-wonderland.html",
       "start": "2026-11-27",
@@ -389,6 +381,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "WSO M is for Music",
+      "url": "/blog-wso-m-is-for-music-winnipeg.html",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "2 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Jets vs Utah",
       "url": "/blog-winnipeg-jets.html",
       "start": "2027-01-09",
@@ -475,14 +476,6 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Winnipeg New Music Festival",
-      "url": "/blog-winnipeg-new-music-festival.html",
-      "start": "2027-01-20",
-      "end": "2027-01-28",
-      "venue": "Centennial Concert Hall",
-      "status": "typical"
-    },
-    {
       "title": "Winnipeg Jets vs New York Rangers",
       "url": "/blog-winnipeg-jets.html",
       "start": "2027-01-21",
@@ -498,6 +491,14 @@ const EVENTS_DATA = [
       "end": "2027-01-24",
       "time": "3 p.m.",
       "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
+      "title": "Winnipeg New Music Festival",
+      "url": "/blog-winnipeg-new-music-festival.html",
+      "start": "2027-01-28",
+      "end": "2027-02-05",
+      "venue": "Centennial Concert Hall",
       "status": "confirmed"
     },
     {
@@ -887,6 +888,14 @@ const EVENTS_DATA = [
       "url": "/blog-winnipeg-holiday-markets.html",
       "start": "2027-11-22",
       "end": "2027-11-22",
+      "status": "typical"
+    },
+    {
+      "title": "Winnipeg Christmas Market",
+      "url": "/blog-winnipeg-holiday-markets.html",
+      "start": "2027-11-25",
+      "end": "2027-11-28",
+      "venue": "RBC Convention Centre",
       "status": "typical"
     }
   ];
