@@ -7,6 +7,133 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-01
+
+**Part 1, businesses verified (6, the stalest batch, all last checked
+2026-11-11).** No page changes were needed; all six stand as the ledger has them,
+and all six were stamped 2026-12-01.
+
+- **Kitchen Sync**, Unit A, 370 Donald St: open. Active Cvent, Eventective,
+  WeddingWire and Bridebook venue listings, a current kitchen-rental listing at
+  the same unit number, and a contact (204-227-4223, sheila@kitchen-sync.ca) that
+  is consistent across them. Capacity and price figures disagree wildly between
+  the directories, which is why the event-venues page quotes neither.
+- **La Brasserie Nonsuch Brewing Co.**, 125 Pacific Ave: open. Active OpenTable
+  listing with current service hours, an AAA listing with the same phone number
+  (204-666-7824), and the brewery's own event-space page for La Brasserie. The
+  listings disagree on whether it opens Sundays and Mondays, so no hours are
+  stated on our pages.
+- **Miss Browns (Hargrave St. Market)**, 242 Hargrave St: **closed, unchanged.**
+  Already recorded as closed with an empty `pages` array, so nothing to correct.
+  A third-party listing still flags the Hargrave location permanently closed. A
+  separate Miss Browns listing at 288 William Ave shows as operating; that is a
+  different address and is not on any of our pages, so no entry was added.
+- **Nucci's Gelati**, 643 Corydon Ave: **unverified, left unchanged.** Directory
+  listings at the address are live and none carries a permanent-closure flag, but
+  nothing dated 2026 confirms it is trading, the shop has no reachable website
+  (nuccisgelati.ca returned 503), and several reviews complain of finding it shut
+  during posted hours. Status left as `open` because there is no evidence of a
+  closure, not because one was ruled out. **Owner action if you want it settled:**
+  a call to 204-475-8765 would confirm it. It is named on four pages, so it is
+  worth knowing.
+- **Park Café (Qualico Family Centre, Assiniboine Park)**, 330 Assiniboine Park
+  Dr: open. Assiniboine Park's own café page gives daily hours of 9 a.m. to
+  4 p.m. and says it closes only on December 25; Travel Manitoba's directory
+  matches.
+- **Peasant Cookery**, 283 Bannatyne Ave: open. An Exchange District BIZ article
+  of March 2026 covers a change of culinary leadership and lists current hours,
+  and the OpenTable listing is active with recent reviews.
+
+**Ledger backfill sweep.** `blog-winnipeg-best-new-food-spots.html` swept. No new
+entries: all nineteen businesses it names were already in the ledger. Seventeen
+of them did not carry this filename in their `pages` array, so it was appended to
+each, which matters because the post is the one that would need correcting if any
+of those 2025 and 2026 openings fails.
+
+**Part 2, new post.** `blog-wso-beethoven-sibelius-winnipeg.html`, "WSO Beethoven
+and Sibelius 2027: Jan 23 and 24 Tickets". First entry of the Events queue, taken
+as written. The Refresh queue is empty, so the every-third-run refresh rule was
+skipped again. Form is **explainer**: continuous prose under two headings, one on
+why the two performances are the same concert on two very different days, one on
+what a seat costs. The last three posts were a comparison, a one-day plan and
+host's notes, so explainer was free; it was chosen over question and answer
+because the WSO post of 2026-11-21 already uses that form and the two would have
+read as one page.
+
+Everything on the page is the orchestra's or the hall's own, read today:
+Saturday January 23, 2027 at 7:30 p.m. and Sunday January 24 at 2 p.m.,
+Centennial Concert Hall at 555 Main Street, BMO Masterworks, Daniel Raiskin
+conducting, Karl Stobbe as soloist and the orchestra's own concertmaster,
+Beethoven's Violin Concerto in D major and Sibelius' Symphony No. 1 with nothing
+else on the bill, and the 200th anniversary of Beethoven's death.
+
+**No ticket price is published for either date**, on the event page or anywhere
+else on wso.ca, so none is quoted; the box office number and hours are given
+instead. The $27 to $92 range a listing site attaches to this concert is a third
+party's figure and was left off, the same call the 2026-11-30 run made about the
+$23.50 attached to M is for Music. What *is* published, and is the most useful
+thing on the page, is the pair of schemes on the orchestra's own season page:
+**WSO Soundcheck sells tickets at $20 to anyone 39 or younger**, and **WSO
+Unlimited is $29 a month with scheme concerts at $5 each**. The same page is the
+source for the series having previously been two, Saturday Classics and the
+Shirley Loewen Sunday Classics.
+
+Daylight is the post's other spine: January 23, 2027 in Winnipeg is sunrise
+8:13 a.m., sunset 5:08 p.m. and eight hours fifty-five minutes of light,
+computed from the solar API and converted to CST. That is what actually separates
+the matinee from the evening, since the playing is identical. No running time or
+end time is stated, because the orchestra publishes none.
+
+Hero: Unsplash photo-1566913485242-694e995731b4, a close-up of a violinist's left
+hand on the fingerboard with the bow across the strings, free Unsplash licence,
+checked unused across `articles-data.js`, `articles_data.json` and `blog.html`,
+HTTP 200, and viewed before use. Two other violin photos were rejected as
+Unsplash+ premium. Registered in `articles-data.js`, `articles_data.json`, the
+`blog.html` noscript grid and `blogPost` JSON-LD, and `sitemap.xml`;
+`update-llms.py` and `check-blog-listing.py` both run, the latter printing `OK`
+at 200 posts. No ledger entries were needed: the post names no restaurant, bar or
+shop, and the hall and the orchestra are institutions.
+
+**Part 2b, events calendar.**
+
+- **Added, 2 entries, both confirmed:** the January 23 and January 24, 2027 WSO
+  performances, one per dated performance, both pointing at the new post.
+- **Stale, 1, left in place:** "Candlelight: Hans Zimmer, then Queen and the
+  Beatles", which ended 2026-11-28, three days ago. It is a single past
+  performance in a series whose later dates (December 17 and 19, January 2, 8 and
+  16) are already separate confirmed entries from the same post, so there is no
+  "next edition" to roll it to. Under the playbook it stays until it is more than
+  30 days past, which is after 2026-12-28; a later run should remove it then.
+- **Typical entries within 60 days, all four checked once, all left typical:**
+  Arctic Glacier Winter Park (theforks.com publishes no opening date and its
+  attraction page 404s), the Nestaweya River Trail skating season and the Warming
+  Huts (nothing published on theforks.com), and the A Maze in Corn snow maze,
+  where cornmaze.ca says only "Opens: mid January 2027", which is not a firm date
+  and already matches the entry's 2027-01-15 start. Nothing was promoted to
+  `confirmed`.
+- **Housekeeping:** `events-data.js` was re-sorted by `start` after the insert;
+  the diff is 18 added lines and nothing else moved.
+- **Events queue refilled, 2 added:**
+  - `royal-mtc-intrepid-winnipeg`, *Intrepid* at Royal MTC, **confirmed January
+    13 to February 6, 2027** on royalmtc.ca's own season page. Theatre is a real
+    gap in the January calendar; there is currently no Royal MTC entry anywhere in
+    the next eight weeks.
+  - `winnipeg-new-music-festival-2027`, a refresh of the existing
+    `blog-winnipeg-new-music-festival.html`. The 2027 dates are **not announced**;
+    the 2026 edition ran January 21, 23, 27 and 29 at the Concert Hall. Queued
+    rather than calendared, because an unannounced festival must not be given a
+    date.
+  Nothing else in the two-to-eight-week window is uncovered. The Burton Cummings
+  Theatre's own listing for December and January holds only events already on the
+  calendar (Choir! Choir! Choir!, Trooper) or already queued (Nurse John); its
+  Sesame Street Live and JP Hoe shows fall inside two weeks and are too near to
+  reach through the queue.
+
+Sitemap `<lastmod>` set to 2026-12-01 for the new post and for `events.html`.
+Provenance for the post is in `post-sources.md`.
+
+---
+
 ## 2026-11-30
 
 **Part 1, businesses verified (6, the stalest batch, all last checked

@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-best-new-food-spots.html
 - blog-winnipeg-blue-bombers.html
 - blog-winnipeg-bookstores-record-shops.html
 - blog-winnipeg-chinatown-guide.html
@@ -86,6 +85,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-best-new-food-spots.html (2026-12-01, no new entries; 17 pages appended. Every business the post names was already in the ledger from an earlier run (Peacock Kitchen & Drinks, Sottobraccio, House of Ma Kitchen + Bar, Dos Pampas Skyline, Shirley's, BabyBaby, Snack Haus, MLYN, Saperavi, Naan Culture, The Green Falafel, Colleen, Skyr, Select Start, SOHO kitchen + wine, Isekai Ramen, Dave and LaVerne's Modern Diner, The Forge Bagel Co., Low Life Barrel House), but seventeen of them did not carry this filename in their pages array, so it was appended. The Forks Market is the only other named place and it is a site, already in the ledger.)
 - blog-winnipeg-art-gallery.html (2026-11-30, no new entries: the post names the Winnipeg Art Gallery and Qaumajuq, which are institutions, and refers to the gallery's cafe and gift shop without naming either, so there is nothing in ledger scope on it.)
 - blog-winnipeg-airport-arrival-guide.html (2026-11-29, no new entries: the only commercial names on it are taxi, rideshare and national car-rental brands, which are outside ledger scope)
 - blog-winnipeg-48-hour-itinerary.html (2026-11-28, one page appended, no new entries: The Forks Market was already in the ledger, so this filename went on its pages. Everything else the post names is out of ledger scope by the ledger's own convention: The Forks National Historic Site, Assiniboine Park, The Leaf and the Exchange District are parks and districts, and the Canadian Museum for Human Rights, Qaumajuq, the Winnipeg Art Gallery and the St. Boniface Cathedral are institutions. The post names no restaurant, cafe, bar or shop by name.)

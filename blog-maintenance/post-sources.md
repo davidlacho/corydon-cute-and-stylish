@@ -16,6 +16,59 @@ Newest first.
 
 ---
 
+## blog-wso-beethoven-sibelius-winnipeg.html (published 2026-12-01)
+
+Read 2026-12-01 with `WebFetch`. wso.ca, centennialconcerthall.com and
+royalmtc.ca all loaded without trouble; unsplash.com photo pages loaded through
+`WebFetch` but not through `curl`, which answered 401.
+
+- **Dates, times, venue, series, conductor, soloist, programme:**
+  wso.ca/whats-on/a3-beethovens-violin-concerto-and-sibelius-symphony-no-1/,
+  the orchestra's own event page. Saturday January 23, 2027 at 7:30 p.m. and
+  Sunday January 24, 2027 at 2:00 p.m.; Centennial Concert Hall; BMO Masterworks
+  series, with the note "Saturday Classics is presented by Curt and Cathy
+  Vossen"; Daniel Raiskin conducting; Karl Stobbe, violin, identified on the page
+  as the orchestra's concertmaster; Beethoven Violin Concerto in D major and
+  Sibelius Symphony No. 1, no opening piece listed; the programme marks 200 years
+  since Beethoven's death.
+- **No ticket price is published for these two dates.** The event page carries a
+  "Book tickets" link and no figures. A todocanada.ca listing quotes $27.00 to
+  $92.00; that is a third party's number, not the orchestra's, and it is not on
+  the page. Same decision as the 2026-11-30 run took on M is for Music.
+- **The two ticket schemes:** wso.ca/your-2026-27-season/, the orchestra's own
+  season page. WSO Unlimited, "Make a monthly payment of $29", eligible concerts
+  "for just $5 each". WSO Soundcheck, "Purchase tickets for $20 if you are 39
+  years old or younger". The same page describes BMO Masterworks as offering
+  "evening or afternoon performances with the same program" and states that the
+  series was "Previously known as Saturday Classics and the Shirley Loewen Sunday
+  Classics", which is where the post's line about the old series names comes from.
+- **Venue address and box office:** centennialconcerthall.com/Online/article/WSO2627.
+  555 Main Street, Winnipeg R3B 1C3. Box office 204-949-3999, open 11:00 a.m. to
+  4:00 p.m. Wednesday through Saturday, and one hour before WSO performances in
+  the Concert Hall lobby.
+- **Transit routes, stop numbers and the parkade clearance** (FX2, FX3, F8, D16,
+  43; stops 10629 and 10635; Lily Street entrance, six feet ten inches) were
+  carried over unchanged from blog-wso-m-is-for-music-winnipeg.html, where they
+  were sourced on 2026-11-30. Not re-verified this run.
+- **Daylight:** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-01-23,
+  returned in UTC and converted to CST (UTC-6, no daylight time in January):
+  sunrise 8:13 a.m., sunset 5:08 p.m., day length 32,099 seconds, which is eight
+  hours fifty-five minutes. January 24 is sunset 5:09 p.m., not stated on the
+  page.
+- **Distance from the house:** the verified table in `AGENT-INSTRUCTIONS.md`
+  (Centennial Concert Hall, 10 min / 4.3 km). Not re-checked.
+- **Hero image:** Unsplash photo-1566913485242-694e995731b4, free Unsplash
+  licence, photographer Joel Timothy, published 2019-08-27. Close-up of a
+  violinist's left hand on the fingerboard with the bow across the strings.
+  Confirmed unused in articles-data.js, articles_data.json and blog.html, HTTP
+  200, and viewed before use. Two earlier violin candidates were rejected as
+  Unsplash+ premium.
+- **Not stated on the page, deliberately:** any ticket price for the two dates,
+  any running time or end time for the concert (the orchestra publishes none),
+  and any claim about how fast either performance sells.
+
+---
+
 ## blog-wso-m-is-for-music-winnipeg.html (published 2026-11-30)
 
 Read 2026-11-30 with `WebFetch`. wso.ca loaded without trouble.

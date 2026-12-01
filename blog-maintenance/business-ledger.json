@@ -618,7 +618,9 @@
     {
       "name": "Isekai Ramen",
       "address": "1039 Cathedral Ave",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
@@ -639,7 +641,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-01"
     },
     {
       "name": "Kum Koon Garden",
@@ -659,7 +661,7 @@
         "blog-winnipeg-new-music-festival.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-01"
     },
     {
       "name": "Lake of the Woods Brewing Company",
@@ -736,7 +738,7 @@
       "address": "242 Hargrave St",
       "pages": [],
       "status": "closed",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-01"
     },
     {
       "name": "Nucci's Gelati",
@@ -748,7 +750,7 @@
         "blog-winnipeg-ice-cream-gelato.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-01"
     },
     {
       "name": "Old Gold Vintage Vinyl",
@@ -775,7 +777,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-01"
     },
     {
       "name": "Parlour Coffee",
@@ -817,7 +819,7 @@
         "blog-winnipeg-jazz-festival.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-01"
     },
     {
       "name": "Pedal Pub Winnipeg",
@@ -2172,112 +2174,144 @@
     {
       "name": "Peacock Kitchen & Drinks",
       "address": "1822 Grant Ave",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Sottobraccio",
       "address": "160 Osborne St",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "House of Ma Kitchen + Bar",
       "address": "110-127 Bannatyne Ave",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Dos Pampas Skyline",
       "address": "83 Garry St (30th floor, Fort Garry Place)",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Shirley's",
       "address": "135 Osborne St",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "BabyBaby",
       "address": "137 Osborne St",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Snack Häus",
       "address": "398 Daly St N (inside Low Life Barrel House)",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "MLYN Ukrainian Restaurant",
       "address": "Unit 1, 709 Corydon Ave",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Naan Culture",
       "address": "20-1700 Corydon Ave",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "The Green Falafel",
       "address": "Unit B, 1833 Grant Ave",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Colleen",
       "address": "The Forks Market, 1 Forks Market Rd",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Skyr",
       "address": "The Forks Market, 1 Forks Market Rd",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Select Start",
       "address": "110 Market Ave (2nd floor)",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "SOHO kitchen + wine",
       "address": "Unit A, 100 King St",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "Dave and LaVerne's Modern Diner",
       "address": "15 Lakewood Blvd",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },
     {
       "name": "The Forge Bagel Co.",
       "address": "692 St. Anne's Rd",
-      "pages": [],
+      "pages": [
+        "blog-winnipeg-best-new-food-spots.html"
+      ],
       "status": "open",
       "last_verified": "2026-11-25"
     },

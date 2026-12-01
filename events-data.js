@@ -485,6 +485,24 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "WSO: Beethoven's Violin Concerto and Sibelius' Symphony No. 1",
+      "url": "/blog-wso-beethoven-sibelius-winnipeg.html",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "7:30 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
+      "title": "WSO: Beethoven's Violin Concerto and Sibelius' Symphony No. 1",
+      "url": "/blog-wso-beethoven-sibelius-winnipeg.html",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "2 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Jets vs Buffalo",
       "url": "/blog-winnipeg-jets.html",
       "start": "2027-01-24",

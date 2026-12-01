@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-wso-beethoven-sibelius-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-01",
+    "title": "WSO Beethoven and Sibelius 2027: Jan 23 and 24 Tickets",
+    "image": "https://images.unsplash.com/photo-1566913485242-694e995731b4?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "Close-up of a violinist's left hand on the fingerboard with the bow across the strings",
+    "description": "Karl Stobbe plays Beethoven's Violin Concerto and Sibelius' First at Centennial Concert Hall: 7:30 p.m. Saturday January 23 and 2 p.m. Sunday January 24, 2027.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 1, 2026</span>"
+  },
+  {
     "url": "/blog-wso-m-is-for-music-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-11-30",
