@@ -743,13 +743,8 @@
     {
       "name": "Nucci's Gelati",
       "address": "643 Corydon Ave",
-      "pages": [
-        "blog-corydon-guide.html",
-        "blog-family-friendly-stops-near-corydon.html",
-        "blog-sweet-tooth-crawl-corydon-desserts.html",
-        "blog-winnipeg-ice-cream-gelato.html"
-      ],
-      "status": "open",
+      "pages": [],
+      "status": "closed",
       "last_verified": "2026-12-01"
     },
     {

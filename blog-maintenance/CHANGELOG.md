@@ -7,6 +7,48 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-01 (second entry, owner instruction)
+
+**Nucci's Gelati treated as closed and removed from the site.** The owner read
+this morning's run, which recorded 643 Corydon as unverified-but-unchanged, and
+instructed that it be assumed closed and every mention deleted. That is a
+decision about the owner's own business listing, not a sourced closure: no
+"permanently closed" flag was found this morning, and none was found now. The
+ledger records it as `closed` so a later run does not resurrect it.
+
+Four pages edited. Each one was rewritten so the surrounding prose still reads,
+rather than having the name cut out of it:
+
+- `blog-corydon-guide.html`, "Gelato and dessert": the paragraph opened on
+  Nucci's as "the street's classic gelato counter". It now opens on Sugar + Salt
+  and names Eva's at the Cambridge end, and still links the dessert crawl.
+- `blog-family-friendly-stops-near-corydon.html`, "A gelato or juice break on
+  Corydon": was two shops, "both serve gelato along the strip"; now Eva's alone,
+  with the plural fixed.
+- `blog-winnipeg-ice-cream-gelato.html`, under the Eva's heading: the Nucci's
+  sentence and its Tourism Winnipeg link are gone and "Both sit on the strip"
+  became "It sits on the strip".
+- `blog-sweet-tooth-crawl-corydon-desserts.html`: this one lost a whole `<h2>`
+  section, so the crawl is now two stops rather than three. The "Good to know"
+  box said "All three stops are on Corydon Avenue itself" and now says "Both
+  stops". `Nucci's Gelati` was also removed from the page's `keywords` meta. The
+  hero photo is Eva's, so it still fits. Title and description were generic
+  ("gelato, custom cakes, and homestyle bakes") and remain accurate, so no
+  retitle was needed and no listing copies changed.
+
+The dead outbound link to nuccisgelati.ca and the two Tourism Winnipeg listing
+links for the shop went with the removed text.
+
+`article:modified_time`, `dateModified` and the sitemap `<lastmod>` were set to
+2026-12-01 on all four pages. `check-blog-listing.py` prints `OK` at 200 posts
+and `update-llms.py` was re-run. pa11y WCAG2AA: no issues on any of the four.
+
+**Worth knowing for a later run:** if Nucci's turns out to be trading, this is a
+restore from git history, not a rewrite. The removed text is in the diff of this
+commit.
+
+---
+
 ## 2026-12-01
 
 **Part 1, businesses verified (6, the stalest batch, all last checked
