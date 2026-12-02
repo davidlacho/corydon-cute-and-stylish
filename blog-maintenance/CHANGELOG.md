@@ -7,6 +7,125 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-02
+
+**Part 1, businesses verified (6, the stalest batch, all last checked
+2026-11-11).** No page changes were needed; all six stand as the ledger has
+them, and all six were stamped 2026-12-02.
+
+- **Pho Hoang**, 794 Sargent Ave (plus the Osborne, Portage and Sterling Lyon
+  locations the ledger records): open. Active Uber Eats store for the Sargent
+  location, a live Yellow Pages listing, and directory hours that agree on a
+  weekday 11 a.m. to 9 p.m. No closure flag anywhere. The listings disagree on
+  weekend hours and on whether the address carries a unit number, which is why
+  the pho guide quotes no hours.
+- **Pho Kim Tuong**, 856 Ellice Ave: open. A current MapQuest listing shows the
+  business as open at that address. The only hours to be found come from a 2014
+  review, so nothing was added to the page.
+- **The Saddlery on Market**, 114 Market Ave: open. A Yelp page updated
+  November 2026 still carries a full Monday-to-Saturday schedule, and Tripadvisor
+  shows reviews and hours. One cached MapQuest page reads closed and the Uber
+  Eats store has been off since August 2026, but both are delivery or snapshot
+  status rather than a permanent-closure flag, and no news item reports a
+  closure. Left as open on `blog-group-dining.html`.
+- **St. Boniface Golf Club**, 100 Youville St: open. Active Cvent, WeddingWire,
+  Bridebook and Travel Manitoba venue listings, a live course site at
+  stbonifacegolfclub.com, and a consistent phone number (204-233-2497) across
+  them. Event and tournament hosting is still listed, which is what
+  `blog-winnipeg-event-venues.html` relies on.
+- **T.H. Dang Restaurant**, 1425 Pembina Hwy: open. Several directory listings at
+  the address with a consistent phone number (204-415-5588) and a consistent
+  schedule, and a third-party-hosted menu site. One MapQuest listing shows
+  closed with no snapshot date, against several that show hours; treated as
+  unchanged, not closed.
+- **The Merchant Kitchen**, 314 Donald St: **recorded closed, left closed.** Its
+  `pages` array is empty, so nothing on the site depends on it either way.
+  Worth flagging for a later run: OpenTable, Mainmenus and Trip.com listings are
+  all still live, one carrying a restaurant reply dated February 2025, which is
+  not what a closed restaurant usually looks like. Nothing dated 2026 confirms it
+  is trading, so the status was not changed on the strength of that; a run with a
+  better source should revisit it.
+
+**Backfill sweep.** `blog-winnipeg-blue-bombers.html` swept. One business added:
+the Polo Park shopping centre, named on the page only as the landmark beside the
+demolished Canad Inns Stadium, so it went in unverified at `2026-01-01`. Cho Ichi
+Ramen at 1151 Pembina Hwy was already in the ledger and already carried this
+filename. Everything else the post names is outside ledger scope. Ledger now
+holds 260 businesses.
+
+**Part 2, new post.** `blog-assiniboine-park-trolls-winnipeg.html`, "Trolls at
+Assiniboine Park Zoo: Dates, Tickets and Map". First entry of the Events queue.
+Form: question and answer, eight questions and no other headings, plus the
+"Where to stay" question the event-post rules allow. The rotation rule left
+walk, question and answer, ranked short list and host's notes open; walk was
+rejected because the park publishes a Trolls Map but no sculpture locations, so a
+route in order could not have been written without inventing where each troll
+stands.
+
+Everything dated or priced on the page came off assiniboinepark.ca today: the
+six troll names, the climbing rule in the park's own words, the February 13,
+2027 end date, day rates and Zoo Lights rates, the Zoo Lights nights (not every
+night, which is the part that catches visitors out), the full weekend activity
+schedule through to February 7, and the January 4-11, 18 and 25 maintenance
+closures. The November 14 opening and the 4.5-to-6-metre sculpture heights came
+off CBC, because the park's own pages give no start date. Two conflicts worth
+recording: the park's events listing shows a November 29 start, which looks like
+its date picker rather than an opening, and Tourism Winnipeg gives February 14
+as the end against the park's own February 13. The post uses the park's date.
+Full provenance in `post-sources.md`.
+
+Hero photo is an Unsplash wooden troll sculpture in snow
+(`photo-1769488024978-46044cce4445`), unused elsewhere on the site; no local
+`images/` park photo was free.
+
+Registered in `articles-data.js`, `articles_data.json`, the `blog.html` noscript
+grid and `blogPost` JSON-LD, and `sitemap.xml`. `update-llms.py` re-run (201
+posts). `check-blog-listing.py` prints `OK`.
+
+**Part 2b, events calendar.**
+
+- Added **Thomas Dambo's TROLLS: Save the Humans**, November 14, 2026 to
+  February 13, 2027, Assiniboine Park Zoo, confirmed.
+- **Zoo Lights** already had an entry pointing at `blog-family-activities.html`.
+  Repointed it at the new post, which is now the site's detailed page for it,
+  and added the nightly time (5 p.m. to 10 p.m., final entry 9 p.m.) from the
+  Zoo's own page. Dates left as a previous run sourced them.
+- One stale entry, the November 28 Candlelight concert. It is a one-off dated
+  concert four days past, so by the playbook it stays until it is more than 30
+  days old. Remove it on or after 2026-12-28.
+- Four `typical` entries start within 60 days and all four were checked against
+  the organiser today; none has published dates, so all four stay typical.
+  The Forks' own site says nothing yet about the Arctic Glacier Winter Park or
+  the Nestaweya River Trail for this winter. cornmaze.ca says the snow maze
+  "Opens: mid January 2027", which is a window and not a date. warminghuts.com
+  gives only the July 1, 2026 registration date and says winners are usually
+  announced in December.
+- `update-events.py` re-run: 106 upcoming entries, 81 confirmed in the JSON-LD.
+  `events.html` `<lastmod>` bumped.
+
+**Events queue refilled.** One entry added, and it is the most valuable thing
+this run found: **rainbowstage.ca has published the Under The Dome 2027 season**,
+and tickets went on sale today. Broadway Sings with Rainbow Stage on February 27,
+2027 at the Centennial Concert Hall with the WSO; Dear Evan Hansen (a Winnipeg
+Jewish Theatre production presented by Rainbow Stage) March 30 to April 18, 2027
+at the Berney Theatre; Come From Away July 2 to 18, 2027; Shrek The Musical
+August 13 to September 2, 2027, the last two under the dome in Kildonan Park.
+`blog-rainbow-stage.html` was rolled to 2027 on 2026-11-13 while nothing was
+announced, and the Search Console export has "rainbow stage 2027" rising from 19
+to 113 impressions in a week, so this page should be the next run's refresh. It
+sits at the top of the Events queue rollovers.
+
+The one search for new dated events two to eight weeks out turned up nothing the
+site does not already cover: Hilary Duff on January 30 and Simple Plan on
+February 2 both have posts, and no Centennial Concert Hall or Exchange District
+dates surfaced.
+
+**Owner action: none.** Network access was full this run. assiniboinepark.ca,
+rainbowstage.ca, cornmaze.ca, warminghuts.com, theforks.com,
+en.wikipedia.org and images.unsplash.com all answered.
+
+---
+
 ## 2026-12-01 (second entry, owner instruction)
 
 **Nucci's Gelati treated as closed and removed from the site.** The owner read

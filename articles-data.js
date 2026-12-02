@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-assiniboine-park-trolls-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-02",
+    "title": "Trolls at Assiniboine Park Zoo: Dates, Tickets and Map",
+    "image": "https://images.unsplash.com/photo-1769488024978-46044cce4445?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A large sculpture of a troll built from weathered wood standing among snow-covered trees",
+    "description": "Thomas Dambo's six trolls are at Assiniboine Park Zoo until February 13, 2027. Day and Zoo Lights prices, which nights are open, and the weekend schedule.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>December 2, 2026</span>"
+  },
+  {
     "url": "/blog-wso-beethoven-sibelius-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-01",

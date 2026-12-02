@@ -832,7 +832,7 @@
         "blog-winnipeg-vietnamese-pho-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-02"
     },
     {
       "name": "Pho Kim Tuong",
@@ -841,7 +841,7 @@
         "blog-winnipeg-vietnamese-pho-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-02"
     },
     {
       "name": "Pizzeria Gusto",
@@ -906,7 +906,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-02"
     },
     {
       "name": "Shelly's Indigenous Bistro",
@@ -970,7 +970,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-02"
     },
     {
       "name": "St. Norbert Farmers' Market",
@@ -1002,7 +1002,7 @@
         "blog-winnipeg-vietnamese-pho-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-02"
     },
     {
       "name": "Tall Grass Prairie Bread Co.",
@@ -1083,7 +1083,7 @@
       "address": "314 Donald St",
       "pages": [],
       "status": "closed",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-02"
     },
     {
       "name": "The Toad in the Hole Pub",
@@ -2451,6 +2451,15 @@
       ],
       "status": "open",
       "last_verified": "2026-11-28"
+    },
+    {
+      "name": "Polo Park shopping centre",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-blue-bombers.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
     }
   ]
 }

@@ -21,11 +21,20 @@
 // to validate the entries and regenerate the static list and JSON-LD in events.html.
 const EVENTS_DATA = [
     {
+      "title": "Thomas Dambo's TROLLS: Save the Humans",
+      "url": "/blog-assiniboine-park-trolls-winnipeg.html",
+      "start": "2026-11-14",
+      "end": "2027-02-13",
+      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
+      "status": "confirmed"
+    },
+    {
       "title": "Zoo Lights at Assiniboine Park Zoo",
-      "url": "/blog-family-activities.html",
+      "url": "/blog-assiniboine-park-trolls-winnipeg.html",
       "start": "2026-11-20",
       "end": "2027-01-03",
-      "venue": "Assiniboine Park Zoo",
+      "time": "5 p.m. to 10 p.m., final entry 9 p.m.",
+      "venue": "Assiniboine Park Zoo, 2595 Roblin Blvd",
       "status": "confirmed"
     },
     {

@@ -16,6 +16,60 @@ Newest first.
 
 ---
 
+## blog-assiniboine-park-trolls-winnipeg.html (published 2026-12-02)
+
+Read 2026-12-02.
+
+- `assiniboinepark.ca/trolls` (the park's own exhibition page): the six troll
+  names (Basse Buller, Rosa Sunfinger, Ibbi Pip, Kamma Can, Ronja Redeye, Sofus
+  Lotus), reclaimed-wood construction, the Trolls Map, "On now until February
+  13, 2027", the visible-by-day-and-lit-at-Zoo-Lights framing, and the climbing
+  rule quoted on the page ("We simply ask that you don't climb any higher, to
+  keep you and the Trolls safe"). The page gives no start date and no prices.
+- `assiniboinepark.ca/events/event/412`: the whole weekend activity schedule
+  (December 5-6, 12-13, 19-20; January 2-3, 16-17, 23-24, 30-31; February 6-7),
+  the 10:30 a.m. start with a second 1 p.m. session on January 2-3 and February
+  6-7, and that the Troll Translator Tour is free. The page's own "Event
+  Details" date list omits December 12-13 although its schedule includes that
+  weekend; the schedule was taken as the better of the two.
+- `assiniboinepark.ca/events/zoolights`: the remaining nights (December 4-6,
+  11-13, 16-23, 26-31 and January 1-3), 5 p.m. to 10 p.m. with final entry at
+  9 p.m., and $18.00 + GST for ages 3+, $16.20 for groups of 25-99, $14.40 for
+  groups of 100+, with a $0 infant ticket still required in the cart.
+- `assiniboinepark.ca/zoo`: day hours 9 a.m. to 4 p.m. with gates closing at
+  3:30, the closures on December 25 and January 4-11, 18 and 25 for annual
+  maintenance, and every day rate (adult 18-59 $25.70 gate / $23.35 online;
+  senior 60+ and student with ID $22.50 / $20.45; child 3-17 $14.60 / $13.25;
+  2 and under free, all plus GST).
+- `assiniboinepark.ca/park/visit/maps-and-parking`: the Zoo entrance lot at 2595
+  Roblin Blvd with a Level 2 charger, the Pavilion lot at 55 Pavilion Crescent,
+  The Leaf lot at 145 The Leaf Way, and that the lot west of the Qualico Family
+  Centre (330 Assiniboine Park Drive) has no Zoo entry, only a footpath to the
+  main Zoo lot.
+- CBC (`cbc.ca/lite/story/9.7404748`, syndicated by Yahoo News Canada) and
+  WinnipegToday: the November 14, 2026 opening, the run to February 13, 2027,
+  the Canadian debut, and the sculpture heights of 4.5 to 6 m (15 to 20 ft).
+  The park's own events listing shows a November 29 start, which looks like the
+  listing's date picker rather than an opening date; the Nov 14 opening is
+  carried by three outlets and The Uniter's November 26 piece describes the
+  exhibition as already open. Tourism Winnipeg lists the end as February 14; the
+  park's own page says February 13, which is what the post and the calendar use.
+- Winnipeg sunset times (4:30 p.m. December 1, 4:28 p.m. December 16, 2026) from
+  a sunrise/sunset table for Winnipeg. December 12 was deliberately not stated
+  because no Winnipeg-specific figure for that date was found.
+- Route D19 Corydon having the Zoo as a terminal and running downtown to Kennedy
+  and Portage, with the downtown terminal moved in June 2026, from the Wikipedia
+  list of Winnipeg Transit bus routes. Secondary source, so the post sends the
+  reader to winnipegtransit.com to confirm the timetable rather than stating one.
+- Drive from the house (13 min / 8.4 km to Assiniboine Park) from the verified
+  distance table in `AGENT-INSTRUCTIONS.md`, not re-measured.
+
+Not stated anywhere on the page, for want of a source: a start date for the
+Zoo Lights season, any re-entry rule, how long a visit takes, and where each
+individual troll stands.
+
+---
+
 ## blog-wso-beethoven-sibelius-winnipeg.html (published 2026-12-01)
 
 Read 2026-12-01 with `WebFetch`. wso.ca, centennialconcerthall.com and
