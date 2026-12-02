@@ -124,6 +124,13 @@ dates surfaced.
 rainbowstage.ca, cornmaze.ca, warminghuts.com, theforks.com,
 en.wikipedia.org and images.unsplash.com all answered.
 
+**pa11y WCAG2AA, run against the live site after the Pages deploy landed:** no
+issues on `blog-assiniboine-park-trolls-winnipeg.html`, `blog.html` or
+`events.html`. Deploy was `pages-build-deployment` for commit `0b6e8cc`,
+concluded success; the new post returns 200 at
+staywinnipeg.ca/blog-assiniboine-park-trolls-winnipeg.html and appears in the
+blog index and on the events calendar.
+
 ---
 
 ## 2026-12-01 (second entry, owner instruction)
