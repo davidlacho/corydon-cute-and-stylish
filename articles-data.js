@@ -1526,11 +1526,11 @@ const ARTICLES_DATA = [
     "url": "/blog-rainbow-stage.html",
     "category": "winnipeg",
     "date": "2025-12-03",
-    "title": "Rainbow Stage 2027: Shows, Schedule, Tickets and Seats",
+    "title": "Rainbow Stage 2027: Come From Away, Shrek, Tickets and Seats",
     "image": "https://images.unsplash.com/photo-1692707483537-8f5e57e71531?q=80&w=2340&auto=format&fit=crop",
     "imageAlt": "Theatre stage with dramatic lighting",
-    "description": "Rainbow Stage 2027 shows are not announced yet; the 2026 lineup came out December 2, 2025. About 2,300 covered seats, tickets from $27, parking and transit.",
-    "metaHtml": "<span>Arts & Culture</span>\n                                <span>12 min read</span>\n                                <span>December 3, 2025</span>"
+    "description": "Rainbow Stage 2027: Come From Away July 2 to 18 and Shrek The Musical August 13 to September 2 in Kildonan Park. Covered seats, tickets $59 to $93, on sale now.",
+    "metaHtml": "<span>Arts & Culture</span>\n                                <span>13 min read</span>\n                                <span>December 3, 2025</span>"
   },
   {
     "url": "/blog-corydon-guide.html",

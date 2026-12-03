@@ -7,6 +7,127 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-03
+
+**Part 1, businesses verified (6, the stalest batch: one backfilled entry dated
+2026-01-01 and five last checked 2026-11-11).** No closures, moves or renames,
+so no page changes were needed; all six were stamped 2026-12-03.
+
+- **Polo Park shopping centre**: open. A Retail Insider interview with the
+  centre's general manager, published November 2026, has it trading at over
+  $1,250 a square foot, with Uniqlo opened there in May 2026, an OshKosh store
+  due this month and T&T Supermarket in preparation. The ledger entry still
+  carries no address, because none of today's sources states one; the page it
+  sits on names it only as the landmark beside the demolished stadium.
+- **Transcona Country Club**, 2070 Dugald Rd: open. Live Cvent, Bridebook,
+  WeddingWire, Eventective and Socials Guide listings at the address, all still
+  taking enquiries. The specific claim on `blog-winnipeg-event-venues.html`, a
+  Renaissance Ballroom for up to 300, matches Bridebook's own figure for that
+  room, so it stands. Capacities disagree wildly between directories (Cvent 250
+  standing against Socials Guide's 1,300), which is why the page quotes one room
+  and not a venue total.
+- **Niakwa Country Club**, 620 Niakwa Rd: open. The club's own site hosts a 2026
+  tournament booking form, and Golf Canada's and Golf Saskatchewan's coverage of
+  the 2026 Canadian Men's Senior Championship, September 8 to 11, places it at
+  the club. Two phone numbers and two postal codes circulate in directories;
+  neither is on our page.
+- **Tundra Grill (Assiniboine Park Zoo)**: open. The park's own restaurants page
+  lists it as open daily 9 a.m. to 4 p.m., inside the Journey to Churchill
+  exhibit. The zoo's hours page shows 9 a.m. to 4 p.m. and the restaurants page
+  9 a.m. to 5 p.m. in places, so no hours were added to the event-venues page,
+  which uses only its seated capacity.
+- **Vi-Ann Restaurant**, 1020 Notre Dame Ave: **unverified, left as open.**
+  Directory listings (Pages Jaunes, Mainmenus, Wanderlog) are live at the
+  address, but the newest dated evidence is an Uber Eats store that has read
+  closed since October 2024, and nothing dated 2026 either way. No closure flag
+  anywhere, so the entry stands unchanged. `blog-winnipeg-vietnamese-pho-guide.html`
+  already tells readers its posted hours differ between listings and to phone
+  ahead, which is the right line for this one. Worth a better source on a later
+  run.
+- **Winnipeg Trolley Company**: open, and **the open item from 2026-11-25 is
+  resolved.** winnipegtrolley.ca loads and says the season is over, with "2027
+  tour times and tickets will be up in February 2027"; it prices the City Tour
+  at $42.25 adult, The Wickedest City walking tour at $29.95 and the Ghost Tour
+  at $56.50, and takes private charter enquiries year round. A MapQuest listing
+  reading "Closed" is the off-season, not a closure. `blog-winnipeg-tours.html`
+  needed no change.
+
+**Backfill sweep.** `blog-winnipeg-bookstores-record-shops.html` swept. Five
+businesses added, all unverified at `2026-01-01` because the sweep does not
+source them: McNally Robinson Booksellers (Grant Park) at 1120 Grant Ave,
+McNally Robinson Booksellers (The Forks), Bison Books at 424 Graham Ave, Into
+the Music at King St and McDermot Ave, and the Winnipeg Record & Tape Co. at
+1079 Wellington Ave. None was in the ledger under any spelling, which is a
+reminder of what the pattern pass missed. Ledger now holds 266 businesses.
+
+**Part 2, refresh.** `blog-rainbow-stage.html`, retitled "Rainbow Stage 2027:
+Come From Away, Shrek, Tickets and Seats". This was the top of the Events queue
+and a rollover that had fallen due: the page was rolled to 2027 on 2026-11-13
+while nothing had been announced, and rainbowstage.ca published the Under The
+Dome 2027 season on December 2, 2026, with Search Console showing "rainbow stage
+2027" rising from 19 to 113 impressions a week in the meantime. Slug unchanged.
+
+The 2027 section was rebuilt around the four productions, each with the facts a
+visitor books on: Come From Away July 2 to 18 (2 p.m. and 7:30 p.m., 2 h 15 m,
+ages 10+), Shrek The Musical August 13 to September 2 (same slots, 2 h 30 m,
+ages 5+), Broadway Sings with the WSO on February 27 at 2 p.m. at the Centennial
+Concert Hall ($27 to $97, $15.71 for children, sold by the orchestra), and Dear
+Evan Hansen March 30 to April 18 at the Berney Theatre ($58 to $59 through
+OvationTix, ages 12+). The ticket section now carries the company's real 2027
+prices by section (single adult $93/$82/$59, child $68/$58/$37, adult season
+$167/$147/$105) and its exchange terms.
+
+**Three errors on the live page were corrected.** The address was 2021 Main
+Street; Rainbow Stage's own pages give 100 Rainbow Drive. The arrival paragraph
+claimed on-site parking with attendants, "stacked to maximize capacity", and
+doors opening an hour before the show, none of which the company publishes now;
+it was replaced with the parking page's own facts, including the detail worth
+most to a driver, that the Main Gate has no left-turn signal. Wheelchair seating
+was given as row 13; it is now listed as Orchestra Left and Orchestra Right. The
+old "tickets from $27" line is gone from the page and from every copy of the
+description. A booking link through `/book-now.html?source=rainbow-stage` was
+added, since the page had none, and an internal link to the WSO post.
+
+Title, description, H1, `article:modified_time`, `dateModified`, the visible
+last-updated line, `articles-data.js`, `articles_data.json`, the `blog.html`
+noscript card and `blogPost` JSON-LD, and the sitemap `<lastmod>` all updated.
+`update-llms.py` re-run (201 posts). `check-blog-listing.py` prints `OK`.
+
+**Part 2b, events calendar.**
+
+- Three entries added, all confirmed, all pointing at the refreshed post: Dear
+  Evan Hansen (March 30 to April 18, 2027, Berney Theatre, 123 Doncaster St),
+  Come From Away (July 2 to 18, 2027) and Shrek The Musical (August 13 to
+  September 2, 2027), the last two at Rainbow Stage in Kildonan Park with the
+  2 p.m. and 7:30 p.m. slots. Broadway Sings already had an entry and its date,
+  time and venue were confirmed against the orchestra today.
+- One stale entry, the November 28 Candlelight concert, now five days past. It
+  is a one-off dated concert, so by the playbook it stays until it is more than
+  30 days past: remove it on or after 2026-12-28.
+- The four `typical` entries starting within 60 days were checked again. None
+  has published dates. theforks.com's events page says nothing about the Arctic
+  Glacier Winter Park or the Nestaweya River Trail for this winter;
+  warminghuts.com still says only that "the winning projects are announced in
+  December on The Forks' social media channels"; cornmaze.ca still gives
+  "Opens: mid January 2027" for the snow maze, a window and not a date. All four
+  stay typical.
+- `update-events.py` re-run: 109 upcoming entries, 84 confirmed in the JSON-LD.
+  `events.html` `<lastmod>` bumped.
+
+**Events queue: nothing added this run, and that is the finding.** Canada Life
+Centre's own calendar was read today and everything in the two-to-eight-week
+window already has a post and a calendar entry: the Harlem Globetrotters on
+January 5 (post published 2026-11-19), Hilary Duff on January 30 and Simple Plan
+on February 2. The next two arena dates, Phoebe Bridgers on February 23 and Air
+Supply on February 28, are outside the window and should be picked up by a later
+run. theforks.com has nothing dated beyond this week's market events.
+centennialconcerthall.com lists one show, "Young and Strange", with no date on
+the site and no date findable anywhere else, so it was not queued; its own
+what's-on page returns no listings to `WebFetch`, which is worth knowing for
+future runs. The queue still holds five entries.
+
+---
+
 ## 2026-12-02
 
 **Part 1, businesses verified (6, the stalest batch, all last checked

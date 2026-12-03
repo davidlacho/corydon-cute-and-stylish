@@ -1131,7 +1131,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-03"
     },
     {
       "name": "Niakwa Country Club",
@@ -1140,7 +1140,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-03"
     },
     {
       "name": "Tundra Grill (Assiniboine Park Zoo)",
@@ -1149,7 +1149,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-03"
     },
     {
       "name": "Vera Pizza",
@@ -1167,7 +1167,7 @@
         "blog-winnipeg-vietnamese-pho-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-03"
     },
     {
       "name": "Winnipeg Trolley Company",
@@ -1176,7 +1176,7 @@
         "blog-winnipeg-tours.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-03"
     },
     {
       "name": "Yard Burger (Hargrave St. Market)",
@@ -2459,7 +2459,61 @@
         "blog-winnipeg-blue-bombers.html"
       ],
       "status": "open",
+      "last_verified": "2026-12-03"
+    },
+    {
+      "name": "McNally Robinson Booksellers (Grant Park)",
+      "address": "1120 Grant Ave",
+      "pages": [
+        "blog-winnipeg-bookstores-record-shops.html"
+      ],
+      "status": "open",
       "last_verified": "2026-01-01"
+    },
+    {
+      "name": "McNally Robinson Booksellers (The Forks)",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-bookstores-record-shops.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Bison Books",
+      "address": "424 Graham Ave",
+      "pages": [
+        "blog-winnipeg-bookstores-record-shops.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Into the Music",
+      "address": "King St at McDermot Ave",
+      "pages": [
+        "blog-winnipeg-bookstores-record-shops.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Winnipeg Record & Tape Co.",
+      "address": "1079 Wellington Ave",
+      "pages": [
+        "blog-winnipeg-bookstores-record-shops.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Prairie's Edge",
+      "address": "2015 Main St",
+      "pages": [
+        "blog-rainbow-stage.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-03"
     }
   ]
 }

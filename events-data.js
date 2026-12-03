@@ -640,6 +640,14 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Dear Evan Hansen (Rainbow Stage)",
+      "url": "/blog-rainbow-stage.html",
+      "start": "2027-03-30",
+      "end": "2027-04-18",
+      "venue": "Berney Theatre, 123 Doncaster St",
+      "status": "confirmed"
+    },
+    {
       "title": "JUNO Week",
       "url": "/blog-juno-awards-winnipeg-2027.html",
       "start": "2027-04-01",
@@ -761,6 +769,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Come From Away at Rainbow Stage",
+      "url": "/blog-rainbow-stage.html",
+      "start": "2027-07-02",
+      "end": "2027-07-18",
+      "time": "2 p.m. and 7:30 p.m.",
+      "venue": "Rainbow Stage, Kildonan Park",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Folk Festival",
       "url": "/blog-winnipeg-folk-festival.html",
       "start": "2027-07-08",
@@ -807,6 +824,15 @@ const EVENTS_DATA = [
       "end": "2027-08-15",
       "venue": "The Forks",
       "status": "typical"
+    },
+    {
+      "title": "Shrek The Musical at Rainbow Stage",
+      "url": "/blog-rainbow-stage.html",
+      "start": "2027-08-13",
+      "end": "2027-09-02",
+      "time": "2 p.m. and 7:30 p.m.",
+      "venue": "Rainbow Stage, Kildonan Park",
+      "status": "confirmed"
     },
     {
       "title": "Tacos and Tequila Festival",

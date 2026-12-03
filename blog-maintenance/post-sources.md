@@ -16,6 +16,91 @@ Newest first.
 
 ---
 
+## blog-rainbow-stage.html, refreshed 2026-12-03 (the 2027 season, now announced)
+
+Read 2026-12-03. Everything new on the page is from Rainbow Stage's own site
+unless named otherwise.
+
+- `rainbowstage.ca` and `rainbowstage.ca/shows`: the four 2027 productions and
+  their dates and venues. Come From Away July 2 to 18, 2027 and Shrek The
+  Musical August 13 to September 2, 2027, both at the theatre in Kildonan Park;
+  Broadway Sings with Rainbow Stage February 27, 2027 at the Centennial Concert
+  Hall; Dear Evan Hansen March 30 to April 18, 2027 at the Berney Theatre. The
+  Under The Dome shows are marked on sale December 2, 2026.
+- `rainbowstage.ca/shows/come-from-away`: 2 p.m. and 7:30 p.m. performances with
+  the pattern varying through the run (the page shows the calendar as an image
+  and sends you to the box office for which day is which), 2 hours 15 minutes
+  including a 20-minute intermission, ages 10+ with parental discretion for
+  strong language, references to alcohol and the September 11 subject matter,
+  book music and lyrics by Irene Sankoff and David Hein, directed by Alexandra
+  Herzog and Carson Nattrass, choreography by Josh Assor and Stephanie
+  Rutherford, Andrew St. Hilaire music director and conductor, "tickets start at
+  $52.50" (which is the section C season price per show, not a single ticket).
+- `rainbowstage.ca/shows/shrek-the-musical`: 2 p.m. and 7:30 p.m., 2 hours 30
+  minutes, ages 5+ with parental discretion for mild language, innuendo,
+  bathroom humour and fairy-tale peril, book and lyrics David Lindsay-Abaire,
+  music Jeanine Tesori, same directors, choreographers and music director.
+- `rainbowstage.ca/shows/broadway-sings-with-rainbow-stage`: February 27, 2027
+  at 2 p.m., Centennial Concert Hall, Juliane Gallant conducting, ages 5+,
+  $27 to $97 with children at $15.71, sold through wso.ca. Running time listed
+  as TBD. `wso.ca/whats-on/p3-broadway-sings-with-rainbow-stage/` confirms the
+  date, the 2 p.m. start, the hall and the conductor but publishes no prices.
+- `rainbowstage.ca/shows/dear-evan-hansen`: March 30 to April 18, 2027, Berney
+  Theatre, a Winnipeg Jewish Theatre production presented by Rainbow Stage,
+  $58 to $59, 2 hours 30 minutes, showtimes vary, ages 12+ with parental
+  discretion for strong language, sexual references, anxiety, depression and
+  self-harm, tickets through ci.ovationtix.com or the box office. No on-sale
+  date is published for it.
+- **The Berney Theatre's address, 123 Doncaster Street at the Asper Jewish
+  Community Campus in Tuxedo, is not on the Rainbow Stage page.** It came from
+  Winnipeg Jewish Theatre's own plan-your-visit page and jewishwinnipeg.org
+  event listings, which agree.
+- `rainbowstage.ca/season-tickets`: the whole 2027 price structure. Single adult
+  $93 section A, $82 section B, $59 section C; child 12 and under $68, $58, $37.
+  Adult season for both summer shows $167, $147, $105, marked "save 10%", which
+  the page also prints per show as $83.50, $73.50 and $52.50; child season $122,
+  $102, $66, with no per-show figure. Subscriber benefits: 10% off concessions
+  and the bar, 10% off additional tickets, free exchange at least 48 hours
+  before the performance held and $10 a ticket after that with a 24-hour floor,
+  first pick of seats the next summer, flex subscription with dates chosen later
+  by phone. Wheelchair seating is listed as Orchestra Left and Orchestra Right.
+- `rainbowstage.ca/getting-here`: the address, 100 Rainbow Drive, Winnipeg MB
+  R2V 2B9, reached by driving through Kildonan Park, and the note that transit
+  serves the area but leaves a walk through the park.
+- `rainbowstage.ca/parking`: parking is free; the Rainbow Stage lot holds 350
+  vehicles; a second lot at Peguis Pavilion near Prairie's Edge; street parking
+  on McKay Drive, Riverview Drive, Rainbow Drive, Peguis Drive and Lord Selkirk
+  Drive; lots fill on busy days; no left-turn signal at the Main Gate, so a
+  southbound left turn there can mean a long wait.
+- `rainbowstage.ca/show-faqs`: the seating area is covered and performances go
+  ahead in rain, dress for the weather and bring a layer; no photography, video
+  or audio recording during the performance, allowed before, at intermission and
+  after; latecomers seated at the house manager's discretion at a suitable
+  break; sales final and non-refundable with exchanges only within the same
+  production; washrooms on site.
+- `rainbowstage.ca/accessibility`: wheelchair-accessible seating, accessible
+  washrooms, accessible parking closer to the theatre, ASL interpretation and
+  audio description at select performances, Access 2 support-person tickets,
+  seating arranged through the box office.
+
+**Three claims on the old page were wrong and were corrected, not softened.**
+The address was given as 2021 Main Street; the company's own pages say 100
+Rainbow Drive. The arrival paragraph described on-site parking "with attendants"
+that is "stacked to maximize capacity" and said doors open an hour before, none
+of which the company publishes now; it was replaced with the parking page's own
+facts. Wheelchair seating was given as row 13; the company now lists Orchestra
+Left and Orchestra Right. The old "tickets start at $27" line is gone too: $27
+is now the bottom of the orchestra's Broadway Sings range, and the dome's own
+floor is $37 for a child and $59 for an adult.
+
+**Prairie's Edge**, named on the page only because Rainbow Stage's parking page
+uses it as the landmark for the second lot, was checked separately: OpenTable
+and Bridebook listings place it in the Pavilion in Kildonan Park at 2015 Main
+Street with roughly 1,700 reviews and a takeout line on 204-284-7275. Its hours
+differ between listings, so none is quoted on the page.
+
+---
+
 ## blog-assiniboine-park-trolls-winnipeg.html (published 2026-12-02)
 
 Read 2026-12-02.
