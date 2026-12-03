@@ -114,6 +114,14 @@ noscript card and `blogPost` JSON-LD, and the sitemap `<lastmod>` all updated.
 - `update-events.py` re-run: 109 upcoming entries, 84 confirmed in the JSON-LD.
   `events.html` `<lastmod>` bumped.
 
+**Part 3, checks and deploy.** `pa11y --standard WCAG2AA` clean on
+`blog-rainbow-stage.html`, `blog.html` and `events.html`, run before the push and
+again on `blog-rainbow-stage.html` and `events.html` after it. One commit pushed
+to `main` (`db1323d`), GitHub Pages run 47095221256 completed successfully, and
+the live pages were read back: the post serves the new title, the blog listing
+carries the new card and description, and the calendar shows the Come From Away
+run. No stale remote branches; `origin/main` is the only one.
+
 **Events queue: nothing added this run, and that is the finding.** Canada Life
 Centre's own calendar was read today and everything in the two-to-eight-week
 window already has a post and a calendar entry: the Harlem Globetrotters on
