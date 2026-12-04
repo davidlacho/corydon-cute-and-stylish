@@ -116,6 +116,14 @@ grid and `blogPost` JSON-LD, and `sitemap.xml`; `update-llms.py` run (202 posts)
 - `update-events.py` run: 109 upcoming events listed, 84 confirmed in the JSON-LD.
   `events.html` `<lastmod>` set to today.
 
+**pa11y and deploy.** `npx pa11y --standard WCAG2AA` run on the five changed
+pages: `blog.html`, `events.html`, `blog-winnipeg-chinatown-guide.html`,
+`blog-winnipeg-bookstores-record-shops.html` and, after the deploy,
+`blog-winnipeg-real-to-reel-film-festival.html`. No issues found on any of them.
+Pushed to `main` as 5b813fa; the GitHub Pages build for that commit completed
+successfully and the new post, the blog index and the events page all return 200
+live, with the post's title served as published.
+
 ## 2026-12-03
 
 **Part 1, businesses verified (6, the stalest batch: one backfilled entry dated
