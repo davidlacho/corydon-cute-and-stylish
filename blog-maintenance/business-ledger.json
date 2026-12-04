@@ -647,7 +647,8 @@
       "name": "Kum Koon Garden",
       "address": "257 King St",
       "pages": [
-        "blog-restaurants.html"
+        "blog-restaurants.html",
+        "blog-winnipeg-chinatown-guide.html"
       ],
       "status": "open",
       "last_verified": "2026-11-19"
@@ -1204,7 +1205,7 @@
         "blog-winnipeg-steakhouses-bbq.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-04"
     },
     {
       "name": "Rae & Jerry's",
@@ -2463,21 +2464,21 @@
     },
     {
       "name": "McNally Robinson Booksellers (Grant Park)",
-      "address": "1120 Grant Ave",
+      "address": "1120 Grant Ave, Unit 4000",
       "pages": [
         "blog-winnipeg-bookstores-record-shops.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-04"
     },
     {
       "name": "McNally Robinson Booksellers (The Forks)",
-      "address": "",
+      "address": "213-1 Forks Market Rd",
       "pages": [
         "blog-winnipeg-bookstores-record-shops.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-04"
     },
     {
       "name": "Bison Books",
@@ -2486,25 +2487,25 @@
         "blog-winnipeg-bookstores-record-shops.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-04"
     },
     {
       "name": "Into the Music",
-      "address": "King St at McDermot Ave",
+      "address": "B-245 McDermot Ave (at King St)",
       "pages": [
         "blog-winnipeg-bookstores-record-shops.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-04"
     },
     {
       "name": "Winnipeg Record & Tape Co.",
-      "address": "1079 Wellington Ave",
+      "address": "1079 Wellington Ave, Unit 109",
       "pages": [
         "blog-winnipeg-bookstores-record-shops.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-04"
     },
     {
       "name": "Prairie's Edge",
@@ -2514,6 +2515,15 @@
       ],
       "status": "open",
       "last_verified": "2026-12-03"
+    },
+    {
+      "name": "Dim Sum Garden",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-chinatown-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
     }
   ]
 }

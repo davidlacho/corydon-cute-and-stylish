@@ -591,6 +591,13 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Winnipeg Real to Reel Film Festival",
+      "url": "/blog-winnipeg-real-to-reel-film-festival.html",
+      "start": "2027-02-16",
+      "end": "2027-02-21",
+      "status": "confirmed"
+    },
+    {
       "title": "Broadway Sings with Rainbow Stage",
       "url": "/blog-rainbow-stage.html",
       "start": "2027-02-27",

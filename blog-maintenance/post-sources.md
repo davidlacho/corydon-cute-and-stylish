@@ -16,6 +16,58 @@ Newest first.
 
 ---
 
+## blog-winnipeg-real-to-reel-film-festival.html, published 2026-12-04
+
+- **Dates, edition number and format.** winnipegfilmfestival.com, the festival's
+  own site, read 2026-12-04: "February 16-21, 2027", submissions open for 2027
+  through FilmFreeway, and the 2026 edition described as the 16th annual, a
+  multi-theatre event with 49 films across five categories (feature films,
+  feature documentaries, short films, short documentaries, family films). 2027
+  is therefore the 17th. The site named no 2027 venue, prices or film list, so
+  the post states none.
+- **realtoreel.ca, the domain the queue entry named, does not resolve** (DNS
+  failure through both WebFetch and curl, with and without `www`). It behaves
+  like redriver.coop, noted in post-ideas.md as a host problem rather than an
+  allowlist one. winnipegfilmfestival.com is the live organiser domain and is
+  what the post and the "Before you go" box point readers to. The events-queue
+  entry's organiser link should be corrected if the festival returns to
+  realtoreel.ca.
+- **2026 venue, attendance and ticket practice.** CHVN Radio's interview with
+  festival coordinator Nanette Schmidt, "Faith and film come together at
+  Winnipeg's Real to Reel Film Festival 2026": North Kildonan Mennonite Brethren
+  Church, 1315 Gateway Rd; tickets bought at the door or online in advance;
+  Schmidt's "cool, clean, and compelling films"; Paul Boge as founder; the 2026
+  titles named in the post (Soul on Fire, Peace River, A Champion Heart, God's
+  Here, Paddington in Peru, The Garfield Movie, Where the Cottonwoods Grow).
+  1315 Gateway Rd is also the contact address on the festival's own site, which
+  is why the post calls it the festival's home rather than the confirmed 2027
+  venue.
+- **Submission rules, categories and awards** (no nudity, sexual acts, profanity
+  or gratuitous violence; Best Picture, audience awards by category, feature and
+  short screenplay prizes): the festival's FilmFreeway profile as mirrored by
+  saturation.io, read 2026-12-04. filmfreeway.com itself answers 403 here, so the
+  profile could not be read first-hand; the attendance figures on that mirror
+  (3,750 in 2026, 58,000 over 16 years) agree with the organiser's own site on the
+  edition count and were used for the 2026 attendance line only.
+- **Festival du Voyageur 2027 dates, Whittier Park address, 2026 pass prices and
+  the heho.ca sales channels**: our own blog-festival-du-voyageur.html, sourced
+  on an earlier run. Louis Riel Day is Manitoba's third Monday of February, which
+  is February 15 in 2027.
+- **Daylight.** Sunrise and sunset for Winnipeg (49.8951, -97.1384) on 2027-02-16
+  from the published solar tables: sunrise 13:36 UTC, sunset 23:48 UTC, which is
+  7:36 a.m. and 5:48 p.m. CST, day length 10 h 12 m. The post rounds to "about
+  5:48 p.m." and "roughly ten hours and ten minutes".
+- **Transit.** Winnipeg Transit's FX4 Gateway route is the frequent route serving
+  Gateway Road; the current timetable is on winnipegtransit.com. The post gives
+  no route detail beyond the route name and tells the reader to use the trip
+  planner, because the network was rebuilt in 2025.
+- **Not stated, deliberately:** any 2027 ticket price for Real to Reel, any 2027
+  venue confirmation, any screening time, and any drive or walk time between the
+  house and Gateway Road, which is not in the verified distance table in
+  AGENT-INSTRUCTIONS.md.
+
+---
+
 ## blog-rainbow-stage.html, refreshed 2026-12-03 (the 2027 season, now announced)
 
 Read 2026-12-03. Everything new on the page is from Rainbow Stage's own site

@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-winnipeg-real-to-reel-film-festival.html",
+    "category": "winnipeg",
+    "date": "2026-12-04",
+    "title": "Winnipeg Real to Reel Film Festival 2027: Feb 16 to 21",
+    "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "Rows of empty red cinema seats facing a darkened screen, with the aisle steps lit",
+    "description": "Winnipeg's Real to Reel Film Festival runs February 16 to 21, 2027 on Gateway Road, its 17th year. What it screens, how tickets work, and what else is on.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 4, 2026</span>"
+  },
+  {
     "url": "/blog-assiniboine-park-trolls-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-02",

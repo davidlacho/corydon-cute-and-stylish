@@ -7,6 +7,115 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-04
+
+**Part 1, businesses verified (6, the stalest batch: the five entries added by
+yesterday's backfill sweep at 2026-01-01, plus the oldest 2026-11-11 entry).**
+No closures, moves or renames. All six stamped 2026-12-04, and five of the six
+gained a more precise address.
+
+- **McNally Robinson Booksellers (Grant Park)**: open, 1120 Grant Ave, Unit 4000,
+  in Grant Park Shopping Centre. The company's own store-locations page is live
+  and the chain is listed as Winnipeg (two stores) plus Saskatoon; mall and
+  retail directories show the store trading with 10 a.m. to 6 p.m. weekday hours.
+  mcnallyrobinson.com answers 403 to WebFetch here, so hours were not added to
+  the page, which quotes none.
+- **McNally Robinson Booksellers (The Forks)**: open, and the **blank address is
+  now filled: 213-1 Forks Market Rd**, upstairs in The Forks Market, phone
+  204-615-7868. The company's own /at-the-forks page exists and current listings
+  give Monday to Saturday 10 a.m. to 9 p.m., Sunday 10 a.m. to 7 p.m. The page
+  says only that a second, smaller store operates at The Forks, which stands.
+- **Bison Books**, 424 Graham Ave: open. Its ABAC/ILAB and AbeBooks seller pages
+  are live at the address with roughly 20,000 books, matching the figure on our
+  page, phone 204-947-5931.
+- **Into the Music**: open, and **the address on the page was corrected**. The
+  shop's own site, intothemusic.ca, gives B-245 McDermot Avenue, "corner of King
+  and McDermot", open 10:30 a.m. to 6 p.m. Monday to Thursday and Saturday,
+  10:30 a.m. to 9 p.m. Friday, 11 a.m. to 5 p.m. Sunday, phone 204-287-8279.
+  `blog-winnipeg-bookstores-record-shops.html` said only "at the corner of King
+  Street and McDermot Avenue"; it now reads "at 245 McDermot Avenue on the corner
+  of King Street", which is what the search-demand notes ask for on pages that
+  lose clicks to the map pack. Ledger address updated to match.
+- **Winnipeg Record & Tape Co.**, 1079 Wellington Ave, Unit 109: open. A July 2026
+  Winnipeg record-store guide lists it second in the city on 158 Google reviews,
+  and a local photographer's dated post covers Record Store Day at the shop on
+  April 18, 2026. Its own domain, winnipegrecordandtape.ca, does not resolve from
+  this sandbox, and a MapQuest listing reading "Closed" is a time-of-day status,
+  not a closure. Phone 204-783-7835.
+- **529 Wellington**, 529 Wellington Cres: open and taking bookings. Its OpenTable
+  page is live with roughly 1,900 to 2,000 reviews, lunch Monday to Friday and
+  dinner Monday to Saturday, and it appears in a current Winnipeg holiday-dining
+  roundup. One thing worth a later look: listings refer to a sister restaurant,
+  529 Uptown at 201 Portage, which no page of ours mentions and which is not in
+  the ledger.
+
+**Backfill sweep.** `blog-winnipeg-chinatown-guide.html` swept. One business
+added, Dim Sum Garden on King St, unverified at 2026-01-01; Kum Koon Garden was
+already in the ledger and this page was appended to its `pages`. The Chinatown
+Arch, the Chinese Heritage Garden and the Dynasty Building are civic landmarks
+and take no ledger entry. Ledger now holds 267 businesses.
+
+While reading that post for the sweep, **an unverifiable house fact was removed
+from it**: it claimed Chinatown is "roughly a fifteen-minute drive from the
+Corydon Airbnb". That figure is not in the verified distance table and cannot be
+checked here, so it now reads "a short drive". Both swept pages had their
+`article:modified_time`, `dateModified` and sitemap `<lastmod>` set to today.
+
+**Part 2, new post.** `blog-winnipeg-real-to-reel-film-festival.html`, "Winnipeg
+Real to Reel Film Festival 2027: Feb 16 to 21". First entry of the Events queue;
+no rollover was due and the Refresh queue is empty. Written as a **comparison**,
+the festival set against Festival du Voyageur, which runs February 12 to 21 and
+overlaps it completely from the 16th: indoors against outdoors, what a ticket
+costs and how late you can still decide, what is on the screens, and the trip
+across the city to North Kildonan.
+
+The dates are confirmed on the festival's own site, winnipegfilmfestival.com,
+which also gives the 2026 edition as the 16th annual, so 2027 is the 17th, with
+49 films in five categories and several rooms running as separate theatres.
+**The queue entry's organiser link, realtoreel.ca, does not resolve at all**
+(DNS failure through WebFetch and curl, with and without `www`), the same
+behaviour post-ideas.md already records for redriver.coop. winnipegfilmfestival.com
+is the live domain and is what the post sends readers to; the queue entry should
+carry that domain if the festival is queued again. filmfreeway.com answers 403
+here, so the submission rules, categories and award structure were taken from a
+mirror of the festival's FilmFreeway profile. No 2027 price, venue or film list
+has been published, so the post states none, and the daylight figure for
+February 16 (sunset about 5:48 p.m.) was calculated from published solar tables.
+No drive or walk time between the house and Gateway Road is stated, because that
+destination is not in the verified distance table. Full provenance in
+`post-sources.md`. The post names no commercial business, so it added no ledger
+entries.
+
+Registered in `articles-data.js`, `articles_data.json`, the `blog.html` noscript
+grid and `blogPost` JSON-LD, and `sitemap.xml`; `update-llms.py` run (202 posts);
+`check-blog-listing.py` prints OK.
+
+**Part 2b, events calendar.**
+
+- Added: the Winnipeg Real to Reel Film Festival, February 16 to 21, 2027,
+  `confirmed` on the organiser's published dates. No venue is set on the entry,
+  because the festival has published no 2027 venue; 1315 Gateway Rd is its 2026
+  home and its contact address, and the post says so in those terms.
+- Stale entries: both are single past performances whose series already has
+  future dates on the calendar. Candlelight's November 28 date (6 days past) and
+  the WSO's Handel's Messiah on December 3 (1 day past) were left in place and
+  come out once they are more than 30 days past, per the playbook.
+- Typical entries inside 60 days, all four checked and all four left `typical`:
+  Arctic Glacier Winter Park and the Nestaweya River Trail (theforks.com
+  publishes no 2026-27 opening date; its conditions page 404s), the snow maze at
+  A Maze in Corn (cornmaze.ca says only "Opens: mid January 2027", which the
+  January 15 entry already matches) and the Warming Huts (warminghuts.com has
+  announced nothing for v.2027 beyond registration opening).
+- Events queue: nothing added. The two-to-eight-week window was checked against
+  Canada Life Centre (Harlem Globetrotters January 5 and Hilary Duff January 30,
+  both already posts on the calendar), the Burton Cummings Theatre (Trooper
+  December 30, a post; Nurse John January 24, already queued) and the Centennial
+  Concert Hall (Beetlejuice January 29 to 31, already a post and a calendar
+  entry). Everything found in the window is covered or queued, so the queue keeps
+  its four entries.
+- `update-events.py` run: 109 upcoming events listed, 84 confirmed in the JSON-LD.
+  `events.html` `<lastmod>` set to today.
+
 ## 2026-12-03
 
 **Part 1, businesses verified (6, the stalest batch: one backfilled entry dated

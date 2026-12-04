@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-chinatown-guide.html
 - blog-winnipeg-craft-distilleries.html
 - blog-winnipeg-cycling-routes.html
 - blog-winnipeg-fall-colours.html
@@ -83,6 +82,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-chinatown-guide.html (2026-12-04, one added: Dim Sum Garden on King St, unverified at 2026-01-01; Kum Koon Garden was already in the ledger and this page was appended to its `pages`. The post's only other named places, the Chinatown Arch, the Chinese Heritage Garden and the Dynasty Building, are civic landmarks and do not take ledger entries.)
 - blog-winnipeg-bookstores-record-shops.html (2026-12-03, five added, all unverified at 2026-01-01: McNally Robinson Booksellers (Grant Park) at 1120 Grant Ave, McNally Robinson Booksellers (The Forks), Bison Books at 424 Graham Ave, Into the Music at King St and McDermot Ave, and the Winnipeg Record & Tape Co. at 1079 Wellington Ave. None of the five was in the ledger under any spelling. The post names nothing else in ledger scope; the malls it mentions only as "the big chains at the malls" are unnamed.)
 - blog-winnipeg-blue-bombers.html (2026-12-02, one added: the Polo Park shopping centre, named only as the landmark beside the demolished Canad Inns Stadium, so it went in unverified at 2026-01-01. Cho Ichi Ramen at 1151 Pembina Hwy was already in the ledger and already carried this filename. Everything else the post names is out of ledger scope: Princess Auto Stadium, the University of Manitoba, the Manitoba Bisons, the Blue Bombers and the CFL, Winnipeg Transit and its stations, and Ticketmaster as a national ticketing brand.)
 - blog-winnipeg-best-new-food-spots.html (2026-12-01, no new entries; 17 pages appended. Every business the post names was already in the ledger from an earlier run (Peacock Kitchen & Drinks, Sottobraccio, House of Ma Kitchen + Bar, Dos Pampas Skyline, Shirley's, BabyBaby, Snack Haus, MLYN, Saperavi, Naan Culture, The Green Falafel, Colleen, Skyr, Select Start, SOHO kitchen + wine, Isekai Ramen, Dave and LaVerne's Modern Diner, The Forge Bagel Co., Low Life Barrel House), but seventeen of them did not carry this filename in their pages array, so it was appended. The Forks Market is the only other named place and it is a site, already in the ledger.)
