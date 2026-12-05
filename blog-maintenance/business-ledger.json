@@ -313,6 +313,7 @@
       "name": "Capital K Distillery",
       "address": "3-1680 Dublin Ave",
       "pages": [
+        "blog-winnipeg-craft-distilleries.html",
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
@@ -792,7 +793,8 @@
       "address": "108 Alexander Ave",
       "pages": [
         "blog-best-places-nearby-winnipeg.html",
-        "blog-winnipeg-cocktail-bars-lounges.html"
+        "blog-winnipeg-cocktail-bars-lounges.html",
+        "blog-winnipeg-craft-distilleries.html"
       ],
       "status": "open",
       "last_verified": "2026-11-19"
@@ -1232,7 +1234,7 @@
         "blog-winnipeg-steakhouses-bbq.html"
       ],
       "status": "moved",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-05"
     },
     {
       "name": "Danny's Whole Hog BBQ & Smokehouse",
@@ -1392,7 +1394,7 @@
         "blog-sunday-on-corydon-avenue.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-05"
     },
     {
       "name": "Peking Chinese Food",
@@ -1622,7 +1624,7 @@
         "blog-winnipeg-vietnamese-pho-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-05"
     },
     {
       "name": "Empty Cup",
@@ -1731,7 +1733,7 @@
         "blog-24-hour-winnipeg-budget.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-05"
     },
     {
       "name": "Fergie's Fish 'n Chips (The Forks Market)",
@@ -1740,7 +1742,7 @@
         "blog-24-hour-winnipeg-budget.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-05"
     },
     {
       "name": "Taste of Sri Lanka (The Forks Market)",
@@ -2518,9 +2520,27 @@
     },
     {
       "name": "Dim Sum Garden",
-      "address": "",
+      "address": "245 King St",
       "pages": [
         "blog-winnipeg-chinatown-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "name": "Gather Craft Kitchen & Bar",
+      "address": "145 The Leaf Way, Assiniboine Park",
+      "pages": [
+        "blog-leaf-after-dark-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-05"
+    },
+    {
+      "name": "Shrugging Doctor Beverage Company",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-craft-distilleries.html"
       ],
       "status": "open",
       "last_verified": "2026-01-01"

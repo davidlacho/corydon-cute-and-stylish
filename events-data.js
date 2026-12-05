@@ -119,6 +119,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Leaf After Dark",
+      "url": "/blog-leaf-after-dark-winnipeg.html",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "time": "7 p.m. to 9 p.m.",
+      "venue": "The Leaf, 145 The Leaf Way, Assiniboine Park",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Jets vs Chicago",
       "url": "/blog-winnipeg-jets.html",
       "start": "2026-12-10",
@@ -425,6 +434,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Leaf After Dark: Fleurs de Villes WILD",
+      "url": "/blog-leaf-after-dark-winnipeg.html",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "time": "7 p.m. to 9 p.m.",
+      "venue": "The Leaf, 145 The Leaf Way, Assiniboine Park",
+      "status": "confirmed"
+    },
+    {
       "title": "WSO: From the Inside Out",
       "url": "/blog-wso-from-the-inside-out-winnipeg.html",
       "start": "2027-01-14",
@@ -468,6 +486,15 @@ const EVENTS_DATA = [
       "status": "typical"
     },
     {
+      "title": "Leaf After Dark: Fleurs de Villes WILD",
+      "url": "/blog-leaf-after-dark-winnipeg.html",
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "time": "7 p.m. to 9 p.m.",
+      "venue": "The Leaf, 145 The Leaf Way, Assiniboine Park",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Jets vs Minnesota",
       "url": "/blog-winnipeg-jets.html",
       "start": "2027-01-19",
@@ -482,6 +509,15 @@ const EVENTS_DATA = [
       "start": "2027-01-20",
       "end": "2027-01-24",
       "venue": "Seven venues across Winnipeg",
+      "status": "confirmed"
+    },
+    {
+      "title": "Leaf After Dark: Fleurs de Villes WILD",
+      "url": "/blog-leaf-after-dark-winnipeg.html",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": "7 p.m. to 9 p.m.",
+      "venue": "The Leaf, 145 The Leaf Way, Assiniboine Park",
       "status": "confirmed"
     },
     {

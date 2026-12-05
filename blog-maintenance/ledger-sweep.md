@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-craft-distilleries.html
 - blog-winnipeg-cycling-routes.html
 - blog-winnipeg-fall-colours.html
 - blog-winnipeg-filipino-food-guide.html
@@ -82,6 +81,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-craft-distilleries.html (2026-12-05, one added: Shrugging Doctor Beverage Company, the Manitoba fruit-wine maker with the 100-seat restaurant and wine bar in St. James, unverified at 2026-01-01 because the sweep did not source it. Patent 5 Distillery and Capital K Distillery were already in the ledger and this filename was appended to both. The post names nothing else in ledger scope; the product lines it lists (WPG Vodka, Tall Grass Spirits, Manitoba Moonshine, Made by Manitoba) are brands rather than businesses.)
 - blog-winnipeg-chinatown-guide.html (2026-12-04, one added: Dim Sum Garden on King St, unverified at 2026-01-01; Kum Koon Garden was already in the ledger and this page was appended to its `pages`. The post's only other named places, the Chinatown Arch, the Chinese Heritage Garden and the Dynasty Building, are civic landmarks and do not take ledger entries.)
 - blog-winnipeg-bookstores-record-shops.html (2026-12-03, five added, all unverified at 2026-01-01: McNally Robinson Booksellers (Grant Park) at 1120 Grant Ave, McNally Robinson Booksellers (The Forks), Bison Books at 424 Graham Ave, Into the Music at King St and McDermot Ave, and the Winnipeg Record & Tape Co. at 1079 Wellington Ave. None of the five was in the ledger under any spelling. The post names nothing else in ledger scope; the malls it mentions only as "the big chains at the malls" are unnamed.)
 - blog-winnipeg-blue-bombers.html (2026-12-02, one added: the Polo Park shopping centre, named only as the landmark beside the demolished Canad Inns Stadium, so it went in unverified at 2026-01-01. Cho Ichi Ramen at 1151 Pembina Hwy was already in the ledger and already carried this filename. Everything else the post names is out of ledger scope: Princess Auto Stadium, the University of Manitoba, the Manitoba Bisons, the Blue Bombers and the CFL, Winnipeg Transit and its stations, and Ticketmaster as a national ticketing brand.)

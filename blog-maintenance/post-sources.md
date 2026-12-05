@@ -16,6 +16,62 @@ Newest first.
 
 ---
 
+## blog-leaf-after-dark-winnipeg.html, published 2026-12-05
+
+- **Dates, hours, what is on.** assiniboinepark.ca/events/event/391, the park's
+  own Leaf After Dark page, read 2026-12-05: the evenings are Dec 9, Jan 14,
+  Jan 19 and Jan 21, all 7:00 to 9:00 p.m. at The Leaf; live music in the
+  Mediterranean Biome; handcrafted cocktails; "adults-only evening"; "Leaf After
+  Dark is included with biome admission"; "Tickets are limited. Book in advance";
+  December 9 entertainment is Aaron Hutton and Danny Carroll. The same page says
+  the three January evenings coincide with the global debut of Fleurs de Villes
+  WILD. **The page states no minimum age**, so the post says only "adults only"
+  and gives no number, although a Tourism Winnipeg listing says 18+.
+- **The January ticket rule and the $5 member price.**
+  assiniboinepark.ca/events/event/418, the park's Fleurs de Villes WILD page,
+  read 2026-12-05: Jan 14, 19 and 21, 7 to 9 p.m., adults-only; "a Fleurs de
+  Villes ticket is required to attend Leaf After Dark, and admission into the
+  biomes is included"; member tickets $5 per person, on sale to members only
+  until November 12, not included with a membership. Non-member pricing for those
+  evenings is not published on that page, so the post does not quote one. A
+  Todo Canada listing gives the WILD run as January 14 to 24, 2027 at $5 to
+  $23.30 plus GST; not used, because it is an aggregator.
+- **Biome admission prices and hours.** assiniboinepark.ca/leaf/visit-leaf, read
+  2026-12-05: adults 18 to 59 $17.20 gate / $15.60 online; seniors 60+ and
+  students with valid ID $14.90 / $13.45; children 3 to 17 $9.40 / $8.60; 2 and
+  under free; all before GST. Online tickets are date- and time-specific and
+  non-refundable. Biomes 9 a.m. to 9 p.m. with final entry at 8 p.m.; Gather
+  Craft Kitchen and Bar 11 a.m. to 11 p.m.; coffee bar to 8 p.m.; gift shop to
+  5 p.m.
+- **Biome names.** assiniboinepark.ca/leaf, read 2026-12-05: Hartley and Heather
+  Richardson Tropical Biome, Mediterranean Biome, Babs Asper Display House,
+  Shirley Richardson Butterfly Garden, plus Gather Craft Kitchen & Bar in the
+  building.
+- **Address and parking.** assiniboinepark.ca/leaf/visit-leaf/getting-around,
+  read 2026-12-05: 145 The Leaf Way, southeast corner of Assiniboine Park
+  between Corydon Avenue and Park Boulevard; lot west of The Leaf off Locomotive
+  Drive; lots in front of The Pavilion from Conservatory Drive and Pavilion
+  Crescent; lot at the head of the Terry Fox Fitness Trail off Conservatory
+  Drive; accessible spots in The Leaf's lot and at the front entrance;
+  drop-off loop, nine EV spots, bike racks. The park's Maps & Parking page warns
+  parking inside the park is hard to find during large events and suggests
+  transit or carpooling. The page lists no city bus route; only the seasonal
+  DOMO Trolley, July to October, which the post does not mention.
+- **D19 Corydon.** wtlivewpg.com timetable pages for route D19 and the City of
+  Winnipeg release of 2026-04-29: the route runs between downtown and the
+  Assiniboine Park Zoo loop, with separate timetables "toward Downtown" and
+  "toward the Assiniboine Park Zoo", and its downtown terminal is on Kennedy
+  Street. No fare and no frequency quoted, since the figures found are 2026
+  fares.
+- **Daylight.** Winnipeg's earliest sunsets fall in early December, before 4:30
+  p.m.; the post says only "before half past four", with no exact minute.
+- **Distance from the house.** The verified table in `AGENT-INSTRUCTIONS.md`:
+  Assiniboine Park, 13 min / 8.4 km by car, which is what the post states, and
+  Corydon Avenue at Stafford St, about a ten-minute walk south. A first draft of
+  the closing paragraph said "ten minutes" and was corrected before commit.
+
+---
+
 ## blog-winnipeg-real-to-reel-film-festival.html, published 2026-12-04
 
 - **Dates, edition number and format.** winnipegfilmfestival.com, the festival's

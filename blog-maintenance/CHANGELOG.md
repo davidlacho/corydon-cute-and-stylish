@@ -7,6 +7,116 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-05
+
+**Part 1, businesses verified (6, the stalest batch: Dim Sum Garden at
+2026-01-01 from yesterday's sweep, plus the five oldest 2026-11-11 entries).**
+No closures. One move recorded that predates our page, and one page edit.
+
+- **Dim Sum Garden**: open, and **the blank address is now filled: 245 King St**.
+  The restaurant moved across King Street from 268 to 245, which a dated 2023
+  Winnipeg food-blog revisit describes as "simply a move from their former
+  location across the street", and a live Skip The Dishes storefront for "Dim Sum
+  Garden (King)" carries 245 King St with a full current menu. Directory listings
+  still showing 268 King St are stale. `blog-winnipeg-chinatown-guide.html` said
+  only "a few doors down" from Kum Koon Garden; it now reads "a few doors down at
+  245 King Street", which is what the search-demand notes ask for on food pages
+  that lose clicks to the map pack. Note for a later run: a separate Dim Sum
+  Garden trades at 2677 Pembina Hwy and is not in the ledger.
+- **The Keg**: still **moved**, and the page's wording still holds. thekeg.com's
+  own Donald Street location page exists and reads "OPENING SOON", 185 Donald
+  Street, R3C 1M3, with no hours and no opening date.
+  `blog-winnipeg-steakhouses-bbq.html` already says the Garry Street room closed
+  at the end of July 2026 and that 185 Donald "has not opened yet", so nothing
+  needed changing. Status left as `moved` until it opens.
+- **Tim Hortons (949 Corydon Ave)**: open. Tim Hortons' own store locator serves
+  the 949 Corydon Ave (Unit 2) page, phone 204-284-5411, dine-in 5 a.m. to
+  11 p.m. Monday to Friday and 6 a.m. to 11 p.m. at weekends, drive-thru listed
+  as closed. Our pages quote no hours for it, so no page change.
+- **Pho Binh Minh**, 101-819 Sargent Ave: open. Its Uber Eats storefront is live
+  at the same unit and address on a 4.6 rating from more than 180 ratings, and a
+  restaurant page gives 11 a.m. to 9 p.m. daily except Tuesday, closed. Phone
+  204-505-1505.
+- **Baked Expectations**, 161 Osborne St: open. Current listings agree on noon
+  to 10 p.m. Sunday to Thursday and noon to 11 p.m. Friday and Saturday, phone
+  204-452-5176. A 2017-vintage listing showing midnight closings is stale.
+  `blog-24-hour-winnipeg-budget.html` quotes no hours for it.
+- **Fergie's Fish 'n Chips (The Forks Market)**: open. The Forks' own
+  eat-and-drink page for the stall is live with 11 a.m. to 8 p.m. daily and
+  phone 204-942-9444. A directory gives the unit as 142-1 Forks Market Rd; the
+  ledger address was left at the market's own street address, since The Forks
+  does not publish the unit.
+
+**Backfill sweep.** `blog-winnipeg-craft-distilleries.html` swept. One business
+added, Shrugging Doctor Beverage Company, unverified at 2026-01-01; Patent 5
+Distillery and Capital K Distillery were already in the ledger and this filename
+was appended to both. Ledger now holds 269 businesses.
+
+**Part 2, new post.** `blog-leaf-after-dark-winnipeg.html`, "Leaf After Dark
+Winnipeg: Dec 9 and January Dates, Tickets". First entry of the Events queue; no
+rollover was due and the Refresh queue is still empty, so the every-third-run
+refresh rule was skipped. Written as an **explainer**, because the one thing a
+visitor has to work out is which ticket admits them, and the answer is not the
+same in December as in January.
+
+**The queue entry's dates were wrong and were corrected from the organiser.** It
+carried the event as a continuous run, "December 9, 2026 to January 21, 2027".
+Assiniboine Park's own Leaf After Dark page lists four separate evenings:
+Wednesday December 9, Thursday January 14, Tuesday January 19 and Thursday
+January 21, each 7 to 9 p.m. Everything on the page came from assiniboinepark.ca
+today: December is included with ordinary biome admission (adult $15.60 online,
+$17.20 at the gate, before GST; seniors 60+ and students $13.45 / $14.90), while
+the three January evenings require a Fleurs de Villes ticket, which includes
+biome entry, with member tickets at $5 a person that a membership does not cover.
+Also sourced: live music in the Mediterranean Biome with Aaron Hutton and Danny
+Carroll on December 9, the four indoor spaces by name, 145 The Leaf Way in the
+park's southeast corner between Corydon Avenue and Park Boulevard, the parking
+lots and which one is nearest, biome hours of 9 a.m. to 9 p.m. with last entry at
+eight, and Gather Craft Kitchen and Bar serving until 11 p.m.
+
+Two things deliberately left off the page. **No minimum age**: the park says only
+"adults-only", and the 18+ figure appears solely on a Tourism Winnipeg listing,
+so the post says "adults only" and no number. **No transit fare**: the sourced
+figures are 2026 fares and these evenings run into 2027. The D19 Corydon is named
+because the City's own material and the route's timetables put it between the
+Kennedy Street terminal downtown and the zoo loop inside Assiniboine Park. The
+closing drive time is the verified 13 minutes / 8.4 km from the table in the
+playbook; a first draft said ten minutes and was corrected before commit.
+
+Image: Unsplash photo-1780458066140-e7cc87abd12c, palms under a conservatory
+glass roof, checked unused and HTTP 200. `images/guidebook-winnipeg-37-the-leaf.jpg`
+is the better photo but `blog-winnipeg-with-kids-indoor.html` already uses it, and
+hero photos are not shared.
+
+**Part 2b, events calendar.** Four entries added for the new post, all confirmed:
+Leaf After Dark on 2026-12-09, and Leaf After Dark: Fleurs de Villes WILD on
+2027-01-14, 2027-01-19 and 2027-01-21. Calendar now at 112 upcoming entries
+listed on `events.html`, 87 confirmed in the JSON-LD.
+
+- **Stale entries (3), all left in place** because none is yet 30 days past and
+  each is a single dated performance whose next edition is a year out: Candlelight
+  Hans Zimmer (ended 2026-11-28), WSO Handel's Messiah (2026-12-03) and Amero
+  Little Christmas (2026-12-04). The Candlelight series already has future
+  entries on the calendar, so that post needs no refresh.
+- **Typical entries starting within 60 days, all four checked and all left
+  typical.** The Forks has published no opening date for the Arctic Glacier
+  Winter Park, the Nestaweya River Trail or the warming huts; its site is still
+  on "Trail Together" fundraising and a conditions page. cornmaze.ca says only
+  "mid January 2027" for the snow maze, with The Den opening in February, so the
+  2027-01-15 start stays a typical window.
+- **One date checked and found correct.** A search extract claimed
+  winterruptionwpg.ca now says "January 19-24" for 2027. The organiser's own page,
+  read directly, says "January 20-24, 2027", which is what
+  `blog-winterruption-winnipeg.html` and the calendar already carry. No change.
+- **Events queue refill.** One event added: New Year's Day at The Forks, Friday
+  January 1, 2027, from The Forks' own January calendar. Canada Life Centre,
+  the Burton Cummings Theatre and The Forks were all read for December 19 to
+  January 30 and everything else they list is already covered by a post and a
+  calendar entry (Harlem Globetrotters, Hilary Duff, Choir! Choir! Choir!,
+  JP Hoe, Trooper, Nurse John, Winterruption). The Borealis Beading Circle on
+  January 10 was skipped as a small recurring programme. centennialconcerthall.com
+  returned 404 on its /events/ path this run.
+
 ## 2026-12-04
 
 **Part 1, businesses verified (6, the stalest batch: the five entries added by
