@@ -117,6 +117,22 @@ listed on `events.html`, 87 confirmed in the JSON-LD.
   January 10 was skipped as a small recurring programme. centennialconcerthall.com
   returned 404 on its /events/ path this run.
 
+**Part 3, pa11y and deploy.** Four pages checked against WCAG2AA after the
+deploy landed, all with **0 errors**:
+`https://staywinnipeg.ca/blog-leaf-after-dark-winnipeg.html`,
+`https://staywinnipeg.ca/blog.html`, `https://staywinnipeg.ca/events.html` and
+`https://staywinnipeg.ca/blog-winnipeg-chinatown-guide.html`. The run's work went
+to `main` in one commit (95a4d15), and HEAD and `origin/main` match. The GitHub
+Pages workflow ran on that commit and finished successfully; the new post, the
+blog listing and the events page all answer 200 live, and the post appears in the
+deployed `blog.html` grid and `articles-data.js`.
+
+**Sandbox note.** The container checked this run out on a session branch,
+`claude/dazzling-mayer-etbldv`, rather than `main`. The work was moved to `main`
+before committing, as the playbook requires, and the empty local session branch
+was deleted afterwards. No remote branch other than `main` exists, so there was
+nothing to prune.
+
 ## 2026-12-04
 
 **Part 1, businesses verified (6, the stalest batch: the five entries added by
