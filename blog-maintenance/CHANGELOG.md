@@ -143,6 +143,27 @@ count is flat because the Sesame Street Live date passed as this one was added.
   `new-years-day-at-the-forks`, and `royal-mtc-intrepid-winnipeg`, the Intrepid
   run at Royal MTC from January 13 to February 6, 2027, which is next in line.
 
+**Part 3, pa11y and deploy.** Four pages checked against WCAG2AA after the deploy
+landed, all with **0 errors**:
+`https://staywinnipeg.ca/blog-nurse-john-winnipeg.html`,
+`https://staywinnipeg.ca/blog.html`, `https://staywinnipeg.ca/events.html` and
+`https://staywinnipeg.ca/blog-winnipeg-craft-distilleries.html`. The run's work
+went to `main` in two commits, 90d2ee6 and 99bbef5: the second softened two block
+counts on Portage Avenue in the new post that had been written as specific when
+nothing sourced them, which should have been caught in the editing pass before
+the first commit. HEAD and `origin/main` match. The GitHub Pages workflow ran on
+99bbef5 and finished successfully; all four pages answer 200 live, the new post
+appears in the deployed `blog.html` grid and `articles-data.js`, the Nurse John
+entry is on the deployed `events.html`, and the craft distilleries page carries
+the new Berry Street address.
+
+**Sandbox note.** The container checked this run out on a session branch,
+`claude/dazzling-mayer-538vpx`, which was five commits behind the local `main`
+ref but identical to `origin/main`. The work was moved onto `main` before
+committing, as the playbook requires, and the local session branch was deleted
+afterwards. The matching remote branch had already been removed, so
+`origin/main` is the only remote branch and there was nothing to prune.
+
 ## 2026-12-05
 
 **Part 1, businesses verified (6, the stalest batch: Dim Sum Garden at
