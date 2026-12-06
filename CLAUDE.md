@@ -199,7 +199,7 @@ engines and AI search quote.
 - Use `<h1>` only once for the main title (in article-header)
 - Use `<h2>` for major sections
 - Use `<h3>` for subsections within h2 sections
-- Headings use Playfair Display font automatically
+- Headings use Fraunces automatically
 
 ### Paragraphs
 
@@ -548,7 +548,7 @@ Search the repo for the old total (`"X guest reviews"`, `reviewCount": "X"`) and
 **`index.html`**
 - Meta tags: `description`, `DC.description`, `og:description`, `twitter:description`
 - `<title>`-adjacent meta: `description` also feeds the WebPage `"description"` in the `@graph` JSON-LD
-- Visible copy: the facts strip (`Guest reviews`), the "A Guest favourite" feature, the reviews
+- Visible copy: the facts strip (`Guest reviews`), the reviews
   heading paragraph and `.reviews-score__label`, and the FAQ answer "How is the house rated?"
   (that question is not in the FAQPage JSON-LD)
 
@@ -670,7 +670,7 @@ Copy any recent `blog-*.html` (for example `blog-rainy-day-winnipeg-itinerary.ht
 
 2. **Shared Styles**: All blog posts and blog.html MUST use the shared stylesheet:
    ```html
-   <link rel="stylesheet" href="/blog-styles.css">
+   <link rel="stylesheet" href="/blog-styles.min.css">
    ```
    - Do NOT include inline `<style>` blocks in blog posts
    - The shared CSS includes comprehensive mobile responsive styles
