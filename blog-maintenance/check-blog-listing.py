@@ -7,7 +7,7 @@ refreshes a post:
 It treats articles-data.js as the source of truth and checks, for every post:
   - the blog-*.html file exists
   - articles_data.json has the same entry (same title and description)
-  - blog.html has a <noscript> article card for it, with matching title and
+  - blog.html has an article card (from build-blog-index.py) for it, with matching title and
     description
   - blog.html has a BlogPosting entry in the "blogPost" JSON-LD array, with
     matching headline and description
@@ -59,7 +59,7 @@ for m in re.finditer(
     h2 = re.search(r"<h2>(.*?)</h2>", body, re.S)
     p = re.search(r"<p>(.*?)</p>", body, re.S)
     if m.group(1) in cards:
-        problems.append(f"blog.html noscript has two cards for {m.group(1)}")
+        problems.append(f"blog.html has two cards for {m.group(1)}")
     cards[m.group(1)] = (h2.group(1) if h2 else "", p.group(1) if p else "")
 
 ld = {}
@@ -91,7 +91,7 @@ for url, a in by_url.items():
         problems.append(f"{url}: articles_data.json title/description differs from articles-data.js")
     c = cards.get(url)
     if not c:
-        problems.append(f"{url}: no noscript card in blog.html")
+        problems.append(f"{url}: no card in blog.html (run build-blog-index.py)")
     else:
         if norm(c[0]) != title:
             problems.append(f"{url}: blog.html card title differs from articles-data.js")
@@ -108,7 +108,7 @@ for url, a in by_url.items():
     if url not in sitemap:
         problems.append(f"{url}: missing from sitemap.xml")
 
-for name, urls in (("noscript card", cards), ("blogPost JSON-LD entry", ld), ("articles_data.json entry", legacy)):
+for name, urls in (("blog.html card", cards), ("blogPost JSON-LD entry", ld), ("articles_data.json entry", legacy)):
     for url in sorted(set(urls) - set(by_url)):
         problems.append(f"{url}: has a blog.html/articles_data.json {name} but is not in articles-data.js")
 
@@ -116,7 +116,7 @@ for name, urls in (("noscript card", cards), ("blogPost JSON-LD entry", ld), ("a
 # which records the click before forwarding. Flag any direct href to the listing.
 import glob as _glob
 _direct = re.compile(r"""href\s*[:=]\s*["']https?://(?:www\.)?airbnb\.(?:ca|com)/(?:rooms/716340250371431352|h/corydon-cute-and-stylish)""")
-for _f in sorted(_glob.glob("*.html") + ["blog-components.js", "load-components.js", "src/index-app.jsx"]):
+for _f in sorted(_glob.glob("*.html") + ["site.js", "home.js", "blog-index.js", "events-calendar.js", "partials/nav.html", "partials/footer.html"]):
     if _f in ("book-now.html", "reviews-now.html") or not os.path.exists(_f):
         continue
     for _n, _line in enumerate(open(_f, encoding="utf-8"), 1):
@@ -128,5 +128,5 @@ if problems:
     for p in problems:
         print("  " + p)
     sys.exit(1)
-print(f"OK: all {len(by_url)} posts are listed in articles_data.json, the blog.html noscript grid, "
+print(f"OK: all {len(by_url)} posts are listed in articles_data.json, the blog.html card grid, "
       "the blogPost JSON-LD and sitemap.xml, with matching titles and descriptions")

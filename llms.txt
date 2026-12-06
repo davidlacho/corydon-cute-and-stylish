@@ -290,7 +290,7 @@ When adding guest reviews, update **every** file below. Two counts are tracked s
 - FAQ JSON-LD entries mentioning review count
 - `#seo-content` hidden SEO paragraphs
 - Property overview copy (`"Rated … from X guest reviews"`, `"With X guest reviews"`)
-- Homepage React reviews carousel and Guest favourite badge read from `#guest-reviews-data` automatically, no separate React count edits needed
+- The homepage reviews row (home.js) reads `#guest-reviews-data` automatically; the counts in the visible homepage copy are plain text and are edited by hand
 
 ### `blog-corydon-cute-stylish-winnipeg-airbnb.html`
 - Meta tags: `description`, `og:description`, `twitter:description`
@@ -302,7 +302,7 @@ When adding guest reviews, update **every** file below. Two counts are tracked s
 - JSON-LD `"blogPost"` array entry description for the Corydon post
 
 ### `articles-data.js`
-- `description` for `/blog-corydon-cute-stylish-winnipeg-airbnb.html` (React blog listing)
+- `description` for `/blog-corydon-cute-stylish-winnipeg-airbnb.html` (source of the blog.html card)
 
 ### `articles_data.json`
 - Same Corydon post `description` (legacy fallback, keep in sync with `articles-data.js`)

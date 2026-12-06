@@ -75,102 +75,74 @@ posts on the staywinnipeg.ca website.
 <meta name="twitter:image" content="[Full URL to hero image]">
 ```
 
-### 5. Required Links and Fonts
+### 5. Required Links, Fonts, Stylesheet and Script
 
 ```html
 <link rel="icon" type="image/png" href="/home-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" as="style">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Libre+Franklin:wght@400;500;600&display=swap" as="style">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
+
+<link rel="stylesheet" href="/blog-styles.min.css">
+<script src="/site.js" defer></script>
 ```
 
-### 6. CSS Styles
+Use `<html lang="en-CA" class="no-js">`; `site.js` swaps it to `js`.
 
-- All blog posts MUST link to the shared stylesheet: `<link rel="stylesheet" href="/blog-styles.css">`
-- Do NOT include inline `<style>` blocks in individual blog post HTML files.
-- The `blog-styles.css` file includes all necessary styles for navigation, article layout, typography, highlight boxes, footer, and the floating book button, along with mobile responsiveness.
+### 6. CSS
 
-#### CSS Minification (Performance Optimization)
+- `blog-styles.css` is the shared stylesheet for **every** page: tokens, type,
+  header, footer, buttons, article layout, callouts, guide cards, calendar base.
+  Pages link the minified copy, `/blog-styles.min.css`.
+- `styles.css` holds homepage-only rules; `index.html` loads
+  `/blog-styles.min.css` and then `/styles.min.css`.
+- `events-styles.css` holds calendar rules for `events.html` (`/events-styles.min.css`).
+- Never put a `<style>` block or `style=""` attribute in a page.
+- Edit the source `.css`, never the `.min.css`, and regenerate after every change:
+  ```bash
+  npx --yes csso-cli blog-styles.css -o blog-styles.min.css
+  npx --yes csso-cli styles.css -o styles.min.css
+  npx --yes csso-cli events-styles.css -o events-styles.min.css
+  ```
+- The house style (palette, no gradients or shadows, square corners except the
+  shared arch and sun motifs, motion rules) is in
+  `blog-maintenance/AGENT-INSTRUCTIONS.md` under "House style".
 
-**IMPORTANT: The site uses minified CSS files for production to reduce payload size and improve page load performance.**
+### 7. No React, no framework (owner's preference, 2026-12-06)
 
-**Minified CSS Files:**
-- `styles.min.css` - Main site stylesheet (used by `index.html`)
-- `blog-styles.min.css` - Blog stylesheet (used by `blog.html`)
+The site is static HTML. Every word a reader or crawler needs is in the HTML
+file; JavaScript only enhances it. There is no React, no JSX, no build step
+and no `<div id="root">`. Do not reintroduce them.
 
-**Source CSS Files (for editing):**
-- `styles.css` - Source file for main site styles
-- `blog-styles.css` - Source file for blog styles
+| Script | Loaded by | What it does |
+| --- | --- | --- |
+| `/site.js` | every page | GA4, `no-js` to `js`, mobile menu drawer, header hairline on scroll, `data-reveal` scroll reveal |
+| `/home.js` | `index.html` | photo slideshow, reviews row from `#guest-reviews-data`, lazy Leaflet map |
+| `/blog-index.js` | `blog.html` | filter, sort, hides posts dated after the visitor's local day |
+| `/events-calendar.js` | `events.html` | day, week and month calendar from `events-data.js` |
 
-**When Making Style Changes:**
+### 8. Page Skeleton (posts)
 
-1. **ALWAYS edit the source `.css` file** (e.g., `styles.css` or `blog-styles.css`), NOT the minified `.min.css` files
-2. **After EVERY CSS change, ALWAYS regenerate the minified version with `npx` before finishing the task** using the following command:
-   ```bash
-   npx --yes csso-cli [source-file].css -o [source-file].min.css
-   ```
-   Examples:
-   ```bash
-   # Minify main stylesheet
-   npx --yes csso-cli styles.css -o styles.min.css
-   
-   # Minify blog stylesheet
-   npx --yes csso-cli blog-styles.css -o blog-styles.min.css
-   ```
-3. **HTML files reference the minified versions:**
-   - `index.html` uses `/styles.min.css`
-   - `blog.html` uses `/blog-styles.min.css`
-   - Individual blog posts still reference `/blog-styles.css` (can be updated to `.min.css` later if needed)
-
-**Why Minification:**
-- Reduces file size by ~30% (e.g., 45KB → 31KB for styles.css)
-- Improves page load performance
-- Reduces network payload size (meets Lighthouse performance recommendations)
-- Better user experience, especially on slower connections
-
-**Note:** The minified files are production-ready and maintain all functionality. Always test after regenerating minified CSS to ensure styles work correctly.
-
-### 7. React Setup (Required)
-
-All blog posts use React from the self-hosted copies in `/vendor/`, following the same approach as `index.html`. Include these scripts in the `<head>` section:
+The shared header and footer are stamped into each page between marker
+comments by `blog-maintenance/apply-chrome.py` from `partials/nav.html` and
+`partials/footer.html` (the footer partial also holds the land acknowledgement
+and the mobile "Book on Airbnb" bar). A new post only needs the empty markers:
 
 ```html
-<!-- Load React libraries with defer for non-blocking execution (self-hosted copies of React 18.3.1) -->
-<script src="/vendor/react.production.min.js" defer></script>
-<script src="/vendor/react-dom.production.min.js" defer></script>
-
-<!-- Load shared blog components -->
-<script src="/blog-components.js" defer></script>
-```
-
-Do NOT load React from unpkg.com and do NOT load `@babel/standalone`. The unpkg URLs
-redirect (two extra round trips on the critical path) and Babel added ~650 KB and about
-two seconds of JavaScript execution on mobile. Blog post scripts use `React.createElement`
-only, so no compiler is needed; write them as `<script type="text/javascript" defer>`.
-
-### 8. React Component Structure
-
-Blog posts use React to render Navigation, Footer, and FloatingBookButton components. The article content is extracted from the HTML and rendered by React.
-
-**Required Structure:**
-
-```html
-<body>
+<body class="page-article">
     <a href="#main-content" class="skip-link">Skip to main content</a>
-    <!-- React will render here -->
-    <div id="root"></div>
-    
-    <!-- Article content (accessible to React and noscript fallback) -->
-    <main id="article-content">
+    <!-- site-nav --><!-- /site-nav -->
+
+    <main id="main-content">
         <article class="container">
             <div class="article-header">
-                <a href="https://staywinnipeg.ca/blog.html" class="back-link">← Back to Blog</a>
+                <a href="https://staywinnipeg.ca/blog.html" class="back-link">Back to blog</a>
                 <h1>[Post Title]</h1>
                 <div class="article-meta">
-                    <span>[Emoji] Category</span> • <span>⏱️ X min read</span> • <span>📅 Month Day, Year</span>
+                    <span>Category</span> • <span>X min read</span> • <span>Month Day, Year</span>
                 </div>
             </div>
 
@@ -179,124 +151,44 @@ Blog posts use React to render Navigation, Footer, and FloatingBookButton compon
             </div>
 
             <div class="article-body">
-                <!-- Content goes here -->
+                <!-- Content goes here. The first <p> is styled as the lede:
+                     make it the direct answer to the post's main question. -->
             </div>
         </article>
     </main>
-    
-    <noscript>
-        <!-- Fallback for no JavaScript -->
-        <div id="nav-placeholder"></div>
-        <div id="footer-placeholder"></div>
-        <script src="/load-components.js"></script>
-    </noscript>
 
-    <!-- React App for Blog Post -->
-    <script type="text/javascript" defer>
-        const { useState, useEffect } = React;
+    <!-- site-footer --><!-- /site-footer -->
 
-        function BlogPostApp() {
-            const [articleContent, setArticleContent] = useState(null);
-
-            useEffect(() => {
-                // Find the article element from the hidden main element
-                const mainEl = document.getElementById('article-content');
-                const articleEl = mainEl ? mainEl.querySelector('article') : null;
-                
-                if (articleEl) {
-                    // Clone and extract the article HTML
-                    const clone = articleEl.cloneNode(true);
-                    setArticleContent(clone.innerHTML);
-                    // Hide the original after extracting
-                    if (mainEl) mainEl.style.display = 'none';
-                }
-            }, []);
-
-            if (!articleContent) {
-                // Still loading
-                return React.createElement('div', null,
-                    React.createElement(Navigation),
-                    React.createElement('main', { id: 'main-content' },
-                        React.createElement('div', { className: 'container' },
-                            React.createElement('p', null, 'Loading...')
-                        )
-                    ),
-                    React.createElement(Footer),
-                    React.createElement(FloatingBookButton)
-                );
-            }
-
-            return React.createElement('div', null,
-                React.createElement(Navigation),
-                React.createElement('main', { id: 'main-content' },
-                    React.createElement('article', {
-                        className: 'container',
-                        dangerouslySetInnerHTML: { __html: articleContent }
-                    })
-                ),
-                React.createElement(Footer),
-                React.createElement(FloatingBookButton)
-            );
-        }
-
-        // Wait for React to load, then render
-        function initBlogPostApp() {
-            if (typeof React !== 'undefined' && typeof ReactDOM !== 'undefined') {
-                const root = ReactDOM.createRoot(document.getElementById('root'));
-                root.render(React.createElement(BlogPostApp));
-            } else {
-                setTimeout(initBlogPostApp, 100);
-            }
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initBlogPostApp);
-        } else {
-            initBlogPostApp();
-        }
-    </script>
+    <!-- JSON-LD blocks (see below) -->
 </body>
 ```
 
-**Critical Requirements:**
-- **Skip link MUST be present**: `<a href="#main-content" class="skip-link">Skip to main content</a>` immediately after `<body>` tag
-- The article content MUST be in a `<main id="article-content">` element (NOT inside noscript) so React can extract it
-- The `<main id="article-content">` should contain a single `<article class="container">` with all the article content
-- **React main element MUST have id**: `React.createElement('main', { id: 'main-content' }, ...)` - this is REQUIRED for accessibility (skip links target this)
-- React components (Navigation, Footer, FloatingBookButton) are automatically rendered - you do NOT need to include them manually
-- The React app script (`BlogPostApp`) MUST be included before the closing `</body>` tag
-- The `<div id="root"></div>` MUST exist in the body for React to render into
-- The noscript fallback is for users without JavaScript - it loads navigation/footer via `/load-components.js`
-- All React code uses `React.createElement` (not JSX); there is no JSX compiler on blog pages
-- **Navigation and Footer will NOT show if the React app script is missing or if React fails to load**
-- Do NOT include `<div id="footer-placeholder"></div>` or `<div id="nav-placeholder"></div>` outside of the `<noscript>` tag - React handles this automatically
-- **Smooth Transitions**: The site uses smooth fade transitions to prevent content flash when React loads. The transition function (`window.hideNoscriptWhenReady`) is automatically included in all blog posts
+Then run `python3 blog-maintenance/apply-chrome.py` to fill the markers. To
+change the header or footer on every page, edit the partial and run the same
+script; `--check` exits 1 if any page is out of date.
 
-## Homepage JSX build (index.html)
+## Homepage (index.html)
 
-The homepage React app is written in JSX and lives in `src/index-app.jsx`. It is
-pre-compiled to `/app.js` (loaded by `index.html` with `defer`); the browser never
-runs Babel. **Edit `src/index-app.jsx`, never `app.js`, and rebuild after every change:**
+The homepage is hand-maintained static HTML. Its sections are headed by the
+questions guests ask (what the house is like, what guests say, amenities, what
+is nearby, FAQ), each opening with a direct answer, which is what answer
+engines and AI search quote.
 
-```bash
-# one-time, in a scratch directory outside the repo
-npm i @babel/core @babel/preset-react terser
-# build (run from the repo root; adjust the path to where the packages were installed)
-node -e "const b=require('@babel/core'),fs=require('fs');fs.writeFileSync('app.js',b.transformSync(fs.readFileSync('src/index-app.jsx','utf8'),{presets:[['@babel/preset-react',{runtime:'classic'}]],babelrc:false,configFile:false}).code)"
-npx terser app.js -c -m -o app.js
-```
-
-Commit `src/index-app.jsx` and `app.js` together. Notes that matter when editing it:
-
-- Hero slideshow photos are served as WebP with `srcset` (`images/<name>-800w.webp` and
-  `images/<name>-1200w.webp`, generated from the JPG with Pillow at quality ~78). When a
-  photo is added, generate both WebP sizes; the JPG stays as the `og:image` source.
-- The first photo (`...-00001.jpg`) is pinned to the front of the shuffled order because
-  `index.html` preloads its WebP; keep the `<link rel="preload">` and `HERO_SIZES` in sync.
-- Only the current, next and previous slides are fetched; do not reintroduce a
-  "load all images in the background" loop.
-- The reviews slider renders the 30 most recent reviews (`REVIEW_SLIDER_LIMIT`); all
-  reviews still ship in the JSON-LD.
+- The FAQ is visible `<details>` markup; the `FAQPage` JSON-LD in `<head>` must
+  carry the same questions and answers word for word (the rating question is
+  deliberately left out of the JSON-LD). Change both together.
+- Structured data is one `@graph` (Organization, WebSite, WebPage,
+  LodgingBusiness with an Accommodation) plus the FAQPage. No `aggregateRating`
+  or `review` markup anywhere (see "Review Update Workflow").
+- Hero slideshow photos are served as WebP (`images/<name>-800w.webp` and
+  `-1200w.webp`, generated from the JPG with Pillow at quality ~78). The photo
+  list and alt text live in `PHOTOS` in `home.js`. Photo `...-00001` is the
+  static first image in the HTML and is preloaded in `<head>`; keep the
+  preload's `imagesizes` equal to `HERO_SIZES` in `home.js`. Only the current,
+  next and previous photos are fetched.
+- The reviews row renders the 30 newest five-star reviews from
+  `#guest-reviews-data`; all reviews stay in that JSON block.
+- The guide count (`<!-- article-count -->`) is updated by `build-blog-index.py`.
 - The site is served by GitHub Pages, which ignores `_headers` and `.htaccess` and sends
   `Cache-Control: max-age=600` for everything. Long cache lifetimes need a CDN in front.
 
@@ -366,21 +258,18 @@ Commit `src/index-app.jsx` and `app.js` together. Notes that matter when editing
 - Recommended size: 1200x800px for hero images
 - **Tall, narrow images** (e.g. newspaper clippings, vertical scans): wrap the `<img>` in `<figure class="article-figure--clipping">...</figure>` so the image stays centred, keeps a sensible max width, and is not upscaled to full column width (styles live in `blog-styles.css`)
 
-## Footer Structure (Required)
+## Footer (Required, automatic)
 
-The Footer is rendered by React using the `Footer` component from `/blog-components.js`. You do NOT need to manually include footer HTML in blog posts - React handles this automatically.
+The footer comes from `partials/footer.html`, stamped by `apply-chrome.py`. It
+holds the guide links, site and legal links, the registration number, the
+mobile "Book on Airbnb" bar and the **land acknowledgement**, which is required
+on every page:
 
-**IMPORTANT:** The land acknowledgement is REQUIRED and is automatically included in the Footer component. The Footer component includes:
-
-- Footer links (Home, Features, Reviews, Amenities, Nearby, Blog, Book Now)
-- Copyright notice
-- Airbnb listing link
-- Registration details
-- **Land acknowledgement** (required for all blog posts)
-
-The land acknowledgement text: "We acknowledge that we are on Treaty 1 territory, the traditional lands of the Anishinaabe, Cree, Oji-Cree, Dakota, and Dene peoples, and the homeland of the Métis Nation."
+"We acknowledge that we are on Treaty 1 territory, the traditional lands of the Anishinaabe, Cree, Oji-Cree, Dakota, and Dene peoples, and the homeland of the Métis Nation."
 
 ## JSON-LD Structured Data (Required for SEO)
+
+Every post carries two blocks: the `BlogPosting` and a `BreadcrumbList`.
 
 ```html
 <script type="application/ld+json">
@@ -389,51 +278,44 @@ The land acknowledgement text: "We acknowledge that we are on Treaty 1 territory
     "@type": "BlogPosting",
     "headline": "[Post Title]",
     "description": "[SEO description]",
-    "author": {
-        "@type": "Person",
-        "name": "Stay Winnipeg"
-    },
+    "author": {"@type": "Organization", "name": "Stay Winnipeg", "url": "https://staywinnipeg.ca/"},
     "datePublished": "YYYY-MM-DD",
     "dateModified": "YYYY-MM-DD",
     "publisher": {
-        "@type": "Organization",
-        "name": "Stay Winnipeg"
+        "@type": "Organization", "name": "Stay Winnipeg", "url": "https://staywinnipeg.ca/",
+        "logo": {"@type": "ImageObject", "url": "https://staywinnipeg.ca/home-icon.png"}
     },
-    "image": "[Full URL to hero image]",
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://staywinnipeg.ca/blog-[topic].html"
-    }
+    "image": "[Full https:// URL to hero image]",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://staywinnipeg.ca/blog-[topic].html"},
+    "inLanguage": "en-CA"
+}
+</script>
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Stay Winnipeg", "item": "https://staywinnipeg.ca/"},
+        {"@type": "ListItem", "position": 2, "name": "Winnipeg guides", "item": "https://staywinnipeg.ca/blog.html"},
+        {"@type": "ListItem", "position": 3, "name": "[Post Title]", "item": "https://staywinnipeg.ca/blog-[topic].html"}
+    ]
 }
 </script>
 ```
 
-## Floating Book Now Button (Required)
-
-```html
-<a 
-    href="/book-now.html?source=floating-button"
-    class="floating-book-button"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Book your stay on Airbnb - opens in new tab"
->
-    Book Now
-</a>
-```
+`og:image` and `twitter:image` must be absolute `https://staywinnipeg.ca/...` URLs.
 
 ## Post-Creation Checklist
 
 After creating a new blog post, you MUST:
 
-1. ✅ **Ensure React setup is correct**
-   - Include React CDN scripts in the `<head>` section
-   - Include the React app script before closing `</body>` tag
-   - The land acknowledgement is automatically included via the Footer component (no manual action needed)
+1. ✅ **Fill the header and footer**
+   - Run `python3 blog-maintenance/apply-chrome.py` (the post needs the empty
+     `site-nav` and `site-footer` marker pairs).
 
 2. ✅ Add the post to `articles-data.js`
    - Add article metadata to `/articles-data.js` in the `ARTICLES_DATA` array
-   - The article will automatically appear in `blog.html` via React filtering
+   - Its card in `blog.html` is generated from this entry by `build-blog-index.py` (step 4)
    - Format for articles-data.js:
    ```javascript
    {
@@ -450,7 +332,6 @@ After creating a new blog post, you MUST:
 
 3. ✅ **CRITICAL: Add JSON-LD entry to `blog.html` structured data section**
    - **MUST be added to the `blogPost` array in the JSON-LD structured data** (around line 1116 in blog.html)
-   - This is in the NON-JS part of blog.html (the JSON-LD script tag, NOT the React code)
    - Format:
    ```json
    {
@@ -470,34 +351,11 @@ After creating a new blog post, you MUST:
    - **Location**: Find the `<script type="application/ld+json">` tag with `"@type": "Blog"` and add to the `"blogPost": [...]` array
    - **VERIFY**: After adding, check that ALL blog posts from `articles-data.js` are represented in this array
 
-4. ✅ **CRITICAL: Add the post to `blog.html` noscript section**
-   - **MUST be added to the `<noscript>` section in `blog.html`** (starts around line 199)
-   - This provides a fallback for users without JavaScript enabled
-   - **Location**: Find the appropriate category section within the `<noscript>` tag:
-     - Hosting posts: After the "🏠 Hosting & Design" header (around line 324)
-     - Winnipeg posts: After the "📍 Winnipeg Guides" header (around line 254 or 428)
-     - Travel posts: After the "🌍 Travel Experiences" header (around line 906)
-   - Format (match the existing article card structure):
-   ```html
-   <!-- Article: [Title] -->
-   <a href="/blog-[topic].html" class="article-card" data-category="[category]" data-date="YYYY-MM-DD" data-title="[Post Title]">
-       <div class="article-image">
-           <img src="[image URL]" alt="[alt text]" loading="lazy">
-       </div>
-       <div class="article-content">
-           <div class="article-meta">
-               <span>[Emoji] Category</span>
-               <span>⏱️ X min read</span>
-               <span>📅 Month Day, Year</span>
-           </div>
-           <h2>[Post Title]</h2>
-           <p>[Description matching articles-data.js]</p>
-           <span class="read-more">Read Article</span>
-       </div>
-   </a>
-   ```
-   - **VERIFY**: After adding, check that ALL blog posts from `articles-data.js` are represented in the noscript section
-   - **IMPORTANT**: The noscript section must contain ALL blog posts for accessibility and no-JS users
+4. ✅ **Regenerate the `blog.html` card grid**
+   - Run `python3 blog-maintenance/build-blog-index.py`. It rewrites the grid
+     between `<!-- articles:start -->` and `<!-- articles:end -->` from
+     `articles-data.js`, newest first, and updates the guide counts on
+     `blog.html` and `index.html`. Never hand-write a card.
 
 5. ✅ Add the post to `sitemap.xml`
    - Format:
@@ -533,7 +391,7 @@ After creating a new blog post, you MUST:
 8. ✅ Run the listing check
    - Run `python3 blog-maintenance/check-blog-listing.py` from the repo root. It
      confirms that every post in `articles-data.js` also appears in
-     `articles_data.json`, the `blog.html` noscript grid, the `blog.html` `blogPost`
+     `articles_data.json`, the `blog.html` card grid, the `blog.html` `blogPost`
      JSON-LD and `sitemap.xml`, with the same title and description everywhere.
    - It must print `OK` before you commit. Run it after retitling or refreshing a
      post as well, since those change the same copies.
@@ -577,9 +435,9 @@ calendar if its post exists**.
 - `events-styles.css` is the page's stylesheet (minify to `events-styles.min.css`
   with `npx --yes csso-cli events-styles.css -o events-styles.min.css` after
   editing, the same rule as the other stylesheets). The calendar itself is
-  React (`React.createElement`, no JSX) inside `events.html`.
-- The Events link lives in `blog-components.js` (`Navigation` and `Footer`),
-  `nav.html`, `footer.html` and the SEO nav in `index.html`.
+  plain JavaScript in `events-calendar.js`.
+- The Events link lives in `partials/nav.html` and `partials/footer.html`; run
+  `apply-chrome.py` after changing either.
 
 ### When a post is about a dated event
 
@@ -674,7 +532,7 @@ wrapper with ratings back into any `application/ld+json` block on the site.
 - Keep review text factual and preserve guest wording unless the user asks for edits.
 - Increment `"aggregateRating.reviewCount"` by 1 per new review.
 - Update `"aggregateRating.ratingValue"` only when explicitly provided.
-- The homepage React reviews carousel and Guest favourite badge read from this block automatically — no separate React edits needed for review count display.
+- The homepage reviews row (`home.js`) reads this block automatically. The counts in the visible homepage copy are plain text and must be updated by hand (see step 2).
 
 #### Only 5-star reviews go in the `"review"` array
 
@@ -689,10 +547,10 @@ Search the repo for the old total (`"X guest reviews"`, `reviewCount": "X"`) and
 
 **`index.html`**
 - Meta tags: `description`, `DC.description`, `og:description`, `twitter:description`
-- Organization JSON-LD `"description"` (WebSite/Organization block)
-- FAQ JSON-LD `"text"` entries that mention review count
-- `#seo-content` hidden SEO paragraphs
-- React/noscript property overview copy (`"Rated 4.91 out of 5 from X guest reviews"`, `"With X guest reviews"`)
+- `<title>`-adjacent meta: `description` also feeds the WebPage `"description"` in the `@graph` JSON-LD
+- Visible copy: the facts strip (`Guest reviews`), the "A Guest favourite" feature, the reviews
+  heading paragraph and `.reviews-score__label`, and the FAQ answer "How is the house rated?"
+  (that question is not in the FAQPage JSON-LD)
 
 **`blog-corydon-cute-stylish-winnipeg-airbnb.html`**
 - Meta tags: `description`, `og:description`, `twitter:description`
@@ -700,11 +558,11 @@ Search the repo for the old total (`"X guest reviews"`, `reviewCount": "X"`) and
 - Page JSON-LD: `"description"` (it carries no rating markup)
 
 **`blog.html`**
-- `<noscript>` article card description for the Corydon post
+- Run `build-blog-index.py` after changing the description in `articles-data.js` (it rebuilds the card)
 - JSON-LD `"blogPost"` array entry description for the Corydon post
 
 **`articles-data.js`**
-- `description` field for `/blog-corydon-cute-stylish-winnipeg-airbnb.html` (drives the React blog listing)
+- `description` field for `/blog-corydon-cute-stylish-winnipeg-airbnb.html` (source of the `blog.html` card)
 
 **`articles_data.json`**
 - Same Corydon post `description` (legacy fallback data — keep in sync with `articles-data.js`)
@@ -775,68 +633,22 @@ Blog posts fall into three main categories:
 - Include structured data (JSON-LD)
 - Ensure all images have alt text
 
-## React Component Architecture
+## Shared Pieces
 
-### Shared Components (`/blog-components.js`)
-
-All blog posts use shared React components:
-
-1. **Navigation Component**
-   - Handles mobile menu toggle
-   - Responsive navigation with overlay
-   - Active state management based on current page
-   - Auto-closes on window resize and escape key
-
-2. **Footer Component**
-   - Includes all footer links
-   - Copyright and registration information
-   - **Land acknowledgement** (automatically included)
-
-3. **FloatingBookButton Component**
-   - Fixed-position booking button
-   - Appears in bottom-right corner
-   - Links to Airbnb listing
-
-### Blog Listing Page (`blog.html`)
-
-The blog listing page uses React to:
-- Render all articles from `articles-data.js`
-- Provide filtering by category (All, Winnipeg, Travel, Hosting)
-- Provide sorting (Date, Title, Ascending/Descending)
-- Dynamically update the article grid based on filters
-- Show results count
-
-### Individual Blog Posts
-
-Each blog post:
-- Extracts article content from `<main id="article-content">` element
-- Renders it with Navigation, Footer, and FloatingBookButton via React
-- The React app script MUST be present - without it, Navigation and Footer will not render
-- Maintains noscript fallback for accessibility (loads nav/footer via `/load-components.js`)
-- Uses the same CDN approach as `index.html`
-- **Critical**: If Navigation/Footer don't appear, check that:
-  1. React scripts are loaded in `<head>` (`/vendor/react.production.min.js`, `/vendor/react-dom.production.min.js`)
-  2. `/blog-components.js` is loaded in `<head>`
-  3. The React app script (`BlogPostApp`) is present before `</body>`
-  4. The `<div id="root"></div>` exists in the body
-  5. The `<main id="article-content">` contains the article
-  6. No JavaScript errors in browser console
-  7. The `Navigation`, `Footer`, and `FloatingBookButton` components are defined in `/blog-components.js`
-  8. Do NOT include placeholder divs (`nav-placeholder`, `footer-placeholder`) outside of `<noscript>` - React renders these automatically
-
-### Smooth Transitions
-
-All blog posts and `blog.html` use smooth fade transitions to prevent content flash when React loads:
-
-- **CSS Transitions**: Defined in `blog-styles.css` - `#root` starts with `opacity: 0` and fades in when React is ready
-- **Noscript Fade-Out**: Noscript content fades out smoothly (0.3s transition) before being hidden
-- **Transition Function**: Each blog post includes `window.hideNoscriptWhenReady()` function that smoothly hides noscript content
-- **React Ready Class**: When React finishes rendering, `#root` gets the `react-ready` class which triggers the fade-in
-- **Timing**: Transitions are coordinated so noscript fades out as React content fades in, creating a seamless experience
+- `partials/nav.html` and `partials/footer.html`: the header and footer for
+  every page, stamped in by `apply-chrome.py`, which also sets
+  `aria-current="page"` on the current section.
+- `site.js`: analytics, mobile menu (Escape, overlay and link clicks close it;
+  focus returns to the toggle), scroll reveal for elements with `data-reveal`
+  (only under `.js`, so content never depends on it).
+- `blog.html`: the guide index. Cards are static HTML from `build-blog-index.py`;
+  `blog-index.js` filters and sorts them and keeps the choice in the URL.
+- `events.html`: the static "Upcoming events" list and Event JSON-LD come from
+  `update-events.py`; `events-calendar.js` adds the interactive calendar.
 
 ## Example Blog Post Template
 
-See `blog-winnipeg-jets.html` for a complete example of a properly structured React-based blog post.
+Copy any recent `blog-*.html` (for example `blog-rainy-day-winnipeg-itinerary.html`) as a template.
 
 ## Notes
 
@@ -863,11 +675,8 @@ See `blog-winnipeg-jets.html` for a complete example of a properly structured Re
    - Do NOT include inline `<style>` blocks in blog posts
    - The shared CSS includes comprehensive mobile responsive styles
 
-3. **Shared Components**: Navigation and footer are loaded dynamically:
-   - Use `<div id="nav-placeholder"></div>` for navigation
-   - Use `<div id="footer-placeholder"></div>` for footer
-   - Include `<script src="/load-components.js"></script>` before closing `</body>` tag
-   - Components are loaded from `/nav.html` and `/footer.html`
+3. **Shared header and footer**: static HTML stamped from `partials/` by
+   `blog-maintenance/apply-chrome.py` (see "Page Skeleton").
 
 4. **Mobile Breakpoints**:
    - `@media (max-width: 768px)` - Tablets and mobile devices
@@ -926,21 +735,14 @@ Every page MUST include a skip link immediately after the `<body>` tag:
 
 All pages MUST have a properly identified main content area:
 
-**For blog posts:**
-- The React-rendered `<main>` element MUST have `id="main-content"`
-- Example: `React.createElement('main', { id: 'main-content' }, ...)`
-- This applies to both loading and rendered states
-
-**For index.html and blog.html:**
-- Main content area must have `id="main-content"`
-- Example: `<main id="main-content">` or `React.createElement('main', { id: 'main-content' }, ...)`
+**Every page:** exactly one `<main id="main-content">`, which the skip link targets.
 
 ### 3. Semantic HTML Structure
 
 Use proper semantic HTML elements:
-- `<nav>` for navigation (with `role="navigation"` and `aria-label="Main navigation"`)
+- `<header class="site-header">` containing `<nav aria-label="Main navigation">`
 - `<main>` for main content (with `id="main-content"`)
-- `<footer>` for footer (with `role="contentinfo"`)
+- `<footer class="site-footer">` for the footer
 - `<article>` for blog post content
 - `<section>` for distinct content sections
 - Proper heading hierarchy: `<h1>` → `<h2>` → `<h3>` (never skip levels)
@@ -948,12 +750,11 @@ Use proper semantic HTML elements:
 ### 4. ARIA Labels and Roles
 
 **Navigation:**
-- Navigation must have: `role="navigation"` and `aria-label="Main navigation"`
-- Mobile menu toggle must have:
-  - `aria-label="Toggle menu"`
-  - `aria-expanded` (dynamically updated: `true`/`false`)
-  - `aria-controls="main-navigation"`
-- Navigation links should have `role="menuitem"` when in a menu context
+- Navigation is a plain `<nav aria-label="Main navigation">` with a list of links
+  (no `menubar`/`menuitem` roles: site navigation is not an application menu).
+- The current section's link has `aria-current="page"` (set by `apply-chrome.py`).
+- Mobile menu toggle: `aria-label` ("Open menu"/"Close menu"), `aria-expanded`,
+  `aria-controls="main-navigation"`, all kept current by `site.js`.
 
 **Buttons:**
 - All buttons MUST have descriptive `aria-label` attributes
@@ -963,7 +764,7 @@ Use proper semantic HTML elements:
 
 **Interactive Elements:**
 - Links that open in new tabs: `aria-label="[Description] - opens in new tab"`
-- Image carousels/slideshows: `role="region"`, `aria-label="[Description]"`, `aria-live="polite"`
+- Image carousels/slideshows: `role="region"`, `aria-roledescription="carousel"`, `aria-label="[Description]"`; do not put `aria-live` on an auto-advancing slideshow
 - Filter buttons: `aria-label="Filter by [category]"`, `aria-pressed="true/false"`
 
 **Decorative Elements:**
@@ -993,9 +794,7 @@ Use proper semantic HTML elements:
 - Never use "image of" or "picture of" - be direct
 - Keep alt text concise (typically under 125 characters)
 
-**React Components:**
-- Dynamic images in React components should use a function like `getImageAltText(index, total)` to generate descriptive alt text
-- All `<img>` elements in React must include `alt` prop
+**Script-built images:** any `<img>` a script creates (the homepage slideshow) takes its alt text from the script's data (`PHOTOS` in `home.js`).
 
 ### 6. Keyboard Navigation
 
@@ -1075,24 +874,13 @@ If forms are added to the site:
 - Don't hide content with `display: none` if it should be accessible
 - Use `visually-hidden` class for screen-reader-only content
 
-### 12. React Component Accessibility
+### 12. Script Accessibility
 
-**When creating React components:**
-- All interactive elements must have proper ARIA attributes
-- Use `React.createElement` with proper props for accessibility
-- Ensure keyboard event handlers (onKeyDown, onKeyPress) when needed
-- Maintain focus management (e.g., trap focus in modals)
-- Update ARIA states dynamically (e.g., `aria-expanded` for menus)
-
-**Example:**
-```javascript
-React.createElement('button', {
-    'aria-label': 'Toggle menu',
-    'aria-expanded': isOpen,
-    'aria-controls': 'main-navigation',
-    onClick: toggleMenu
-}, 'Menu')
-```
+Scripts only enhance HTML that already works. When a script adds controls:
+use real `<button type="button">` elements with visible text or an
+`aria-label`, keep `aria-expanded`/`aria-pressed` current, never move focus
+unexpectedly (the calendar keeps focus on the toolbar button pressed), and
+respect `prefers-reduced-motion`.
 
 ### 13. Testing Checklist
 

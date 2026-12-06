@@ -91,19 +91,28 @@ make a page read as machine-generated. New posts must match it. When you copy an
 existing post as a template, copy a **recent** one and check your output against
 this list before committing.
 
-Visual, all of which live in `styles.css` / `blog-styles.css`. Do not add
-per-post overrides:
+Visual, all of which live in `blog-styles.css` (every page) and `styles.css`
+(homepage only). Do not add per-post overrides, inline styles or `<style>` blocks.
+The December 2026 redesign keeps the same rules with a few deliberate additions:
 
 - No gradients of any kind, no drop shadows, no glassmorphism blur, no glow.
-- No rounded corners. Cards, buttons, images, and inputs are square; only the map
-  pins keep a radius, because that is what a pin is.
-- No coloured left stripes on callouts. `.highlight-box`, `.info-box`, and
-  `.warning-box` are hairline-bordered boxes.
-- No hover animations that move things. Hover changes colour or an underline.
-- Palette is warm paper and ink with one sienna accent (`--paper`, `--ink`,
-  `--accent`). No purple, no neon, no pastel, no slate/Tailwind greys.
+- Corners are square. The only curves are the shared motifs in the stylesheets:
+  the arch around the homepage photograph, the mustard sun and teal arch on the
+  guide index, the small dots by the homepage badges, and the map pin. Never add
+  rounded cards, pills or buttons.
+- Callouts are flat fields of colour with no stripe: `.highlight-box` (mustard
+  tint), `.info-box` (teal tint), `.warning-box` (sienna hairline).
+- Motion lives in the stylesheets and `site.js` only: transform and opacity,
+  the `--ease-out` and `--ease-drawer` curves, presses scale to 0.97, hover
+  changes colour (gated behind `(hover: hover)`), and `prefers-reduced-motion`
+  removes movement. Posts never add their own animation.
+- Palette is warm paper and walnut ink with one sienna accent (`--paper`,
+  `--ink`, `--accent`), plus teal and mustard as flat fields. No purple, no
+  neon, no pastel, no slate/Tailwind greys.
 - Typefaces are Fraunces (headings) and Libre Franklin (body), already loaded in
   the shared `<head>` block. Never add Inter, Geist, Space Grotesk, or Manrope.
+- The opening paragraph of a post is styled as its lede. Make it the direct
+  answer to the post's main question in two to four sentences.
 
 Content and copy:
 
@@ -346,9 +355,9 @@ What this changes, in order of priority:
 A retitle has to reach every copy of the title and description: `<title>`,
 `meta name="title"`, `description`, `og:` and `twitter:` titles and
 descriptions, the H1, the JSON-LD `headline` and `description`,
-`articles-data.js`, `articles_data.json`, and in `blog.html` both the
-`<noscript>` card (`data-title`, `<h2>`, `<p>`) and the `blogPost` JSON-LD
-entry. Then set `article:modified_time`, `dateModified` and the sitemap
+`articles-data.js`, `articles_data.json`, and the `blogPost` JSON-LD entry in
+`blog.html`; then run `python3 blog-maintenance/build-blog-index.py`, which
+regenerates the `blog.html` card from `articles-data.js`. Then set `article:modified_time`, `dateModified` and the sitemap
 `<lastmod>` to today, run `update-llms.py`, and grep the repo for the old title
 to confirm nothing is left.
 
@@ -489,7 +498,15 @@ every run.
    Part 2b below, so it is a standing section; never delete it.
 2. Copy the structure of an existing recent post (open any `blog-*.html` such as
    `blog-rainy-day-winnipeg-itinerary.html`) as a template. Keep the same
-   `<head>` meta pattern, the React/noscript scaffolding, and the JSON-LD block.
+   `<head>` meta pattern, the empty `<!-- site-nav --><!-- /site-nav -->` and
+   `<!-- site-footer --><!-- /site-footer -->` marker pairs, `<body class="page-article">`,
+   `<main id="main-content">`, and both JSON-LD blocks (`BlogPosting` with an
+   Organization author and publisher, and `BreadcrumbList`). The site has no
+   React and no framework (owner's preference, 2026-12-06): a post is plain
+   HTML plus `<script src="/site.js" defer></script>`. Never add React,
+   `blog-components.js`, `load-components.js` or a `<div id="root">`; those
+   files no longer exist. `og:image` and `twitter:image` must be absolute
+   `https://staywinnipeg.ca/...` URLs.
 3. Create `blog-<slug>.html` where `<slug>` is a short kebab-case slug for the
    topic. Set the visible date and all meta/JSON-LD dates
    (`article:published_time`, `article:modified_time`, `datePublished`,
@@ -498,8 +515,8 @@ every run.
 4. Register the post so it appears in the index and sitemap. **On a refresh
    or rollover, add no new entries anywhere**: update the existing entry's
    `title` and `description` in `articles-data.js` and
-   `articles_data.json`, the existing `<noscript>` card and `blogPost` entry
-   in `blog.html`, and the existing sitemap `<lastmod>`, then run
+   `articles_data.json` and the existing `blogPost` entry in `blog.html`, and
+   the existing sitemap `<lastmod>`, then run `build-blog-index.py` and
    `update-llms.py`. For a new post:
    - Prepend a new entry to the `ARTICLES_DATA` array in `articles-data.js`
      (match the existing object shape: `url`, `category`, `date`, `title`,
@@ -531,8 +548,11 @@ every run.
    - Add a `<url>` entry for the new page to `sitemap.xml` with today's
      `<lastmod>`.
    - Complete the rest of the post-creation checklist in `CLAUDE.md`: the same
-     entry in `articles_data.json`, and the `<noscript>` card and the JSON-LD
-     `blogPost` entry in `blog.html`.
+     entry in `articles_data.json` and the JSON-LD `blogPost` entry in
+     `blog.html`. Then run `python3 blog-maintenance/apply-chrome.py` (fills
+     the new post's header and footer from `partials/`) and
+     `python3 blog-maintenance/build-blog-index.py` (writes its card into the
+     `blog.html` grid). Never hand-write a card in `blog.html`.
    - **Regenerate `llms.txt`** by running `python3 blog-maintenance/update-llms.py`
      from the repo root. It rebuilds the post lists and counts from
      `articles-data.js` and stamps today's date. Run it on every run that adds,
@@ -543,7 +563,7 @@ every run.
    - **Run the listing check** on every run that adds, retitles or refreshes
      a post: `python3 blog-maintenance/check-blog-listing.py`. It fails if any
      post in `articles-data.js` is missing from `articles_data.json`, the
-     `blog.html` noscript grid, the `blogPost` JSON-LD or `sitemap.xml`, or if
+     `blog.html` card grid, the `blogPost` JSON-LD or `sitemap.xml`, or if
      a copy's title or description differs from `articles-data.js`. Fix every
      line it prints, then run it again until it prints `OK`. By 2026-11-11, 53
      posts the daily run had published were missing from `blog.html` because
