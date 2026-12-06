@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-nurse-john-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-06",
+    "title": "Nurse John Winnipeg 2027: January 24 Tickets and Doors",
+    "image": "https://images.unsplash.com/photo-1507676385008-e7fb562d11f8?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A microphone on a stand under a single stage light in a dark room",
+    "description": "Nurse John plays the Burton Cummings Theatre, 364 Smith Street, on Sunday January 24, 2027 at 7 p.m. Tickets, the bag rule, coat check and the walk in.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 6, 2026</span>"
+  },
+  {
     "url": "/blog-leaf-after-dark-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-05",

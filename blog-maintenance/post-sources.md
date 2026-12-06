@@ -16,6 +16,63 @@ Newest first.
 
 ---
 
+## blog-nurse-john-winnipeg.html, published 2026-12-06
+
+- **Date, time, venue and ticketing.** Sunday January 24, 2027, 7 p.m., Burton
+  Cummings Theatre, 364 Smith Street, R3B 2H2. The theatre's own event page
+  (burtoncummingstheatre.ca/event/nurse-john/) carries the date and start time
+  and gives the on-sale as Friday November 13 at 10 a.m. through Ticketmaster.
+  No door time and no ticket price is published on that page or on the theatre's
+  events index, so the post states neither. The theatre's events index listed no
+  other January 2027 date when it was read; that was deliberately left off the
+  page, since it will stop being true.
+- **The performer.** John Dela Cruz, born in the Philippines, a former nurse, now
+  based in Los Angeles, and his debut stand-up tour named as The Short-Staffed
+  Tour: all from the theatre's own event page. The page does not say whether the
+  Winnipeg date belongs to that tour, so the post does not claim it does.
+- **Venue rules, all from burtoncummingstheatre.ca, read 2026-12-06.** Box office
+  opens one hour before the event start time (the Box Office page); ticket
+  collection wants the purchasing card and photo identification. From the FAQ:
+  bags capped at 16 by 16 by 8 inches with oversize bags, backpacks and
+  briefcases barred from the seating area; coat check in the basement near the
+  men's restroom at $5 per coat, cash only for an oversized bag; cashless
+  concessions; empty water bottles allowed and a fountain in the main lobby;
+  glass, cans and outside alcohol prohibited; point-and-shoot cameras only at
+  some events, no flash, no detachable lens; children two and older need a
+  ticket, under two on a lap, with some events setting their own minimum age
+  through Ticketmaster. Seating: main floor wheelchair accessible, balconies by
+  stairs only at 35 steps to the first and 65 to the second, wheelchair seating
+  in Loges 1 and 2 arranged by calling Ticketmaster at 1-855-985-5000, private
+  loges on 204-987-7825.
+- **Parking.** The theatre's Plan Your Visit page names Platinum Parking as True
+  North's preferred provider with more than 1,700 stalls bookable in advance, and
+  points at ParkMobile and ParkWhiz. The post does not quote a parking price,
+  because none is published there.
+- **Transit and the building's history** are carried over unchanged from
+  `blog-trooper-burton-cummings-winnipeg.html`, sourced on 2026-11-14: the D19
+  Corydon east into downtown ending on Kennedy Street just south of Portage
+  Avenue, a walk of under fifteen minutes east along Portage from there, F5, F8,
+  D12 and D13 also serving the venue, the 1907 opening as the Walker, roughly
+  1,600 seats across a floor and two balconies, National Historic Site since
+  1991, renamed in 2002. No transit fare is quoted, since the sourced figures
+  are 2026 fares and this date is in 2027.
+- **Hargrave St. Market's Sunday closure** comes from
+  `blog-hargrave-st-market.html`, refreshed 2026-11-25: 242 Hargrave Street in
+  True North Square, closed Sunday, with the Lake of the Woods taproom opening
+  on a Sunday only for a Canada Life Centre event. Canada Life Centre at 300
+  Portage Avenue is the verified address already used across the site.
+- **Daylight.** Sunset 5:09 p.m. and sunrise 8:11 a.m. CST on 2027-01-24, with a
+  day length of 8 h 57 m, read from `api.sunrise-sunset.org` and converted from
+  its UTC field per the daylight-saving error recorded under
+  "Solar API daylight-saving error, found 2026-11-30" in this file.
+- **Closing drive figure.** Ten minutes and 3.9 km to Canada Life Centre, 300
+  Portage Avenue, from the verified table in `AGENT-INSTRUCTIONS.md`. No drive
+  time is stated for 364 Smith Street itself, which is not in that table.
+- **Deliberately not stated.** A door time, a ticket price, an age minimum, a
+  transit fare, and any walk time for individual blocks on Portage.
+
+---
+
 ## blog-leaf-after-dark-winnipeg.html, published 2026-12-05
 
 - **Dates, hours, what is on.** assiniboinepark.ca/events/event/391, the park's

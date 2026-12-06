@@ -7,6 +7,142 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-06
+
+**Part 1, businesses verified (6, the stalest batch: Shrugging Doctor Beverage
+Company at 2026-01-01 from yesterday's sweep, plus the five oldest 2026-11-11
+entries).** No closures, moves or renames. All six stamped 2026-12-06. One blank
+address filled and one page edited.
+
+- **Shrugging Doctor Beverage Company**: open, and **the blank address is now
+  filled: 483 Berry St**. Its own site, shrugdoc.com, is live with a 2026
+  vineyard tour and a product list, and gives 483 Berry St, R3J 1N6, phone
+  204-889-0318, tasting room and retail store 4 p.m. to 10 p.m. Thursday to
+  Sunday and closed Monday to Wednesday. Travel Manitoba's directory carries the
+  same address, phone and website. Older coverage placing the company at 448B
+  Brooklyn Street is the previous location, and an Airbnb listing giving
+  "483 Brooklyn St" is a conflation of the two.
+  `blog-winnipeg-craft-distilleries.html` said only "at its St. James location";
+  it now reads "at 483 Berry Street in St. James", which is what the
+  search-demand notes ask for on pages that lose clicks to the map pack. The
+  domain shruggingdoctor.com does not resolve; shrugdoc.com is the live one.
+- **Taste of Sri Lanka (The Forks Market)**: open. The Forks' own eat-and-drink
+  page for the stall is live with 11:30 a.m. to 8 p.m. Sunday to Thursday and
+  11:30 a.m. to 9 p.m. Friday and Saturday, phone 204-957-0177. A third-party
+  listing gives the unit as 1 Forks Market Rd #28; the ledger address was left at
+  the market's own street address, since The Forks publishes no unit. A Sluurpy
+  page asking users whether it has closed is a crowdsourcing prompt, not a
+  closure. `blog-24-hour-winnipeg-budget.html` quotes no hours for it.
+- **Wienerpeg (The Forks Market)**: open. The Forks' own page for the stall is
+  live, phone 204-421-5055, with no vendor hours of its own beyond the food hall's
+  11 a.m. to 9 p.m. Sunday to Thursday and 11 a.m. to 10 p.m. Friday and Saturday.
+  The stall opened in the Market Hall in February 2020 in the space Skinner's had
+  held for 30 years.
+- **Red River Exhibition Park**, 3977 Portage Ave: open. Its own upcoming-events
+  page lists Canad Inns Winter Wonderland running November 27, 2026 to
+  January 2, 2027 at the West Gate, then Future Now Expo on April 21 and 22, 2027
+  and the Hutterite Manufacturing and Associate Expo on October 28 and 29, 2027.
+  The Winter Wonderland end date matches the calendar entry we already carry.
+- **The Metropolitan Entertainment Centre (Canad Inns)**, 281 Donald St: open.
+  Canad Inns' own venue page is live, describes the room as across from Canada
+  Life Centre, gives capacity as up to 1,000 standing or 350 seated in the Grand
+  Hall, and lists a December 2026 Dinner and A Movie series (December 6, 13, 17
+  and 18 sold out, December 22 still listed) ticketed through Ticketmaster from
+  $29.99 including taxes. Not added to the events queue: a recurring in-house
+  dinner series is the kind of small repeating programme the playbook says to skip.
+- **Assiniboia Downs**, 3975 Portage Ave: open year round. asdowns.com states
+  live thoroughbred racing, daily televised racing, 140 VLTs in the Club West
+  Gaming Lounge, Club West Restaurant and Lounge, and a December 2026 simulcast
+  schedule; general office 204-885-3330. The 2026 meet was 50 days ending
+  October 7 with a 7:30 p.m. post time and free admission and parking. **No 2027
+  season dates are published yet**, so none are stated anywhere on the site.
+
+**Backfill sweep.** `blog-winnipeg-cycling-routes.html` swept. Nothing added: the
+only commercial business it names, Bicycle Garden run by the non-profit Plain
+Bicycle on Sherbrook Street, was already in the ledger and this filename was
+appended to its `pages`. Ledger still holds 269 businesses.
+
+**Part 2, new post.** `blog-nurse-john-winnipeg.html`, "Nurse John Winnipeg 2027:
+January 24 Tickets and Doors". Written as a **walk**: the trip to the show in
+order, from the Corydon stop to the D19's Kennedy Street end, east along Portage,
+through the doors at 364 Smith and up or not up the stairs, with no bullet lists.
+The previous three posts were a kept-page refresh, a comparison and an explainer,
+so the rotation rule allowed it. No rollover was due and the Refresh queue is
+still empty, so the every-third-run refresh rule was skipped again.
+
+**The first Events queue entry was skipped, and why.**
+`new-years-day-at-the-forks` sits at the top of the queue, and theforks.com's own
+events calendar was read again today: it still marks January 1, 2027 as a day with
+something on it and publishes no programme, start time, venue or admission rule.
+There is nothing to write that would not be invented, so the entry was left in
+place with that note, and the run took the next entry, `nurse-john-winnipeg`. The
+queue entry's own advice stands: read The Forks again in the week before the date,
+and extend `blog-new-years-eve-the-forks.html` if January 1 never gets a
+programme of its own.
+
+Everything about the show on the page came from burtoncummingstheatre.ca today:
+Sunday January 24, 2027 at 7 p.m. at 364 Smith Street, the Ticketmaster sale
+opened November 13, the box office opens an hour before the start, bags capped at
+16 by 16 by 8 inches, coat check in the basement near the men's washroom at $5 a
+coat with cash wanted for an oversized bag, cashless concessions, empty water
+bottles allowed with a fountain in the main lobby, pocket cameras only, 35 steps
+to the first balcony and 65 to the second with no lift, wheelchair seating in
+Loges 1 and 2 by calling Ticketmaster at 1-855-985-5000, private loges on
+204-987-7825, and children two and older needing a ticket. The transit legs and
+the 1907 Walker history are carried over from
+`blog-trooper-burton-cummings-winnipeg.html`, and the genuinely useful local
+detail, that Hargrave St. Market is closed on Sunday so the obvious pre-show
+supper on that route is not there, comes from `blog-hargrave-st-market.html`.
+Sunset 5:09 p.m. and sunrise 8:11 a.m. on January 24, converted from the solar
+API's UTC field per the daylight-saving correction in `post-sources.md`.
+
+**Three things deliberately left off the page.** No door time, no ticket price and
+no age minimum: the theatre's event page publishes none of the three, and
+Ticketmaster is named as the place a minimum age would appear. No transit fare
+either, since the sourced figures are 2026 fares and this date is in 2027.
+
+Image: Unsplash photo-1507676385008-e7fb562d11f8, a microphone on a stand under a
+single stage light, checked unused across `articles-data.js`,
+`articles_data.json` and `blog.html`, and HTTP 200. No local `images/` file fits a
+comedy show or this venue.
+
+**Part 2b, events calendar.** One entry added for the new post, confirmed: Nurse
+John on 2027-01-24, 7 p.m., Burton Cummings Theatre, 364 Smith St. Calendar at
+112 upcoming entries listed on `events.html`, 87 confirmed in the JSON-LD; the
+count is flat because the Sesame Street Live date passed as this one was added.
+`update-events.py --check` reported no data problems.
+
+- **Stale entries (4), all left in place** because none is 30 days past and each
+  is a single dated performance whose next edition is a year out: Candlelight
+  Hans Zimmer (ended 2026-11-28), WSO Handel's Messiah (2026-12-03), Amero Little
+  Christmas (2026-12-04) and Sesame Street Live: Elmo's Got the Moves
+  (2026-12-05).
+- **Typical entries starting within 60 days, all four checked and all left
+  typical.** cornmaze.ca still says the snow maze "Opens: mid January 2027" with
+  The Den in February 2027, which leaves the 2027-01-15 start a typical window.
+  The Forks publishes no opening date for the Arctic Glacier Winter Park, the
+  Nestaweya River Trail or the warming huts: its home page offers only a skating
+  trail and park conditions link, and the winter attraction paths that a search
+  suggests (`/attractions/winter-at-the-forks`, `/things-to-do/winter`) both
+  answer 404.
+- **One confirmed entry audited.** The Winnipeg New Music Festival entry carries
+  2027-01-28 to 2027-02-05 as confirmed while the events queue still held a note
+  calling the 2027 dates unannounced. The entry is right: `post-sources.md`
+  records wnmf.ca giving "JAN 28 - FEB 5" under WNMF 2027, read 2026-11-30, and
+  the post and the calendar were both updated that day. The stale queue entry has
+  been removed so a later run does not redo work that is already done.
+- **Events queue refill: nothing added this run.** The Forks' events calendar,
+  Canada Life Centre listings and the Burton Cummings Theatre's own index were
+  read for December 19 to January 31, and everything dated that they list is
+  already covered by a post and a calendar entry (Winter Wonderland, Leaf After
+  Dark, Winterruption, the Jets and Moose home dates, the WSO January concerts,
+  Candlelight, Hilary Duff, the New Music Festival, Beetlejuice). Two hosts could
+  not be read: centennialconcerthall.com's `/events` path answers 404 again, as
+  it did on 2026-12-05, and wcc.mb.ca holds on a "request is being verified"
+  interstitial. The queue now holds two entries: the skipped
+  `new-years-day-at-the-forks`, and `royal-mtc-intrepid-winnipeg`, the Intrepid
+  run at Royal MTC from January 13 to February 6, 2027, which is next in line.
+
 ## 2026-12-05
 
 **Part 1, businesses verified (6, the stalest batch: Dim Sum Garden at

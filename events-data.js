@@ -557,6 +557,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Nurse John",
+      "url": "/blog-nurse-john-winnipeg.html",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "7 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg New Music Festival",
       "url": "/blog-winnipeg-new-music-festival.html",
       "start": "2027-01-28",

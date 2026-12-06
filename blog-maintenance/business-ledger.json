@@ -581,7 +581,8 @@
         "blog-hilary-duff-winnipeg.html",
         "blog-winnipeg-coffee.html",
         "blog-simple-plan-winnipeg.html",
-        "blog-ram-motorsports-spectacular-winnipeg.html"
+        "blog-ram-motorsports-spectacular-winnipeg.html",
+        "blog-nurse-john-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -670,7 +671,8 @@
       "address": "221 Carlton St",
       "pages": [
         "blog-hargrave-st-market.html",
-        "blog-winnipeg-breweries.html"
+        "blog-winnipeg-breweries.html",
+        "blog-nurse-john-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1751,7 +1753,7 @@
         "blog-24-hour-winnipeg-budget.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-06"
     },
     {
       "name": "Wienerpeg (The Forks Market)",
@@ -1760,7 +1762,7 @@
         "blog-24-hour-winnipeg-budget.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-06"
     },
     {
       "name": "The Forks Market (food hall)",
@@ -1779,7 +1781,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-06"
     },
     {
       "name": "The Metropolitan Entertainment Centre (Canad Inns)",
@@ -1788,7 +1790,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-06"
     },
     {
       "name": "Assiniboia Downs",
@@ -1797,7 +1799,7 @@
         "blog-winnipeg-event-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-06"
     },
     {
       "name": "Pineridge Hollow",
@@ -2538,12 +2540,12 @@
     },
     {
       "name": "Shrugging Doctor Beverage Company",
-      "address": "",
+      "address": "483 Berry St",
       "pages": [
         "blog-winnipeg-craft-distilleries.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-06"
     }
   ]
 }
