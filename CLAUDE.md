@@ -534,6 +534,10 @@ wrapper with ratings back into any `application/ld+json` block on the site.
 - Add each new **5-star** review object to the top of the `"review"` array (most recent first). Reviews rated below 5 are counted but never added; see "Only 5-star reviews" below.
 - Fields: `author.name`, `datePublished` (`YYYY-MM-DD`), `reviewBody`, `reviewRating.ratingValue`.
 - Keep review text factual and preserve guest wording unless the user asks for edits.
+- **The host is always "Stay Winnipeg", never "David"** (owner's rule, 2026-12-06). When a
+  review names the host, replace the name with "Stay Winnipeg" and the host's pronoun with
+  "they" ("David was a great host, he..." becomes "Stay Winnipeg was a great host, they...").
+  This applies to every page, post and data file; other people named David are unaffected.
 - Increment `"aggregateRating.reviewCount"` by 1 per new review.
 - Update `"aggregateRating.ratingValue"` only when explicitly provided.
 - The homepage reviews row (`home.js`) reads this block automatically. The counts in the visible homepage copy are plain text and must be updated by hand (see step 2).
