@@ -7,6 +7,33 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-06 (site redesign, static HTML)
+
+**Every page is now static HTML with no React** (owner's preference). Posts,
+`blog.html`, `index.html` and `events.html` were rebuilt in a new design
+(Fraunces and Libre Franklin, paper and walnut palette, sienna accent, arch and
+sun motifs). The header and footer come from `partials/` via
+`blog-maintenance/apply-chrome.py`, which also stamps a content hash on every
+CSS and JS link so browsers drop cached copies. The `blog.html` cards come from
+`build-blog-index.py`; the events calendar is `events-calendar.js`. The React
+bundles, `blog-components.js`, `load-components.js`, `app.js` and the old
+`nav.html`/`footer.html` are deleted. **New posts follow the static template in
+`CLAUDE.md` ("Page Skeleton"); copy a recent post, never add React.**
+
+- SEO, GEO and AEO: homepage sections are headed by guest questions with direct
+  answers; visible FAQ matches the `FAQPage` JSON-LD; one `@graph` for
+  Organization, WebSite, WebPage and LodgingBusiness. Every post has a
+  `BlogPosting` (Organization author, publisher logo, absolute image) and a
+  `BreadcrumbList`. 73 posts had their content hidden from no-JS readers and
+  crawlers (`article-content-source`); fixed.
+- The host is always "Stay Winnipeg", never "David"; two homepage reviews
+  edited to match (owner's rule, now in `CLAUDE.md`).
+- **pa11y (WCAG2AA, live site): 210 of 210 sitemap URLs pass, 0 errors.**
+  Report in `pa11y-sitemap-report.json`. axe-core (WCAG 2.1 AA) also reported
+  0 violations on all 209 pages locally.
+
+---
+
 ## 2026-12-06
 
 **Part 1, businesses verified (6, the stalest batch: Shrugging Doctor Beverage
