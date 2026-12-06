@@ -5,7 +5,7 @@ blog.html is static HTML. Its card grid sits between
 
     <!-- articles:start --> ... <!-- articles:end -->
 
-and its guide count in the masthead between
+and the guide count (in the blog.html masthead and on index.html) between
 
     <!-- article-count -->204<!-- /article-count -->
 
@@ -84,14 +84,23 @@ def build(doc):
 def main():
     doc = open(PATH, encoding="utf-8").read()
     new = build(doc)
+    home_path = os.path.join(ROOT, "index.html")
+    home = open(home_path, encoding="utf-8").read()
+    new_home = re.sub(
+        r"<!-- article-count -->\d*<!-- /article-count -->",
+        f"<!-- article-count -->{len(articles)}<!-- /article-count -->",
+        home,
+    )
     if "--check" in sys.argv:
-        if new != doc:
+        if new != doc or new_home != home:
             print("blog.html grid is out of date; run build-blog-index.py")
             sys.exit(1)
         print(f"OK: blog.html lists {len(articles)} guides")
         return
     if new != doc:
         open(PATH, "w", encoding="utf-8").write(new)
+    if new_home != home:
+        open(home_path, "w", encoding="utf-8").write(new_home)
     print(f"blog.html: {len(articles)} guides")
 
 
