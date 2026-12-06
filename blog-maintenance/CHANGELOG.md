@@ -22,9 +22,9 @@ name with the previous version.
   is gone.
 - Seven posts said the house is "a few blocks south of Corydon Avenue"; it is
   north of Corydon (700 m), and they now say so.
-- Open question for the owner: `blog-winnipeg-summer-food-festivals.html`
-  gives Tacos and Tequila as both "under nineteen" and "eighteen and over".
-  Not changed; confirm on the organiser's site on the next refresh.
+- `blog-winnipeg-summer-food-festivals.html` gave Tacos and Tequila as both
+  "under nineteen" and "eighteen and over". The owner confirmed 18 (Manitoba's
+  legal drinking age); the page now says eighteen in both places.
 - axe-core (WCAG 2.1 AA): 0 violations on all 118 edited posts.
 
 ---
