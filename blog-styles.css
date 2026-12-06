@@ -488,6 +488,11 @@ article.container {
     margin-bottom: 0;
 }
 
+.article-header > :not(.back-link):not(.article-meta):not(h1) {
+    order: 3;
+    margin-top: 1.25rem;
+}
+
 .article-meta {
     font-family: var(--font-meta);
     font-size: 0.74rem;
