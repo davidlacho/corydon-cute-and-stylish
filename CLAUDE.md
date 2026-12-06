@@ -107,6 +107,9 @@ Use `<html lang="en-CA" class="no-js">`; `site.js` swaps it to `js`.
   npx --yes csso-cli styles.css -o styles.min.css
   npx --yes csso-cli events-styles.css -o events-styles.min.css
   ```
+- Then run `python3 blog-maintenance/apply-chrome.py`. It stamps a content hash
+  on every CSS and JS link (`/blog-styles.min.css?v=1a2b3c4d`) so browsers fetch
+  the new file instead of a cached old one. Do the same after any JS edit.
 - The house style (palette, no gradients or shadows, square corners except the
   shared arch and sun motifs, motion rules) is in
   `blog-maintenance/AGENT-INSTRUCTIONS.md` under "House style".
@@ -184,7 +187,8 @@ engines and AI search quote.
   `-1200w.webp`, generated from the JPG with Pillow at quality ~78). The photo
   list and alt text live in `PHOTOS` in `home.js`. Photo `...-00001` is the
   static first image in the HTML and is preloaded in `<head>`; keep the
-  preload's `imagesizes` equal to `HERO_SIZES` in `home.js`. Only the current,
+  preload's `imagesizes` equal to `HERO_SIZES` in `home.js`. The frame is 3:2
+  because every house photo is landscape; do not crop it to a portrait shape. Only the current,
   next and previous photos are fetched.
 - The reviews row renders the 30 newest five-star reviews from
   `#guest-reviews-data`; all reviews stay in that JSON block.

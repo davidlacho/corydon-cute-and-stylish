@@ -15,7 +15,7 @@
 
     /* WebP variants sit beside each JPG as <name>-800w.webp and -1200w.webp.
        HERO_SIZES must match imagesizes on the preload link in index.html. */
-    var HERO_SIZES = '(max-width: 960px) 100vw, 46vw';
+    var HERO_SIZES = '(max-width: 960px) 100vw, 55vw';
     var PHOTOS = [
         ['00001', 'The front of the house on Ruskin Row, a mid-century bungalow under tall trees'],
         ['00002', 'Mid-century modern living room in the house in Crescentwood'],

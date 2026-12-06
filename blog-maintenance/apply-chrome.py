@@ -15,8 +15,13 @@ Edit the partials, then run this from the repo root:
 
 A new post only needs the two empty marker pairs; this script fills them.
 The current section gets aria-current="page" from the page's file name.
+
+It also stamps a short content hash on every link to the site's own CSS and
+JS (/blog-styles.min.css?v=1a2b3c4d), so browsers fetch a stylesheet or
+script again whenever it changes. Run it after every CSS or JS edit.
 """
 import glob
+import hashlib
 import os
 import re
 import sys
@@ -24,6 +29,24 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAV = open(os.path.join(ROOT, "partials", "nav.html"), encoding="utf-8").read().strip()
 FOOTER = open(os.path.join(ROOT, "partials", "footer.html"), encoding="utf-8").read().strip()
+
+ASSET = re.compile(r'(?P<pre>(?:href|src)=")/(?P<file>[\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]+)?(?=")')
+_hashes = {}
+
+
+def version(name):
+    if name not in _hashes:
+        path = os.path.join(ROOT, name)
+        _hashes[name] = hashlib.sha1(open(path, "rb").read()).hexdigest()[:8] if os.path.isfile(path) else None
+    return _hashes[name]
+
+
+def bust(text):
+    def sub(m):
+        v = version(m.group("file"))
+        return m.group(0) if v is None else f'{m.group("pre")}/{m.group("file")}?v={v}'
+    return ASSET.sub(sub, text)
+
 
 BLOCK = re.compile(r"(?P<indent>[ \t]*)<!-- (?P<name>site-nav|site-footer) -->.*?<!-- /(?P=name) -->", re.S)
 
@@ -61,8 +84,9 @@ def main():
         if "<!-- site-nav -->" not in text:
             if filename.startswith("blog") or filename in ("index.html", "events.html"):
                 missing.append(filename)
-            continue
-        new = stamp(text, filename)
+            new = bust(text)
+        else:
+            new = bust(stamp(text, filename))
         if new != text:
             stale.append(filename)
             if not check:
