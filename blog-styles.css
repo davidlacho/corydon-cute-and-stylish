@@ -849,6 +849,45 @@ figcaption {
     padding: clamp(3rem, 7vw, 5.5rem) 0 2.5rem;
 }
 
+.blog-hero .container {
+    position: relative;
+}
+
+/* Masthead motif: a mustard sun setting behind a teal arch, flat shapes in
+   the manner of a mid-century print. Decorative only; wide screens only. */
+@media (min-width: 1100px) {
+    .blog-hero .container::before,
+    .blog-hero .container::after {
+        content: "";
+        position: absolute;
+        pointer-events: none;
+    }
+
+    .blog-hero .container::before {
+        right: calc(var(--gutter) + 4.5rem);
+        top: 1.5rem;
+        width: 13rem;
+        height: 13rem;
+        border-radius: 50%;
+        background: var(--mustard);
+    }
+
+    .blog-hero .container::after {
+        right: var(--gutter);
+        top: 7.5rem;
+        width: 17rem;
+        height: 12rem;
+        border-radius: var(--arch);
+        background: var(--teal);
+    }
+
+    .blog-hero p,
+    .blog-hero h1 {
+        position: relative;
+        z-index: 1;
+    }
+}
+
 .blog-hero h1 {
     max-width: 16ch;
     font-size: clamp(2.6rem, 6.5vw, 4.75rem);
@@ -1018,9 +1057,9 @@ figcaption {
     font-weight: 600;
 }
 
-.article-card .article-meta span + span::before {
+.article-card .article-meta span:not(:last-child)::after {
     content: "/";
-    margin-right: 0.5rem;
+    margin-left: 0.5rem;
     color: var(--rule-strong);
 }
 
