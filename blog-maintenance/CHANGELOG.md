@@ -7,6 +7,28 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-06 (body-text edit of 118 posts)
+
+Body text only, titles and descriptions untouched (they were tuned from
+Search Console on 2026-11-25). Each post kept its form; only what the house
+style flags was fixed: answer-first openings, AI-writing tells (238 hits in 50
+posts, now 0 outside a guest quotation and the deliberately untouched
+`blog-ruskin-row-residents.html`), 22 stock headings, filler closing sections.
+No facts were added; a script compared every link, number and bold business
+name with the previous version.
+
+- Home-to-venue times, distances and directions not in the verified table are
+  now general ("a short drive"). The house page's "5-minute drive" to downtown
+  is gone.
+- Seven posts said the house is "a few blocks south of Corydon Avenue"; it is
+  north of Corydon (700 m), and they now say so.
+- Open question for the owner: `blog-winnipeg-summer-food-festivals.html`
+  gives Tacos and Tequila as both "under nineteen" and "eighteen and over".
+  Not changed; confirm on the organiser's site on the next refresh.
+- axe-core (WCAG 2.1 AA): 0 violations on all 118 edited posts.
+
+---
+
 ## 2026-12-06 (site redesign, static HTML)
 
 **Every page is now static HTML with no React** (owner's preference). Posts,
