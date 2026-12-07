@@ -107,6 +107,18 @@ events, 87 confirmed in the JSON-LD.
   Butterfly (April 17, 21 and 23, 2027) were confirmed on their own sites but
   fall outside the window and were not added.
 
+**pa11y (WCAG2AA).** 0 errors on the three changed pages, checked locally before
+the push and again on the live site after it: `blog-royal-mtc-intrepid-winnipeg.html`,
+`blog.html` and `events.html`. The GitHub Pages build for this run completed
+successfully and the new post answers 200 at
+staywinnipeg.ca/blog-royal-mtc-intrepid-winnipeg.html.
+
+**Two commits, not one.** The post went out first, then a second commit cut two
+lines from it: the closing section implied a 7:30 p.m. curtain the organiser does
+not publish, and it named the run's closing Saturday as the one competing with
+Beetlejuice and Hilary Duff, when those are both on January 30 and February 6
+shares its weekend with the Ram Motorsports Spectacular instead.
+
 ---
 
 ## 2026-12-06 (body-text edit of 118 posts)
