@@ -7,6 +7,108 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-07
+
+**Part 1, businesses verified (6, the stalest batch, all six at 2026-11-11).** No
+closures, moves or renames, and no page edits were needed. All six stamped
+2026-12-07.
+
+- **Ethical Death Care**: open. The celebration-of-life venue our event-venues
+  page names, the Unitarian facility at 603 Wellington Crescent at Academy, is
+  still the company's own venue for those services, and its all-inclusive package
+  page gives $6,695 plus GST with catering and a beverage package for 50 guests
+  and the option to add more. `blog-winnipeg-event-venues.html` already says
+  $6,695 plus GST with catering for 50 and extra guests charged per head, so it
+  stands. A search extract giving $6,595 was wrong; the organiser's page was read
+  to settle it. Worth knowing for a later run: the company's **arrangement centre
+  has moved to 1833 Portage Avenue**, west of Polo Park and by appointment only,
+  from the 530 St. Mary Avenue address that older listings carry. That address is
+  nowhere on our site, so nothing needed changing, and the ledger keeps the
+  Wellington Crescent address because that is the venue the page is about.
+- **Fort Garry Hotel**: open, 222 Broadway. Bookable through Choice Hotels as an
+  Ascend Collection property and listed in the Michelin guide. Trade coverage
+  describes a floor-by-floor renovation with guest rooms reopening in March 2026
+  and bookings from the same month; a commercial listing has the building offered
+  for sale, which changes nothing about its operation. Its `pages` array is empty,
+  so no page carries it.
+- **Fusion Grill**: open, 550 Academy Road, 204-489-6963, the address matching
+  across listings. `blog-group-dining.html` gives the address and a cap of 30 for
+  a group, which is unchanged. Hours differ between listings and the post states
+  none, so none were added. The restaurant's own site could not be read: the
+  sandbox's domain safety check was rate-limited on that host.
+- **Old Spaghetti Factory**: open. Its own location page gives The Forks 110,
+  25 Forks Market Road, in the Johnston Terminal, 204-957-1391, 11:30 a.m. to
+  9 p.m. Sunday to Thursday and 11:30 a.m. to 10 p.m. Friday and Saturday, with a
+  daily happy hour from 2 to 5 p.m. `blog-group-dining.html` names the Johnston
+  Terminal, the nine-or-more enquiry form and set group menus at $19.00, $22.50
+  and $27.25; none of that is contradicted.
+- **Pineridge Hollow**: open, 67086 Heatherdale Road, Oakbank. Its own site is
+  live and taking restaurant reservations, and its hours page gives 10 a.m. to
+  8 p.m. Monday to Friday and 9 a.m. to 8 p.m. at weekends. The private-events
+  contact is 204-777-3881 ext. 121. The Village Studio for up to 30 on
+  `blog-winnipeg-event-venues.html` is unchanged.
+- **Rae & Jerry's Steak House**: open, 1405 Portage Avenue, 204-783-6155, from
+  its own site (raeandjerrys.com; raeandjerrys.ca does not resolve) and an active
+  OpenTable listing. `blog-group-dining.html` gives groups up to 300 and an
+  automatic gratuity from 11 guests, both unchanged.
+
+**Ledger backfill sweep: `blog-winnipeg-fall-colours.html`.** Nothing added. The
+post names no commercial business at all; Kildonan Park, Assiniboine Park and its
+English Garden, The Leaf, the zoo, Bois-des-Esprits and the elm boulevards of
+River Heights, Wolseley, Crescentwood and Wellington Crescent are all parks or
+public space. Moved to "Swept".
+
+**Part 2, new post: `blog-royal-mtc-intrepid-winnipeg.html`, "Intrepid at Royal
+MTC 2027: Jan 13 to Feb 6, Tickets".** Form: question and answer, six questions
+plus the "Where to stay" question the event-post rules allow. Royal MTC's own
+production page confirms the run (January 13 to February 6, 2027, John Hirsch
+Mainstage, 174 Market Avenue), the world premiere by Alex Poch-Goldin directed by
+Kelly Thornton, the cast of fourteen led by Kevin Klassen as William Stephenson
+and Steve Ross as Churchill, and the content advisories. Performance times are
+not published by the company, so the post states none and sends readers to the
+box office; the $30 to $102 range on a third-party listing was left off and only
+the organiser's "from $30" is used. The parking section is taken whole from Royal
+MTC's own parking page, which is the kind of street-level answer the search-demand
+notes ask for. Internal links to the performing arts season, Exchange District,
+transportation, Winterruption, WSO, New Music Festival and Beetlejuice pages.
+Registered in `articles-data.js`, `articles_data.json`, the `blog.html` grid and
+`blogPost` JSON-LD, `sitemap.xml` and `llms.txt`; `check-blog-listing.py` prints
+OK at 205 posts. Provenance in `post-sources.md`.
+
+**Events queue: the top entry was skipped again, for the second run running.**
+`new-years-day-at-the-forks` stays in place. theforks.com now answers every
+request from this environment with a bot-check interstitial ("Please wait while
+your request is being verified"), so neither the January calendar nor a programme
+for January 1 can be read, and the post would have to invent a start time and an
+admission rule. Owner action if it matters: that page may need to be read by hand.
+The Intrepid entry was taken instead and is now deleted from the queue.
+
+**Part 2b, events calendar.** `update-events.py --check` found no broken entries.
+Added: **Intrepid at Royal MTC, January 13 to February 6, 2027, John Hirsch
+Mainstage, 174 Market Ave, confirmed**, pointing at the new post. 112 upcoming
+events, 87 confirmed in the JSON-LD.
+- Five stale entries (Candlelight November 28, WSO Messiah, Amero Little
+  Christmas, Sesame Street Live, WSO Christmas Pops) are all between one and nine
+  days past and were left in place, per the 30-day rule; the Candlelight series
+  already has its January 16 and March 5 dates on the calendar.
+- Typical entries inside 60 days, checked once each: the **snow maze at A Maze in
+  Corn** still says only "Opens: mid January 2027" on cornmaze.ca, so the
+  January 15 entry stays typical. **Warming Huts** and the two Forks entries
+  (Arctic Glacier Winter Park, Nestaweya River Trail) could not be checked:
+  warminghuts.com and theforks.com both serve the same bot-check interstitial.
+  All three stay typical; none was changed.
+- Queue refill: one event added, **Misery at Royal MTC's Tom Hendry Warehouse,
+  January 27 to February 13, 2027**, confirmed on the company's own production
+  list and with no post or calendar entry. The rest of the two-to-eight-week
+  window is already covered: Beetlejuice, Hilary Duff, the New Music Festival,
+  Winterruption, the WSO's January dates, the Jets and Moose home games, the
+  Harlem Globetrotters and Leaf After Dark all have posts and entries. Royal
+  Winnipeg Ballet's Swan Lake (March 4 to 7, 2027) and Manitoba Opera's Madama
+  Butterfly (April 17, 21 and 23, 2027) were confirmed on their own sites but
+  fall outside the window and were not added.
+
+---
+
 ## 2026-12-06 (body-text edit of 118 posts)
 
 Body text only, titles and descriptions untouched (they were tuned from

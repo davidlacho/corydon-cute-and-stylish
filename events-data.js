@@ -434,6 +434,14 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Intrepid at Royal MTC",
+      "url": "/blog-royal-mtc-intrepid-winnipeg.html",
+      "start": "2027-01-13",
+      "end": "2027-02-06",
+      "venue": "John Hirsch Mainstage, 174 Market Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Leaf After Dark: Fleurs de Villes WILD",
       "url": "/blog-leaf-after-dark-winnipeg.html",
       "start": "2027-01-14",

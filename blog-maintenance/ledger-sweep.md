@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-fall-colours.html
 - blog-winnipeg-filipino-food-guide.html
 - blog-winnipeg-folk-festival.html
 - blog-winnipeg-food-trucks.html
@@ -80,6 +79,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-fall-colours.html (2026-12-07, nothing added: the post names no commercial business. Everything in it is a park, a public space or a boulevard: Kildonan Park and the Witch's Hut, Assiniboine Park and its English Garden, The Leaf, the zoo, Bois-des-Esprits along the Seine River in St. Vital, and the elm boulevards of River Heights, Wolseley, Crescentwood and Wellington Crescent. None of those take ledger entries.)
 - blog-winnipeg-cycling-routes.html (2026-12-06, nothing added: the only commercial business it names, Bicycle Garden run by the non-profit Plain Bicycle on Sherbrook Street, was already in the ledger as "Plain Bicycle (Bicycle Garden)" and this filename was appended to its `pages`. The trails it covers (the Assiniboine River Trail, the Awasisak Meskanow Greenway, the Harte Trail) and the Winnipeg Trails Association are not in ledger scope.)
 - blog-winnipeg-craft-distilleries.html (2026-12-05, one added: Shrugging Doctor Beverage Company, the Manitoba fruit-wine maker with the 100-seat restaurant and wine bar in St. James, unverified at 2026-01-01 because the sweep did not source it. Patent 5 Distillery and Capital K Distillery were already in the ledger and this filename was appended to both. The post names nothing else in ledger scope; the product lines it lists (WPG Vodka, Tall Grass Spirits, Manitoba Moonshine, Made by Manitoba) are brands rather than businesses.)
 - blog-winnipeg-chinatown-guide.html (2026-12-04, one added: Dim Sum Garden on King St, unverified at 2026-01-01; Kum Koon Garden was already in the ledger and this page was appended to its `pages`. The post's only other named places, the Chinatown Arch, the Chinese Heritage Garden and the Dynasty Building, are civic landmarks and do not take ledger entries.)

@@ -16,6 +16,59 @@ Newest first.
 
 ---
 
+## blog-royal-mtc-intrepid-winnipeg.html, published 2026-12-07
+
+- **Run, venue, creative team and cast.** Royal MTC's own production page
+  (royalmtc.ca/Current-Plays/Intrepid.aspx) gives the run as January 13 to
+  February 6, 2027 on the John Hirsch Mainstage, 174 Market Avenue, R3B 0P8; a
+  world premiere written by Alex Poch-Goldin and directed by Kelly Thornton;
+  Kevin Klassen as William Stephenson and Steve Ross as Winston Churchill, in a
+  cast of fourteen that also names Ian Fleming, Charles Lindbergh and Reinhard
+  Heydrich among the parts. The same page carries the synopsis (1940, Stephenson's
+  campaign to bring the United States into the war, 1940s song and dance) and the
+  content advisories quoted in the post: mature content, occasional strong
+  language, loud noises, strobing and flashing lights, water-based haze. The run
+  dates were also on the company's season listing read 2026-12-01 for the queue
+  entry, and Travel Manitoba's event listing for the show repeats them.
+- **Performance times are deliberately absent from the post.** Neither the
+  production page nor the "Your Visit" pages publish the schedule, so the post
+  says times vary by date and sends the reader to royalmtc.ca and the box office
+  rather than naming a curtain. Travel Manitoba's listing shows 7:30 p.m. and
+  2 p.m. performances, which is consistent with the company's practice, but it is
+  not the organiser's own schedule and was not used.
+- **Prices and box office.** "Single tickets from $30" follows Royal MTC's box
+  office figure already carried on blog-winnipeg-performing-arts-season.html; the
+  production page itself quotes no price, naming only Theatre Under 30, group
+  sales and flex packages, which is why the post says those have no published
+  price. Box office hours (Monday to Saturday noon to 5 p.m., to 8 p.m. on show
+  days; Sunday noon to 3 p.m. on show days only), 204 942 6537, 1 877 446 4500
+  and boxoffice@royalmtc.ca are from royalmtc.ca/Your-Visit.aspx. Travel
+  Manitoba's listing gives a $30 to $102 range; the upper figure is not on the
+  organiser's site and was left off the page.
+- **Parking.** All of it from royalmtc.ca/Your-Visit/Parking.aspx: the theatre
+  owns no lot, including the one beside the building; paid on-street hours
+  Monday to Saturday roughly 8 a.m. to 5:30 p.m.; free after 5:30 p.m., all day
+  Sundays and statutory holidays, two free hours on Saturdays in most areas;
+  three-hour limits on Market Avenue, Rupert Avenue and Lily Street and two hours
+  on the other nearby streets; PayByPhone with a single 30-minute extension; two
+  accessible stalls in the Market Avenue lot.
+- **Transit.** The D19 Corydon's routing and its Kennedy Street terminus are the
+  figures already verified for blog-nurse-john-winnipeg.html and
+  blog-transportation.html. No walk time from Kennedy Street to Market Avenue is
+  stated, because this sandbox cannot check one. Main Street service past City
+  Hall is named without a route number for the same reason.
+- **Overlapping dates** (Winterruption from January 20, the WSO's Beethoven and
+  Sibelius on January 23 and 24, the Winnipeg New Music Festival from January 28,
+  Beetlejuice January 29 to 31) are the confirmed entries already in
+  `events-data.js`. Misery at the Tom Hendry Warehouse from January 27 is from
+  royalmtc.ca's own production list.
+- **Home-to-venue figures.** Only the verified table in `AGENT-INSTRUCTIONS.md`
+  is used: Portage and Main at 3.9 km and about nine minutes, with the Exchange
+  District described as immediately north of it. No drive time to 174 Market
+  Avenue is stated.
+
+---
+
 ## blog-nurse-john-winnipeg.html, published 2026-12-06
 
 - **Date, time, venue and ticketing.** Sunday January 24, 2027, 7 p.m., Burton

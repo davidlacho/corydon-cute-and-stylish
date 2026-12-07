@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-royal-mtc-intrepid-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-07",
+    "title": "Intrepid at Royal MTC 2027: Jan 13 to Feb 6, Tickets",
+    "image": "https://images.unsplash.com/photo-1558970439-add78fc68990?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A stage set of chairs and tables lit by blue spotlights in front of a painted backdrop",
+    "description": "Intrepid, a world-premiere spy thriller, plays Royal MTC's John Hirsch Mainstage, 174 Market Avenue, January 13 to February 6, 2027. Tickets and parking.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>December 7, 2026</span>"
+  },
+  {
     "url": "/blog-nurse-john-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-06",
