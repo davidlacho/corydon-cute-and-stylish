@@ -110,7 +110,23 @@ events, 88 confirmed in the JSON-LD.
   Bridgers (February 23) and Air Supply (February 28) were confirmed on the same
   page but fall outside the window and were not added.
 
-**pa11y (WCAG2AA).** Run on the changed pages; results below the commit.
+**pa11y (WCAG2AA).** 0 errors on all four changed pages, checked against the
+live site after the push: `blog-royal-mtc-misery-winnipeg.html`, `blog.html`,
+`events.html` and the homepage. A local check was not possible this run because
+the sandbox refused to start a local HTTP server, so the live URLs were used, as
+the playbook's own pa11y commands do. Both GitHub Pages builds for this run
+completed successfully and the new post answers 200 at
+staywinnipeg.ca/blog-royal-mtc-misery-winnipeg.html.
+
+**Two commits, not one.** The post went out first, then a second commit replaced
+two invented distances in it: the Mainstage was described as "two blocks south"
+of the Warehouse and the walk between them as "a couple of blocks", neither of
+which was measured. Both now give only the direction, north from Market Avenue to
+Rupert Avenue.
+
+**Branches.** `git ls-remote` shows only `main` on the remote; the session branch
+the sandbox checked this run out on was never pushed, so there was nothing to
+delete.
 
 ---
 
