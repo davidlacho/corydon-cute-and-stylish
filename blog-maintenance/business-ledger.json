@@ -226,7 +226,7 @@
         "blog-winnipeg-vegan-restaurants.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-12"
+      "last_verified": "2026-12-08"
     },
     {
       "name": "Bailey's Restaurant & Bar",
@@ -1681,7 +1681,7 @@
       "address": "100-70 Arthur St",
       "pages": [],
       "status": "open",
-      "last_verified": "2026-11-12"
+      "last_verified": "2026-12-08"
     },
     {
       "name": "Colosimo Coffee Roasters",
@@ -1826,7 +1826,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-08"
     },
     {
       "name": "Fusion Grill",
@@ -1853,7 +1853,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-08"
     },
     {
       "name": "Rae & Jerry's Steak House",
@@ -1880,7 +1880,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-08"
     },
     {
       "name": "Sabi on Taylor",
@@ -1889,7 +1889,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-11"
+      "last_verified": "2026-12-08"
     },
     {
       "name": "Fort Garry Hotel",
@@ -2546,6 +2546,33 @@
       ],
       "status": "open",
       "last_verified": "2026-12-06"
+    },
+    {
+      "name": "Kalan",
+      "address": "1449 Arlington St",
+      "pages": [
+        "blog-winnipeg-filipino-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Max's Restaurant",
+      "address": "1255 St. James St",
+      "pages": [
+        "blog-winnipeg-filipino-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Pampanga Restaurant & Banquet Hall",
+      "address": "349 Henry Ave",
+      "pages": [
+        "blog-winnipeg-filipino-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
     }
   ]
 }

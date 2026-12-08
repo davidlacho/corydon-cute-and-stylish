@@ -574,6 +574,14 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Misery at Royal MTC",
+      "url": "/blog-royal-mtc-misery-winnipeg.html",
+      "start": "2027-01-27",
+      "end": "2027-02-13",
+      "venue": "Tom Hendry Warehouse, 140 Rupert Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg New Music Festival",
       "url": "/blog-winnipeg-new-music-festival.html",
       "start": "2027-01-28",

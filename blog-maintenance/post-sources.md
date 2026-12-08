@@ -16,6 +16,67 @@ Newest first.
 
 ---
 
+## blog-royal-mtc-misery-winnipeg.html, published 2026-12-08
+
+All production facts from Royal MTC's own site, read 2026-12-08.
+
+- `royalmtc.ca/Current-Plays/Misery.aspx`: run of January 27 to February 13,
+  2027 at the Tom Hendry Warehouse; William Goldman's adaptation of the Stephen
+  King novel, directed by Ardith Boxall; cast of Andrew Cecon (Paul Sheldon),
+  Sarah Constible (Annie Wilkes) and Brent Buchanan (Buster); rated Mature, with
+  warnings for strong language, intense stage violence and gore, forcible
+  confinement, loud noises and possible flashing lights; the production is also
+  Royal MTC's Regional Tour show for the season, travelling to communities in
+  Manitoba and Ontario. The page publishes no performance times, no preview or
+  opening dates, no running time and no prices, so the post states none of those
+  and sends the reader to the box office.
+- `royalmtc.ca/Contact-Us/Venue-Rentals.aspx`: the company's own capacities.
+  John Hirsch Mainstage, 174 Market Avenue, 773 seats (535 main floor, 238
+  balcony), 3 wheelchair spaces. Tom Hendry Warehouse, 140 Rupert Avenue, 286
+  seats, 2 wheelchair spaces. These are the figures in the post; the 785 and 787
+  numbers that circulate for the Mainstage come from travel and venue
+  directories and were not used.
+- `royalmtc.ca/Your-Visit/Hours-Contact.aspx`: the Warehouse address as 140
+  Rupert Avenue at Lily Street; Mainstage box office Monday to Saturday noon to
+  5 p.m., to 8 p.m. on show days, Sunday noon to 3 p.m. on show days only;
+  Warehouse box office open from 60 minutes before to 15 minutes after a
+  performance and closed on days without one; 204 942 6537, 1 877 446 4500,
+  boxoffice@royalmtc.ca.
+- `royalmtc.ca/Your-Visit/Accessibility.aspx`: the Warehouse's only entrance at
+  the corner of Lily Street and Rupert Avenue, at ground level with a large
+  push-button door opener; two wheelchair spaces in row A reached by a ramp on
+  the left of the lobby, bookable by phone or email only; open captions, relaxed
+  performances, live audio description and at least one ASL-interpreted
+  performance a season.
+- `royalmtc.ca/Your-Visit/Parking.aspx`: the company owns no lot, including the
+  one beside the building; paid on-street hours Monday to Saturday about 8 a.m.
+  to 5:30 p.m., free after 5:30 p.m., all day Sunday and on statutory holidays,
+  and two hours on Saturdays in most areas; three-hour limits on Rupert Avenue,
+  Lily Street and Market Avenue and two hours on surrounding streets;
+  PayByPhone with one 30-minute extension; two accessible stalls in the Market
+  Avenue lot.
+- `winnipegarchitecture.ca` (Winnipeg Architecture Foundation): the building at
+  140 Rupert Avenue was built in 1946 as the Brewery Products Ltd. garage, by
+  Northwood and Chivers, and has been MTC's Warehouse theatre since 1969. This
+  is the only non-organiser source in the post and is used only for the
+  building's history, not for a seat count.
+- Single tickets "start at $30" is Royal MTC's own figure, carried over from the
+  Intrepid page sourced on 2026-12-07. A third-party listing
+  (exchangedistrict.org) gives a $30.00 to $102.00 range and two matinee times
+  (February 7 at 2 p.m., February 11 at 1 p.m.); neither was published, because
+  the company itself publishes no times for the run.
+- Dates of the other events the post names were already sourced on earlier runs
+  and are on the events calendar: Winnipeg New Music Festival from January 28,
+  Beetlejuice January 29 to 31, Intrepid closing February 6, the Ram Motorsports
+  Spectacular February 6 and 7, Festival du Voyageur February 12 to 21.
+- No drive time, walk time or distance from the house appears beyond the
+  playbook's verified table (Portage and Main, 3.9 km and about nine minutes;
+  the Corydon Avenue stop about ten minutes' walk). The distance between the two
+  theatres is given as "a couple of blocks" rather than in minutes, because it
+  was not measured.
+
+---
+
 ## blog-royal-mtc-intrepid-winnipeg.html, published 2026-12-07
 
 - **Run, venue, creative team and cast.** Royal MTC's own production page

@@ -7,6 +7,113 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-08
+
+**Part 1, businesses verified (6, the stalest batch, all six at 2026-11-11 or
+2026-11-12).** No closures, moves or renames, and no page edits were needed. All
+six stamped 2026-12-08.
+
+- **SMITH (Inn at the Forks)**: open, 75 Forks Market Road, 204 944 2445, from
+  the restaurant's own site, which gives 6:30 a.m. to 10 p.m. Monday to Thursday,
+  to midnight Friday, 8 a.m. to midnight Saturday and 8 a.m. to 9 p.m. Sunday.
+  Its site now describes private and semi-private spaces for groups of 12 to 50
+  and no longer names the individual rooms. `blog-group-dining.html` gives the
+  Harvest Table at 8, The Cabin at 12, the Library Table at 20, The Solstice at
+  50 seated and 180 for the whole restaurant. Nothing contradicts those numbers,
+  so they stand, but a later run should treat them as the detail most likely to
+  have gone stale, since the company no longer publishes it.
+- **The Gates on Roblin**: open, 6945 Roblin Boulevard, Headingley,
+  204-224-2837, dinner Wednesday to Saturday from 5 p.m. and Sunday brunch from
+  10:30 a.m. on its own site. A Trip.com listing marks it closed; that is wrong,
+  and the restaurant's own weddings and events page settles the figure our page
+  uses: a **Grand Ballroom for up to 350 seated** (400 standing), a half ballroom
+  for 125, and the historic restaurant for up to 80. `blog-group-dining.html`
+  says "a ballroom for 350", which is correct.
+- **Resto Gare**: open, 630 Des Meurons Street, 204-237-7072, from its own site,
+  which is live and taking New Year's Eve reservations. It still describes the
+  1913 train station and the railcar lounge that `blog-group-dining.html` names.
+  Regular weekly hours are not published on the site and third-party listings
+  disagree, so none were added; the post states none.
+- **Sabi on Taylor**: open at 1360 Taylor Avenue, 204-415-7938. **The name is
+  unverified.** `blog-group-dining.html` calls it "Sabi on Taylor (the former
+  Wasabi Sabi)", and every listing found today, OpenTable included, still uses
+  Wasabi Sabi; sabiontaylor.com does not resolve. No source either confirms or
+  refutes the rename, so the page was left exactly as it is. A later run should
+  settle it by phone or from the restaurant's social accounts, and the parenthesis
+  on the page covers both names in the meantime.
+- **Amsterdam Tea Room and Bar**: open, 103-211 Bannatyne Avenue, (204) 946-1777,
+  from its own site: 4 p.m. to midnight Sunday to Thursday and 4 p.m. to 1 a.m.
+  Friday and Saturday. It is named on four pages; none of them states hours, so
+  nothing changed.
+- **Más Coffee Co.**: open, 100-70 Arthur Street in the Exchange District,
+  listed in the Exchange District BIZ business directory. mascoffee.ca returned
+  an empty page today, so hours are unverified; the ledger entry has no pages, so
+  nothing on the site depends on it.
+
+**Ledger backfill sweep: `blog-winnipeg-filipino-food-guide.html`.** Three added,
+all at `last_verified: 2026-01-01` because the sweep did not source them: Kalan
+(1449 Arlington Street), Max's Restaurant (1255 St. James Street) and Pampanga
+Restaurant & Banquet Hall (349 Henry Avenue). Nothing else in the post is in
+ledger scope. Moved to "Swept". Ledger now holds 272 businesses.
+
+**Part 2, new post: `blog-royal-mtc-misery-winnipeg.html`, "Misery at Royal MTC
+2027: Jan 27 to Feb 13, Tickets".** Form: comparison, the Tom Hendry Warehouse
+production set against *Intrepid* on the John Hirsch Mainstage, which it overlaps
+from January 27 to February 6. Everything came off royalmtc.ca today: the run
+dates, the Warehouse address of 140 Rupert Avenue at Lily Street, Goldman's
+adaptation of the King novel directed by Ardith Boxall with Andrew Cecon, Sarah
+Constible and Brent Buchanan, the Mature rating and its warnings, the company's
+own capacities (286 seats and two wheelchair spaces at the Warehouse against 773
+and three on the Mainstage), the two box offices' very different hours, the
+accessibility entrance and ramp, the parking rules, and the Regional Tour. The
+building's 1946 history as the Brewery Products Ltd. garage comes from the
+Winnipeg Architecture Foundation. Performance times, previews and a price ceiling
+are **not** published by the company, so the post states none and sends readers
+to the box office; a third-party $30 to $102 range and two matinee times were
+left off, as on the Intrepid page. Internal links to the Intrepid page, the New
+Music Festival, Beetlejuice, Festival du Voyageur, the performing arts season,
+the Exchange District and transportation. Registered in `articles-data.js`,
+`articles_data.json`, the `blog.html` grid and `blogPost` JSON-LD, `sitemap.xml`
+and `llms.txt`; `check-blog-listing.py` prints OK at 206 posts. Provenance in
+`post-sources.md`.
+
+**Events queue: the top entry was skipped for the third run running.**
+`new-years-day-at-the-forks` stays in place. theforks.com loaded normally today,
+so yesterday's bot-check has cleared, but its January 1, 2027 listing still reads
+only "New Year's Day at The Forks", venue The Forks Market, with "More
+information coming soon!" and no start time or admission rule. The post cannot be
+written without inventing them. The Misery entry was taken instead and is now
+deleted from the queue, which leaves the Events queue holding only the New Year's
+Day entry.
+
+**Part 2b, events calendar.** `update-events.py --check` found no broken entries.
+Added: **Misery at Royal MTC, January 27 to February 13, 2027, Tom Hendry
+Warehouse, 140 Rupert Ave, confirmed**, pointing at the new post. 113 upcoming
+events, 88 confirmed in the JSON-LD.
+- Five stale entries (Candlelight November 28, WSO Messiah, Amero Little
+  Christmas, Sesame Street Live, WSO Christmas Pops) are all between two and ten
+  days past and were left in place, per the 30-day rule. The oldest, Candlelight
+  on November 28, falls due for removal on 2026-12-28.
+- Typical entries inside 60 days, checked once each: **Arctic Glacier Winter
+  Park** (December 19) and the **Nestaweya River Trail skating season**
+  (January 9) are both still unannounced on theforks.com, whose December calendar
+  lists neither and whose skating conditions page 404s; **Warming Huts**
+  (January 18) publishes only "registration opens July 1, 2026" and says winners
+  are announced in December with no date. The **snow maze at A Maze in Corn**
+  (January 15) was checked yesterday and still says only "mid January 2027". All
+  four stay typical; none was changed.
+- Queue refill: **nothing added**, because the two-to-eight-week window is fully
+  covered. Canada Life Centre's own events page lists the Harlem Globetrotters
+  (January 5), Hilary Duff (January 30), Simple Plan (February 2) and the Ram
+  Motorsports Spectacular (February 6 and 7) as its only non-hockey dates in the
+  window, and every one already has both a post and a calendar entry. Phoebe
+  Bridgers (February 23) and Air Supply (February 28) were confirmed on the same
+  page but fall outside the window and were not added.
+
+**pa11y (WCAG2AA).** Run on the changed pages; results below the commit.
+
+---
+
 ## 2026-12-07
 
 **Part 1, businesses verified (6, the stalest batch, all six at 2026-11-11).** No

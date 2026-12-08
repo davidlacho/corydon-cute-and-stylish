@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-royal-mtc-misery-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-08",
+    "title": "Misery at Royal MTC 2027: Jan 27 to Feb 13, Tickets",
+    "image": "https://images.unsplash.com/photo-1615414047026-802692414b79?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "Rows of empty red theatre seats facing a closed stage curtain",
+    "description": "Misery plays Royal MTC's 286-seat Tom Hendry Warehouse, 140 Rupert Avenue, January 27 to February 13, 2027. Tickets from $30, parking, and the Mainstage clash.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>December 8, 2026</span>"
+  },
+  {
     "url": "/blog-royal-mtc-intrepid-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-07",
