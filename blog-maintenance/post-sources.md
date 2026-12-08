@@ -72,8 +72,8 @@ All production facts from Royal MTC's own site, read 2026-12-08.
 - No drive time, walk time or distance from the house appears beyond the
   playbook's verified table (Portage and Main, 3.9 km and about nine minutes;
   the Corydon Avenue stop about ten minutes' walk). The distance between the two
-  theatres is given as "a couple of blocks" rather than in minutes, because it
-  was not measured.
+  theatres is given only as a direction, north from Market Avenue to Rupert
+  Avenue, because neither the distance nor the walking time was measured.
 
 ---
 
