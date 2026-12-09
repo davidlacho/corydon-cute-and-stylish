@@ -134,6 +134,16 @@ page's sitemap `<lastmod>` was bumped.
 `sitemap.xml` (new post added; `blog.html`, `events.html` and
 `blog-group-dining.html` lastmods bumped). `check-blog-listing.py` prints OK.
 
+**pa11y, WCAG2AA, run against the live site after the GitHub Pages deploy
+succeeded (run 48290748383, commit de7a816).** Four pages checked,
+four passed, zero errors: `blog-riding-mountain-national-park-trip.html`,
+`blog.html`, `events.html` and `blog-group-dining.html`. No re-test was needed.
+The new post, the regenerated index and the regenerated events page all return
+200 on staywinnipeg.ca, the new guide appears in the `blog.html` grid, and the
+corrected Bailey's sentence is live. Branch hygiene: `origin` holds only `main`;
+the sandbox's session branch `claude/dazzling-mayer-jwktro` was already gone and
+the stale ref was pruned locally.
+
 ---
 
 ## 2026-12-08
