@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-riding-mountain-national-park-trip.html",
+    "category": "winnipeg",
+    "date": "2026-12-09",
+    "title": "Riding Mountain National Park: Fees, Drive Time, Trails",
+    "image": "https://images.unsplash.com/photo-1770421644948-e745d3b956d1?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "Snow-covered trail curving into a stand of bare birch and snow-laden spruce",
+    "description": "Parks Canada puts Riding Mountain 3.5 hours west of Winnipeg. The gate is $10 an adult or $19.50 for a carful, and nearly 130 km of trail stays open in winter.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 9, 2026</span>"
+  },
+  {
     "url": "/blog-royal-mtc-misery-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-08",

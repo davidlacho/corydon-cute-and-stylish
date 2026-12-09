@@ -16,6 +16,62 @@ Newest first.
 
 ---
 
+## blog-riding-mountain-national-park-trip.html, published 2026-12-09
+
+Every figure on the page comes from Parks Canada's own Riding Mountain pages,
+read 2026-12-09.
+
+- **"3.5 hours west of Winnipeg", Highway 10 and Highway 19, the airports:**
+  parks.canada.ca/pn-np/mb/riding/visit. That page gives the drive as "3.5 hours
+  west of Winnipeg" and states no kilometre distance from Winnipeg, so the post
+  gives none either. It also gives Highway 10 running north from Brandon, 95 km
+  south of the park, through Wasagaming and on to Dauphin, 13 km past the
+  northern boundary; Highway 19 entering from the east through the escarpment;
+  the entry permit sold at the park gateways; the Visitor Services Centre at
+  135 Wasagaming Drive; and Dauphin, Brandon and the Erickson airstrip.
+- **Fees:** parks.canada.ca/pn-np/mb/riding/visit/tarifs-fees, last modified
+  2026-09-04 per the page. Adult $10.00, senior 65+ $8.75, youth 6 to 17 free,
+  family/group up to seven people in one vehicle $19.50. Discovery Pass $83.50
+  adult, $71.50 senior, $167.50 family/group. **The page does not label the
+  Discovery Pass "annual",** so the post says only that it is the pass to ask
+  about at the gate if you expect to come back; it does not state a validity
+  period.
+- **Winter facilities and rules:**
+  parks.canada.ca/pn-np/mb/riding/activ/activites_hivernales-winter_activities.
+  The rink beside the cookshack behind the Visitor Centre, the skating trails
+  through the trees toward the main beach and the snow fort; the warming shelter
+  behind the Visitor Centre with wood supplied; heated washrooms in the Visitor
+  Centre parking lot open 24 hours year round; six oTENTiks and one yurt plus
+  unserviced frontcountry sites open year round at Wasagaming campground, with
+  heated washrooms, showers and a heated kitchen shelter; groceries sold year
+  round; **the only gas station is in Onanole and there are none in the park in
+  winter**; the 2.5 cm fat-bike sink test; classic skiing restricted to
+  track-set portions; Friends of Riding Mountain rentals.
+- **Trails and distances:** parks.canada.ca/pn-np/mb/riding/visit/activ4/activ5,
+  the park's winter trail guide. "Nearly 130 km of winter trails". Only two
+  groomed, both by volunteers: Moose Lake 10.5 km loop and Deep Lake 8.6 km
+  return, with a warm-up shelter at the end of the access road trail. Grey Owl
+  14.8 km return with a warming hut; Compound Ski 8.4 km long loop and 5.4 km
+  short loop, reached from the Lake Katherine Day Use area; Lake Katherine Ski
+  3.5 km loop; Arrowhead 3.2 km loop; Wasagaming Campground loops 5.9, 3.2 and
+  1.9 km. Snowmobiling confined to the surface of Clear Lake for ice fishing.
+- **manitoba511.ca** is named only as the place a reader checks highway
+  conditions; the post states no road condition of its own.
+- **Not stated anywhere on the page:** any drive time or distance from the
+  house, any opening or closing date for a trail or the rink, any grooming
+  schedule, any admission price other than Parks Canada's published rates, and
+  the name of any gas station or business in Onanole. The post names no
+  commercial business, so the ledger needed no new entry; Friends of Riding
+  Mountain is a non-profit and out of ledger scope.
+- **Image:** Unsplash photo-1770421644948-e745d3b956d1, a snow-covered trail in
+  bare birch and spruce, not previously used on the site. It is not a photograph
+  of Riding Mountain and the alt text describes only what the photo shows.
+  Wikimedia Commons has real Riding Mountain photographs (File:East Gate
+  RMNP.jpg is the best of them) but they are CC BY-SA 4.0, which would need an
+  attribution line the layout has nowhere to put, so they were not used.
+
+---
+
 ## blog-royal-mtc-misery-winnipeg.html, published 2026-12-08
 
 All production facts from Royal MTC's own site, read 2026-12-08.

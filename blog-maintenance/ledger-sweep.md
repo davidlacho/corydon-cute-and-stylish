@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-folk-festival.html
 - blog-winnipeg-food-trucks.html
 - blog-winnipeg-free-things-to-do.html
 - blog-winnipeg-fringe-festival-guide.html
@@ -78,6 +77,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-folk-festival.html (2026-12-09, nothing added: the post names no business in ledger scope. The Winnipeg Folk Festival itself and its office at 203-211 Bannatyne Avenue are a festival, Birds Hill Provincial Park and Winnipeg Transit are public bodies, and the stages, campgrounds and the Chickadee Big Top are festival infrastructure. Front Gate Tickets is the festival's online ticketing platform, not a restaurant, shop or venue, so it falls outside the categories the ledger tracks. On-site food is sold by unnamed festival vendors.)
 - blog-winnipeg-filipino-food-guide.html (2026-12-08, three added, all unverified at 2026-01-01 because the sweep did not source them: Kalan at 1449 Arlington Street in the West End, Max's Restaurant at 1255 St. James Street, and Pampanga Restaurant & Banquet Hall at 349 Henry Avenue. The post names nothing else in ledger scope; the dishes it explains (lumpia, lechon, sisig, adobo, pancit, silog) are food, not businesses, and the Health Sciences Centre is named only as a landmark.)
 - blog-winnipeg-fall-colours.html (2026-12-07, nothing added: the post names no commercial business. Everything in it is a park, a public space or a boulevard: Kildonan Park and the Witch's Hut, Assiniboine Park and its English Garden, The Leaf, the zoo, Bois-des-Esprits along the Seine River in St. Vital, and the elm boulevards of River Heights, Wolseley, Crescentwood and Wellington Crescent. None of those take ledger entries.)
 - blog-winnipeg-cycling-routes.html (2026-12-06, nothing added: the only commercial business it names, Bicycle Garden run by the non-profit Plain Bicycle on Sherbrook Street, was already in the ledger as "Plain Bicycle (Bicycle Garden)" and this filename was appended to its `pages`. The trails it covers (the Assiniboine River Trail, the Awasisak Meskanow Greenway, the Harte Trail) and the Winnipeg Trails Association are not in ledger scope.)

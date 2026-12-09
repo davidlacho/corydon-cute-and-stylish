@@ -7,6 +7,135 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-09
+
+**Part 1, businesses verified (6, the stalest batch: three at 2026-01-01, two at
+2026-11-12, one at 2026-11-13).** One correction, on `blog-group-dining.html`.
+All six stamped 2026-12-09.
+
+- **Kalan**: open, 1449 Arlington Street in the West End. No official site was
+  found; the evidence is a live DoorDash store page and current directory
+  listings at that address, all describing a Filipino restaurant. Hours are
+  unverified and `blog-winnipeg-filipino-food-guide.html` states none, so nothing
+  changed. The post's "open since 2010" was not re-sourced today and should be
+  treated as the claim most likely to need checking on a later pass.
+- **Max's Restaurant**: open, 1255 St. James Street Unit 1, (204) 615-6297.
+  Ordering and directory listings are live and agree on the address. Published
+  hours disagree across sources (11 a.m. to 7:30/8/9 p.m. depending on the
+  listing), so none were added; the post states none.
+- **Pampanga Restaurant & Banquet Hall**: open, 349 Henry Avenue,
+  (204) 947-3148. Its online ordering page is live and carries a 2026 copyright.
+  Listings disagree on hours and on whether it opens Monday and Tuesday, so none
+  were added. The banquet hall the post describes is still part of how the
+  business is listed.
+- **Nicolino's**: open, 4-2077 Pembina Highway, (204) 269-5004. OpenTable's
+  listing is live, flags a private room, and carries a diner review describing
+  "the back private room". `blog-group-dining.html` says it "has a back private
+  room; call for its size", which is exactly right and was left alone.
+- **Unicity Taxi**: open, 340 Hargrave Place, dispatch (204) 925-3131, from the
+  company's own site (unicitytaxi.ca now redirects to unicitytaxi.mb.ca), which
+  states 24-hour service with the office open 8 a.m. to 4 p.m. weekdays. The
+  site does not mention airport service; `blog-winnipeg-airport-arrival-guide.html`
+  names Unicity only as one of the operators at the arrivals taxi stand, which
+  nothing contradicts, so it was left as written.
+- **Bailey's Restaurant & Bar: renamed, and the page was corrected.** The
+  restaurant's own site, baileysprimedining.com, calls it **Bailey's Restaurant
+  & Lounge** throughout, at 185 Lombard Avenue, (204) 944-1180, with a dinner
+  menu PDF dated 2026 and group menus dated 2026-2027. It describes "themed
+  private dining rooms" (plural), a special group menu for parties of 20 or more,
+  and opening the restaurant after hours for a function. It does **not** say the
+  private rooms are upstairs, and its private-dining page could not be reached
+  at either obvious URL. `blog-group-dining.html` said "Bailey's Restaurant &
+  Bar ... uses its upstairs dining room for private parties"; both the name and
+  the single upstairs room were unsupported, and the sentence now reads
+  "Bailey's Restaurant & Lounge at 185 Lombard Avenue has several themed private
+  dining rooms, sets a group menu for parties of 20 or more, and will open the
+  restaurant after hours for a function." The ledger entry was renamed to match.
+  Third-party listings (Yelp, Tripadvisor, older Winnipeg guides) still use
+  "Bailey's Restaurant & Bar" and still publish room names and capacities
+  (Winter Garden 70, Board of Governors 40, Library 25, Oliver's 110, Lounge
+  125) that the restaurant itself no longer publishes; none of those numbers
+  were put on the page.
+
+**Ledger backfill sweep: `blog-winnipeg-folk-festival.html`.** Nothing added.
+The post names no business in ledger scope: the festival and its Bannatyne
+Avenue office are a festival, Birds Hill Provincial Park and Winnipeg Transit
+are public bodies, the stages and campgrounds are festival infrastructure, and
+on-site food comes from unnamed festival vendors. Front Gate Tickets is the
+festival's online ticketing platform, which is not one of the categories the
+ledger tracks. Moved to "Swept". Ledger still holds 272 businesses.
+
+**Part 2, new post: `blog-riding-mountain-national-park-trip.html`, "Riding
+Mountain National Park: Fees, Drive Time, Trails".** Form: host's notes, first
+person plural under three subject-specific headings. 1,001 words.
+
+The Events queue's only entry, `new-years-day-at-the-forks`, was **skipped for
+the fourth time**. theforks.com is behind its bot-check interstitial again
+today, as it was on 2026-12-07, so neither the January calendar nor a programme
+could be read. Nothing is known beyond the 2026-12-08 reading, which gave
+"New Year's Day at The Forks" at The Forks Market with "More information coming
+soon!" and no start time or admission rule. The post cannot be written without
+inventing those, so the entry stays in place with the note extended, and the run
+took the top of the general queue instead.
+
+Everything on the new page is from Parks Canada's own Riding Mountain pages,
+read today: the park 3.5 hours west of Winnipeg (their wording; they publish no
+kilometre figure from Winnipeg, so the post gives none), Highway 10 north from
+Brandon through Wasagaming toward Dauphin and Highway 19 up the escarpment from
+the east, gate rates of $10 adult / $8.75 senior / free for 6 to 17 / $19.50 for
+up to seven people in one vehicle, the Discovery Pass at $83.50 / $71.50 /
+$167.50, the Visitor Services Centre at 135 Wasagaming Drive, nearly 130 km of
+winter trail with only Moose Lake (10.5 km loop) and Deep Lake (8.6 km return)
+groomed and both done by volunteers, the Grey Owl warming hut on a 14.8 km
+return, the Compound, Lake Katherine, Arrowhead and campground loops, the rink
+beside the cookshack behind the Visitor Centre, the 24-hour heated washrooms,
+the six oTENTiks and one yurt open year round, and the fact that the only gas is
+in Onanole with none inside the park in winter. The Discovery Pass is **not**
+described as annual, because Parks Canada's fee page does not label it that way.
+No drive time or distance from the house appears anywhere on the page. The post
+names no commercial business (Friends of Riding Mountain is a non-profit), so
+the ledger needed no new entry. Full provenance in `post-sources.md`.
+
+Image: Unsplash photo-1770421644948-e745d3b956d1, a snow-covered trail through
+bare birch and spruce, new to the site. It is not a photograph of Riding
+Mountain and the alt text claims only what the photo shows. Wikimedia Commons
+does hold real Riding Mountain photographs, and File:East Gate RMNP.jpg would
+have been the better image, but they are CC BY-SA 4.0 and the article layout has
+nowhere to carry the attribution line that licence requires. **Owner decision
+worth having:** if a visible photo credit under the hero image were acceptable,
+the site could start using Commons photographs of the actual places it writes
+about instead of generic stock.
+
+**Part 2b, events calendar.** No change to `events-data.js`. Seven stale
+entries (Candlelight Hans Zimmer 11-28, WSO Messiah 12-03, Amero Little
+Christmas 12-04, Elmo 12-05, WSO Christmas Pops 12-06, Jann Arden 12-08, Jets vs
+Philadelphia 12-08) are all one-off dated performances and all under 30 days
+past, so by the playbook's rule they stay until then and the calendar still
+shows them to anyone browsing back. Of the four "typical" entries starting
+within 60 days: cornmaze.ca now says the snow maze "Opens: mid January 2027",
+which is a window and not a published date, so the entry stays typical at
+2027-01-15; warminghuts.com publishes only that registration for v.2027 opened
+2026-07-01 and no installation dates, so that entry stays typical too; and the
+two Forks entries (Arctic Glacier Winter Park, Nestaweya River Trail) could not
+be checked at all because of the same bot-check interstitial. Nothing was added
+to the events queue: canadalifecentre.ca lists five non-hockey events between
+December 23 and February 10 (Globetrotters, Hilary Duff, Simple Plan and the two
+Ram Motorsports days) and burtoncummingstheatre.ca lists two (Trooper, Nurse
+John), and every one of them already has a post and a calendar entry. The Jets
+entries were checked against `blog-winnipeg-jets.html` and match it game for
+game; the post names no February home dates because the team is away from
+January 28 to February 15. `update-events.py` was run and rewrote the generated
+spans in `events.html`, which dropped the events that have now passed, so that
+page's sitemap `<lastmod>` was bumped.
+
+**Other pages touched:** `blog-group-dining.html` (Bailey's correction, plus
+`article:modified_time` and `dateModified` stamped 2026-12-09), `blog.html` and
+`llms.txt` (regenerated, 207 guides), `events.html` (regenerated),
+`sitemap.xml` (new post added; `blog.html`, `events.html` and
+`blog-group-dining.html` lastmods bumped). `check-blog-listing.py` prints OK.
+
+---
+
 ## 2026-12-08
 
 **Part 1, businesses verified (6, the stalest batch, all six at 2026-11-11 or

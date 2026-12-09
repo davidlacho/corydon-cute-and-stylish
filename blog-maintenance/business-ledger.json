@@ -229,13 +229,13 @@
       "last_verified": "2026-12-08"
     },
     {
-      "name": "Bailey's Restaurant & Bar",
+      "name": "Bailey's Restaurant & Lounge",
       "address": "185 Lombard Ave",
       "pages": [
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-09"
     },
     {
       "name": "Barn Hammer Brewing Company",
@@ -1844,7 +1844,7 @@
         "blog-group-dining.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-12"
+      "last_verified": "2026-12-09"
     },
     {
       "name": "The Gates on Roblin",
@@ -1915,7 +1915,7 @@
         "blog-winnipeg-airport-arrival-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-12"
+      "last_verified": "2026-12-09"
     },
     {
       "name": "Plain Bicycle (Bicycle Garden)",
@@ -2554,7 +2554,7 @@
         "blog-winnipeg-filipino-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-09"
     },
     {
       "name": "Max's Restaurant",
@@ -2563,7 +2563,7 @@
         "blog-winnipeg-filipino-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-09"
     },
     {
       "name": "Pampanga Restaurant & Banquet Hall",
@@ -2572,7 +2572,7 @@
         "blog-winnipeg-filipino-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-09"
     }
   ]
 }
