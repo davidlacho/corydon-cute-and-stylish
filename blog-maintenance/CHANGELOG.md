@@ -154,6 +154,17 @@ Tinkertown, `article:modified_time` and `dateModified` stamped 2026-12-10),
 added; `blog.html`, `events.html` and `blog-things-to-do.html` lastmods bumped).
 `check-blog-listing.py` prints OK and `apply-chrome.py --check` prints OK.
 
+**pa11y, WCAG2AA, run against the live site after the GitHub Pages deploy
+succeeded (run 48534455153, commit 2858676).** Five pages checked, five passed,
+zero errors: `blog-northern-lights-near-winnipeg.html`, `blog-things-to-do.html`,
+`blog.html`, `events.html` and the homepage. No re-test was needed. The new post
+and the corrected things-to-do page both return 200 on staywinnipeg.ca, the new
+guide appears in the `blog.html` grid, and the two astronomy evenings show on the
+events calendar. Branch hygiene: `git fetch --prune` left `origin` holding only
+`main`; the sandbox's session branch `claude/dazzling-mayer-51uwim` was already
+gone on the remote and the local copy, which held nothing `main` lacks, was
+deleted.
+
 ---
 
 ## 2026-12-09
