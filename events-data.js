@@ -199,6 +199,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Astronomy Night: Winter Constellations",
+      "url": "/blog-northern-lights-near-winnipeg.html",
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "time": "7 p.m. to 9 p.m.",
+      "venue": "Oak Hammock Marsh Interpretive Centre, 1 Snow Goose Bay",
+      "status": "confirmed"
+    },
+    {
       "title": "Candlelight: Christmas Classics",
       "url": "/blog-candlelight-concerts-winnipeg.html",
       "start": "2026-12-17",
@@ -520,6 +529,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Astronomy Night: The Year at a Glance",
+      "url": "/blog-northern-lights-near-winnipeg.html",
+      "start": "2027-01-21",
+      "end": "2027-01-21",
+      "time": "7 p.m. to 9 p.m.",
+      "venue": "Oak Hammock Marsh Interpretive Centre, 1 Snow Goose Bay",
+      "status": "confirmed"
+    },
+    {
       "title": "Leaf After Dark: Fleurs de Villes WILD",
       "url": "/blog-leaf-after-dark-winnipeg.html",
       "start": "2027-01-21",
@@ -547,6 +565,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Nurse John",
+      "url": "/blog-nurse-john-winnipeg.html",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "time": "7 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
       "title": "WSO: Beethoven's Violin Concerto and Sibelius' Symphony No. 1",
       "url": "/blog-wso-beethoven-sibelius-winnipeg.html",
       "start": "2027-01-24",
@@ -562,15 +589,6 @@ const EVENTS_DATA = [
       "end": "2027-01-24",
       "time": "3 p.m.",
       "venue": "Canada Life Centre, 300 Portage Ave",
-      "status": "confirmed"
-    },
-    {
-      "title": "Nurse John",
-      "url": "/blog-nurse-john-winnipeg.html",
-      "start": "2027-01-24",
-      "end": "2027-01-24",
-      "time": "7 p.m.",
-      "venue": "Burton Cummings Theatre, 364 Smith St",
       "status": "confirmed"
     },
     {

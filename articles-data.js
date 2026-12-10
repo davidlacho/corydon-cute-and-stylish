@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-northern-lights-near-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-10",
+    "title": "Northern Lights Near Winnipeg: Where to Go and When",
+    "image": "https://images.unsplash.com/photo-1771944163157-853c3d7325ae?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "Green aurora arcing over snow-laden spruce trees on a clear winter night",
+    "description": "Winnipeg's own sky is too bright most nights. Birds Hill is 24 km north on PTH 59, a park vehicle permit is $9.50 a day, and all of February 2027 is free.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 10, 2026</span>"
+  },
+  {
     "url": "/blog-riding-mountain-national-park-trip.html",
     "category": "winnipeg",
     "date": "2026-12-09",

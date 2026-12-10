@@ -253,7 +253,7 @@
         "blog-winnipeg-tours.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-10"
     },
     {
       "name": "Bistro on Notre Dame",
@@ -262,7 +262,7 @@
         "blog-indigenous-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-10"
     },
     {
       "name": "Black Market Provisions",
@@ -289,7 +289,7 @@
         "blog-winnipeg-ice-cream-gelato.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-10"
     },
     {
       "name": "Buffalo Stone Cafe (FortWhyte Alive)",
@@ -981,7 +981,8 @@
       "name": "St. Norbert Farmers' Market",
       "address": "3514 Pembina Hwy",
       "pages": [
-        "blog-winnipeg-farmers-markets-guide.html"
+        "blog-winnipeg-farmers-markets-guide.html",
+        "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
       "last_verified": "2026-11-23"
@@ -1078,7 +1079,8 @@
       "name": "The Indigenous Kitchen (food truck)",
       "address": "",
       "pages": [
-        "blog-indigenous-winnipeg.html"
+        "blog-indigenous-winnipeg.html",
+        "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
       "last_verified": "2026-11-24"
@@ -1504,11 +1506,9 @@
     {
       "name": "Fun Mountain Water Slide Park",
       "address": "804 Murdock Rd, RM of Springfield",
-      "pages": [
-        "blog-things-to-do.html"
-      ],
+      "pages": [],
       "status": "closed",
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-10"
     },
     {
       "name": "The Rec Room (Seasons of Tuxedo)",
@@ -1526,7 +1526,7 @@
         "blog-winnipeg-jazz-festival.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-10"
     },
     {
       "name": "7-Eleven (781 Corydon Ave)",
@@ -1926,7 +1926,7 @@
         "blog-winnipeg-cycling-routes.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-13"
+      "last_verified": "2026-12-10"
     },
     {
       "name": "Johnston Terminal",
@@ -2573,6 +2573,231 @@
       ],
       "status": "open",
       "last_verified": "2026-12-09"
+    },
+    {
+      "name": "Goldie's Fries",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Baekho",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Champs",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Casama",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Engocha Ethiopian Eatery",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Miss Tiny's Jamaican Food Truck",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "La Taqueria",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "The Poutine King",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Tot Wheels",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "My Heart Melts",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Just Loaded",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Bigg Smoak BBQ",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Blue Haze BBQ",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "The Churro Stop",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "G.G. Gelati",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Mighty Micki's Mini Donuts",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Trendy Treats",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Knapsack Coffee",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Just a Little Squeeze",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Blank Slush",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Bright Side Kitchen",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "KYU Grill",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "The Red Ember",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Prairie Solar Cafe",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-food-trucks.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Tinkertown Family Fun Park",
+      "address": "56111 Murdock Road, Springfield",
+      "pages": [
+        "blog-things-to-do.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-10"
     }
   ]
 }

@@ -7,6 +7,155 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-10
+
+**Part 1, businesses verified (6, the stalest batch: four at 2026-11-13, two at
+2026-11-14).** One correction, on `blog-things-to-do.html`. All six stamped
+2026-12-10.
+
+- **Fun Mountain Water Slide Park: confirmed permanently closed, and the page
+  was corrected.** The ledger has carried it as `closed` for some time, but
+  `blog-things-to-do.html` still listed it as attraction 14 and still linked to
+  funmountain.com. That domain is now a HugeDomains parking page, and Global
+  News, reporting a fire that destroyed a building at the site in the RM of
+  Springfield on Sunday July 10, 2023, calls the park "former" in its headline
+  and "permanently closed" in the body, adding that it had not been operational
+  for a few years by then. The entry was replaced rather than deleted, which
+  keeps the page's title promise of fifteen attractions intact and avoids a
+  retitle: **Tinkertown Family Fun Park**, 56111 Murdock Road in Springfield, on
+  the same road as the old water park. Its own site publishes general admission
+  at $25 for adults and children and $19 for seniors 60 and over with ID,
+  covering the rides and mini golf, and currently reads "CLOSED FOR THE 2026
+  SEASON, SEE YOU IN 2027", which the new paragraph states plainly so nobody
+  drives out in December. Fun Mountain's ledger `pages` array is now empty;
+  Tinkertown was added with today's date.
+- **Bison Bus Tours**: open, and it is FortWhyte Alive's own programme at 1961
+  McCreary Road rather than a separate company. fortwhyte.org answers 403 to
+  everything from this environment, so its page could not be read; the evidence
+  is the link already on `blog-winnipeg-tours.html`, which still resolves
+  (bit.ly to a Tourism Winnipeg campaign redirect and on to
+  fortwhyte.org/explore/tours/bison-bus/), plus a current listing giving a 2026
+  season of June 28 to September 13 with departures from the Alloway Reception
+  Centre at $26 adult, $23 member and $16 for children up to 10. The post states
+  no dates or prices and was left as written. **For a later run:** the link is a
+  2025 email-campaign tracking URL with two redirect hops; it should be swapped
+  for the direct fortwhyte.org address once that host can be read well enough to
+  confirm the page returns 200 to an ordinary browser.
+- **The Fort Garry Hotel**: open, 222 Broadway, 1-800-665-8088, read off the
+  hotel's own site today. It is a Choice Hotels Ascend Collection member and its
+  dining list still includes **The Club Room**, which is the room
+  `blog-winnipeg-jazz-festival.html` names for the 2026 International Jazz
+  Showcase, so that sentence stands. Two findings worth recording but not
+  publishing: the site carries a notice, effective June 16, 2025, that stone
+  repairs continue on the east side behind a covered pedestrian walkway, and a
+  CommercialCafe listing updated July 2026 shows the property for sale with
+  price on request. Neither changes anything a guest reads on our page.
+- **Plain Bicycle (Bicycle Garden)**: open, 267 Sherbrook Street in the
+  Sherbrook Flats building, 204-306-4737. plainbicycle.org describes the space
+  as home to both a full service bike shop and the Winnipeg Trails office, and
+  Travel Manitoba's directory entry for Winnipeg Trails lists bicycle sales,
+  service, parts and rentals plus winter equipment service and rentals, which is
+  what our three pages claim. plainbicycle.ca does not resolve; the live domain
+  is the .org. No hours are published, and none of our pages states any.
+- **Bistro on Notre Dame**: open, 784 Notre Dame Avenue, (204) 691-1515, listed
+  as an operator by Indigenous Tourism Manitoba with a live Tock reservation
+  page. The Manitoba Métis Federation profile still describes Dean Herkert and
+  the Red River Métis sourcing that `blog-indigenous-winnipeg.html` describes.
+  A third-party listing shows Wednesday to Sunday hours; our page states none,
+  so nothing changed.
+- **Bridge Drive-In (BDI)**: open. bridgedrivein.com reads "BOTH LOCATIONS ARE
+  NOW OPEN" for 2026 and lists 766 Jubilee Avenue and 1680 Main Street, which is
+  exactly what `blog-winnipeg-ice-cream-gelato.html` says. The site publishes no
+  hours and the page quotes none.
+
+**Ledger backfill sweep: `blog-winnipeg-food-trucks.html`.** Twenty-four added,
+all at `last_verified: 2026-01-01` because the sweep did not source them:
+Goldie's Fries, Baekho, Champs, Casama, Engocha Ethiopian Eatery, Miss Tiny's
+Jamaican Food Truck, La Taqueria, The Poutine King, Tot Wheels, My Heart Melts,
+Just Loaded, Bigg Smoak BBQ, Blue Haze BBQ, The Churro Stop, G.G. Gelati, Mighty
+Micki's Mini Donuts, Trendy Treats, Knapsack Coffee, Just a Little Squeeze,
+Blank Slush, Bright Side Kitchen, KYU Grill, The Red Ember and Prairie Solar
+Cafe. The post gives no address for any of them, so every `address` is blank.
+The Indigenous Kitchen (food truck) and St. Norbert Farmers' Market were already
+listed and the filename was appended to both. ManyFest, the Folk Festival,
+Festival du Voyageur, The Forks and Old Market Square are out of scope. Moved to
+"Swept". Ledger now holds 297 businesses, up from 272.
+
+**Part 2, new post: `blog-northern-lights-near-winnipeg.html`, "Northern Lights
+Near Winnipeg: Where to Go and When".** Form: explainer, continuous prose under
+two headings. 947 words.
+
+The Events queue's only entry, `new-years-day-at-the-forks`, was **skipped for
+the fifth time**. theforks.com loaded normally today, unlike yesterday, and its
+January 1, 2027 day view was read directly: it carries the title "New Year's Day
+at The Forks", the venue The Forks Market, and "More information coming soon!",
+with no start time and no admission rule. The post cannot be written without
+inventing them. The entry stays in place with the note extended; the
+week-before reading the entry calls for falls around 2026-12-25, which is the
+run that should settle it. The general queue was taken instead.
+
+Everything on the new page is sourced and recorded in `post-sources.md`. The
+spine of it: the Space Weather Prediction Center's own statement that its aurora
+product gives 30 to 90 minutes of notice, falls back to the Kp index when solar
+wind data is unusable, and that a bright aurora can be seen up to about 1,000 km
+from the oval; Manitoba Parks for the PTH 59 north, 24 km route to Birds Hill's
+west entrance, for vehicle permits at $9.50 daily, $16.50 casual and $44.50
+annual to April 30, 2027 with the windshield and plate rules, and for the free
+entry period covering **all of February 2027**; Manitoba Parks again for Spruce
+Woods' RASC Dark-Sky Preserve designation of September 4, 2022 and its 21.5 to
+21.7 mag/arcsec readings; Travel Manitoba for Birds Hill and Oak Hammock Marsh
+being the two options within an hour and for the September to March season; and
+oakhammockmarsh.ca for the two Astronomy Nights and the interpretive centre's
+hours, closures and admission. Darkness times were computed from the solar API's
+UTC fields and converted to CST, per the daylight-saving correction in
+`post-sources.md`: fully dark by about 6:30 p.m. on the December solstice
+against after 9:20 p.m. in mid-March. **No price is quoted for the January
+astronomy evening**, because the marsh publishes none, and no Kp threshold for
+Winnipeg is given, because none is published. No drive time or distance from the
+house appears anywhere on the page.
+
+Image: Unsplash photo-1771944163157-853c3d7325ae, green aurora over snow-laden
+spruce, checked unused across `articles-data.js`, `articles_data.json` and
+`blog.html`, HTTP 200, and viewed before use. There is no local `images/` file
+of a night sky.
+
+**Part 2b, events calendar.** Two entries added, both confirmed, both pointing
+at the new post: **Astronomy Night: Winter Constellations, December 17, 2026, 7
+to 9 p.m.** and **Astronomy Night: The Year at a Glance, January 21, 2027, 7 to
+9 p.m.**, venue Oak Hammock Marsh Interpretive Centre, 1 Snow Goose Bay. 120
+entries, 111 upcoming, 86 confirmed in the JSON-LD.
+
+- Nine stale entries (Candlelight November 28, WSO Messiah, Amero Little
+  Christmas, Elmo, WSO Christmas Pops, Jann Arden, Jets vs Philadelphia, Gene
+  Simmons and the December 9 Leaf After Dark) are all one-off dated performances
+  under 30 days past and stay by the rule. The oldest, Candlelight on November
+  28, falls due for removal on 2026-12-28.
+- All four typical entries inside 60 days were checked once each and **all four
+  stay typical**: theforks.com's skate page was reachable today and lists the
+  river trail's sections but publishes no opening date or section statuses, and
+  no winterpark page exists at the obvious address, so Arctic Glacier Winter
+  Park (December 19) and the Nestaweya River Trail season (January 9) are still
+  unannounced; cornmaze.ca still says the snow maze "Opens: mid January 2027",
+  a window and not a date; warminghuts.com still publishes only that
+  registration for v.2027 opened July 1, 2026, with winners announced in
+  December and no installation date.
+- Queue refill: **nothing added.** The two-to-eight-week window is covered.
+  The only January 2027 Winnipeg dates a search surfaced beyond what we already
+  carry are Candlelight tribute evenings on January 2 and January 8 at the
+  Crescent Arts Centre. **For a later run:** `blog-candlelight-concerts-winnipeg.html`
+  names the January 16 evening but not those two, and the rule is that the post
+  has to name a date before it goes on the calendar, so adding them means
+  refreshing that post first.
+
+**Other pages touched:** `blog-things-to-do.html` (Fun Mountain replaced by
+Tinkertown, `article:modified_time` and `dateModified` stamped 2026-12-10),
+`blog.html` and `llms.txt` (regenerated, 208 guides), `events.html`
+(regenerated and re-stamped by `apply-chrome.py`), `sitemap.xml` (new post
+added; `blog.html`, `events.html` and `blog-things-to-do.html` lastmods bumped).
+`check-blog-listing.py` prints OK and `apply-chrome.py --check` prints OK.
+
+---
+
 ## 2026-12-09
 
 **Part 1, businesses verified (6, the stalest batch: three at 2026-01-01, two at

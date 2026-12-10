@@ -16,6 +16,75 @@ Newest first.
 
 ---
 
+## blog-northern-lights-near-winnipeg.html, published 2026-12-10
+
+- **Forecast lead time and what the maps show.** `spaceweather.gov`, the Space
+  Weather Prediction Center's aurora 30-minute forecast product page, read
+  2026-12-10. Its own wording: "a 30 to 90 minute forecast of the location and
+  intensity of the aurora", the lead time being the solar wind's travel time
+  from the L1 observation point; the Kp index is used instead when solar wind
+  data is contaminated or unavailable, and then there is no lead time. The maps
+  show the aurora as a green oval centred on the magnetic pole that turns red at
+  higher forecast intensity, and the page states a bright aurora can sometimes
+  be seen up to about 1,000 km from the oval. The old `swpc.noaa.gov` address
+  301s to `spaceweather.gov`.
+- **Birds Hill route.** Manitoba Parks' own park page gives the route as PTH 59
+  north, 24 km, to the west park entrance. The page itself says "north"; the
+  post says north and does not call it northeast.
+- **Park vehicle permit fees.** `gov.mb.ca/sd/parks/park-fees/`, read
+  2026-12-10: daily $9.50 (valid to midnight on the day of purchase), casual
+  $16.50 (three consecutive days), annual $44.50 (valid to April 30, 2027), GST
+  included. Permits are required year round, must be printed and displayed in
+  the windshield, and must carry a matching licence plate number; people
+  entering on foot or by bicycle do not need one. Free entry periods for
+  2026-27: June 12-14, July 13-19, September 4-7, and **all of February 2027**.
+  Camping fees still apply during free entry.
+- **Spruce Woods.** Manitoba Parks' night skies page: RASC Dark-Sky Preserve
+  designated September 4, 2022, the province's first; sky quality 21.5 to 21.7
+  magnitudes per square arcsecond, described as among the darkest in southern
+  Manitoba; fully shielded, low-intensity amber lighting; CFB Shilo's ranges and
+  the neighbouring wildlife management areas keep the surrounding country dark;
+  the Winnipeg RASC centre runs an annual star party there. The "about two
+  hours from Winnipeg" figure is Travel Manitoba's, not ours.
+- **Night-viewing rules.** The same Manitoba Parks page: let your eyes adjust
+  for at least 20 minutes; do not watch the sky while driving, park in a lot and
+  turn off headlights and dome lights; use amber or red light; ask permission on
+  private land.
+- **The two places within an hour, and the season.** Travel Manitoba's winter
+  explorer guide to seeing the northern lights, read 2026-12-10: it names Birds
+  Hill Provincial Park and Oak Hammock Marsh as within an hour of the city, says
+  sightings inside Winnipeg happen but are uncommon, and gives September to
+  March as the best window.
+- **Oak Hammock Marsh.** `oakhammockmarsh.ca`, read 2026-12-10. Astronomy Night:
+  Winter Constellations, Thursday December 17, 2026, 7 to 9 p.m., $10 members
+  and $15 non-members, pre-registration required, a theatre presentation
+  followed by rooftop telescope viewing weather permitting. Astronomy Night: The
+  Year at a Glance, Thursday January 21, 2027, same hours and format; **no price
+  is published for the January evening**, so the post states none. Interpretive
+  centre at 1 Snow Goose Bay, hours 10 a.m. to 4:30 p.m., closed December 24, 25
+  and December 28 to January 1 and open December 26 and 27; admission $14
+  adults, $12 seniors 60+, $12 youth 3 to 17, $46 family pass, all plus GST.
+- **Darkness.** Computed from `api.sunrise-sunset.org`'s UTC fields for
+  49.8951, -97.1384, converted to CST (and to CDT for the March date, DST
+  beginning March 14, 2027), per the correction recorded under "Solar API
+  daylight-saving error, found 2026-11-30" in this file. 2026-12-21: sunset
+  4:29 p.m., astronomical twilight ends 6:28 p.m., day length 8 h 05 m.
+  2027-01-15: sunset 4:55 p.m., astronomical twilight ends 6:51 p.m.
+  2027-02-15: sunset 5:46 p.m., astronomical twilight ends 7:35 p.m.
+  2027-03-15: sunset 7:33 p.m. CDT, astronomical twilight ends 9:21 p.m. CDT.
+- **Churchill.** Named only as the place aurora travellers actually fly to; no
+  date, price or operator is stated, and nothing on the page claims a Churchill
+  fact beyond its sitting under the auroral oval, which is Travel Manitoba's.
+- **Deliberately not stated.** Any Kp number as a threshold for Winnipeg, any
+  claim about how often the aurora is visible here, any transit route to Birds
+  Hill or Oak Hammock Marsh, any drive time or distance from the house, and any
+  2027 price for the January astronomy evening.
+- **Image.** Unsplash photo-1771944163157-853c3d7325ae, green aurora over
+  snow-laden spruce. Not a photograph of Manitoba; the alt text claims only what
+  the photo shows.
+
+---
+
 ## blog-riding-mountain-national-park-trip.html, published 2026-12-09
 
 Every figure on the page comes from Parks Canada's own Riding Mountain pages,
