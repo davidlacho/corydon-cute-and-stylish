@@ -93,6 +93,12 @@ entry was added for it. `update-events.py` was rerun and `events.html` regenerat
 Friday January 15, 2027 (same times and price), both confirmed on the Casinos of
 Winnipeg entertainment page today.
 
+**Pa11y and deploy.** Pushed to `main` as ab952dd; the GitHub Pages
+build-and-deployment run for that commit finished successfully and all four changed
+pages return 200 live. `pa11y --standard WCAG2AA` run after the deploy on
+`blog-winnipeg-toboggan-hills.html`, `blog.html`, `events.html` and the homepage:
+four pages checked, four passed, no issues found, no retests needed.
+
 ## 2026-12-10
 
 **Part 1, businesses verified (6, the stalest batch: four at 2026-11-13, two at
