@@ -16,6 +16,50 @@ Newest first.
 
 ---
 
+## blog-winnipeg-toboggan-hills.html, published 2026-12-11
+
+- **The whole list of sites, their addresses and their facilities** comes from the
+  City of Winnipeg's toboggan hills page
+  (legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/TobogganHills.stm, read
+  2026-12-11, page last updated July 27, 2026): four toboggan hills, Civic Park at
+  901 Kimberley Ave, Victoria Jason Park at 255 Redonda St, Harbourview Recreation
+  Complex at 1867 Springfield Rd and Westview Park at 1 Midland St (the last with
+  "Roadway to top of hill is closed during winter months"); and six winter slides,
+  Bunn's Creek Park at 365 McIvor Ave (1 slide, night lighting, warm-up area with
+  washroom), Crescent Drive Park at 781 Crescent Dr (1 slide, washroom), Fraser's
+  Grove Park at 85 Fraser's Grove (1 slide, nothing else listed), Kildonan Park at
+  2015 Main St (2 slides, night lighting, washroom), King's Park at 198 Kings Dr
+  (1 slide, washroom) and St. Vital Park at 190 River Rd (2 slides, night lighting,
+  warm-up area with washroom). Every location on the page carried a bold "Closed"
+  status label on the day it was read, which is why the post states no open date and
+  the info box sends the reader to winnipeg.ca or 311 instead.
+- **Crescent Drive Park's pavilion** (four-season, enclosed fireplace area, warm-up
+  room, west-facing patio over 25.3 hectares of woods and trails, year-round
+  washrooms, winter skating rink, cross-country ski trails, park open 7 a.m. to
+  10 p.m.) comes from the City's own park page,
+  legacy.winnipeg.ca/publicworks/parks/crescent-drive.stm, read 2026-12-11. The
+  nine-hole par-three Crescent Drive golf course shares the 781 Crescent Drive
+  address, per winnipeg.ca/recreation-leisure/golf-courses/crescent-drive.
+- **Westview Park's landfill history** (closed 1948, mostly ash and glass from an
+  old incinerator, grassed over, nicknamed Garbage Hill) comes from the City of
+  Winnipeg's closed-landfill material and the Atlas Obscura piece on the hill's
+  sign, both read 2026-12-11. No height figure is published anywhere we could find,
+  so the post claims none.
+- **St. Vital Park's two slides and treetop lookout, cut at the end of 2017**, come
+  from the City's own news release of 2017-12-22 and are already stated in
+  `blog-st-vital-park.html`.
+- **Daylight**: about eight hours and five minutes on the December solstice in
+  Winnipeg, sun down by roughly half past four, consistent with the figure already
+  used in `blog-northern-lights-near-winnipeg.html`. Note for later runs:
+  timeanddate.com rendered its Winnipeg sunrise and sunset column an hour late when
+  fetched from this environment (9:24 a.m. and 5:29 p.m. for the solstice), while
+  its day-length column, 8:05:23, is right. Trust the day length, not the clock
+  times, if you fetch that page from here.
+- **Not stated on the page**: any drive or walk time from the house to any of these
+  parks. None of them is in the verified distance table in `AGENT-INSTRUCTIONS.md`.
+
+---
+
 ## blog-northern-lights-near-winnipeg.html, published 2026-12-10
 
 - **Forecast lead time and what the maps show.** `spaceweather.gov`, the Space

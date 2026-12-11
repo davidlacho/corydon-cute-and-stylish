@@ -7,6 +7,92 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-11
+
+**Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
+unverified backfill the 2026-12-10 ledger sweep of `blog-winnipeg-food-trucks.html`
+added).** No closures found and no page changed. All six stamped 2026-12-11.
+
+- **Goldie's Fries: open, with a retirement to watch.** CTV Winnipeg reported on
+  June 18, 2025 that Darryl Leiman, then 69, is retiring after 30 years on the food
+  truck scene and that Goldies is up for sale. No closing date and no sale has been
+  reported since, and a current Yelp listing still carries Old Market Square hours.
+  `blog-winnipeg-food-trucks.html` already describes the retirement as upcoming
+  rather than done, which is still the honest reading, so nothing changed. **For a
+  later run:** the page states "11 a.m. to 2 p.m. daily", which matches Tourism
+  Winnipeg's food truck guide; Yelp shows weekdays 10 a.m. to 3 p.m. If the truck
+  survives the sale, the hours sentence is the one to recheck.
+- **Baekho: open.** Tourism Winnipeg lists it as "Baekho Taste of Korea" and
+  describes bowls of bulgogi, je-yuk (spicy pork) or sam-gyeop-sal (pork belly)
+  served with rice and several kinds of banchan, which is what our page says. Its
+  usual spots are the Tyndall Community Market at weekends and the 300 block of
+  Broadway at weekday lunch. No street address, so the ledger `address` stays blank.
+- **Champs: open.** The Filipino Journal describes Chef Charlie's Champs truck and
+  its Filipino poutines topped with sisig, caldereta or kare kare; our page's "sisig
+  poutine" stands. The truck is run out of Charlee's Restaurant & Lounge.
+- **Casama: open.** Tourism Winnipeg calls it the second truck from Charlee's
+  Restaurant & Lounge, rolling since August 2021, Filipino food with Mexican
+  influence, and names sinigang tacos, kilawin, campechana and loaded elote. Our
+  page's "sinigang tacos" is right. A Yelp listing gives the Charlee's address at
+  2255 King Edward Street; the post states no address, so the ledger entry keeps a
+  blank one.
+- **Engocha Ethiopian Eatery: open, weak evidence.** A Winnipeg listing with 29
+  Google reviews is live and carries no permanently-closed flag, and reviewers name
+  the injera, a berbere chicken firfir and a mixed combination plate. Doro wot, which
+  our page gives as an example dish, is not on any menu we could read today. The
+  claim is hedged ("stews like doro wot") and was left alone; a future run with a
+  readable menu should either confirm it or swap in firfir.
+- **Miss Tiny's Jamaican Food Truck: open, and it is a Winnipeg truck.** Tourism
+  Winnipeg carries its own listing (established 2018, patties, jerk chicken on rice
+  and peas, ackee and plantain, jerk poutine) with a Winnipeg PO box and phone
+  number, which settles the question raised by its appearance at Brandon's Food
+  Truck Warz. Most often parked at the Wholesale Club on Ellice. Our page claims
+  only jerk chicken and patties, so nothing changed.
+
+**Part 1, backfill sweep.** `blog-winnipeg-free-things-to-do.html` swept. Nothing
+added: the only two businesses in ledger scope, The Forks Market and the St. Norbert
+Farmers' Market, were already listed, and the filename was appended to both. The rest
+of that post is parks, public institutions and streets.
+
+**Part 2, new post: `blog-winnipeg-toboggan-hills.html`**, "Winnipeg Toboggan Hills:
+Where to Go Sledding, Ranked". A ranked short list of seven sledding sites, every
+address and facility taken from the City of Winnipeg's own toboggan hills page: the
+six maintained winter slides (St. Vital, Kildonan, Bunn's Creek, Crescent Drive,
+King's Park, Fraser's Grove) and the four natural hills, with Westview Park, the one
+people call Garbage Hill, ranked third. The City labels every site "Closed" on that
+page and publishes no season dates, so the post states none and the "Before you go"
+box sends the reader to winnipeg.ca or 311. Crescent Drive Park's four-season
+pavilion, fireplace room and year-round washrooms come from the City's page for that
+park. Hero photo is an Unsplash close-up of sleds on packed snow, new to the site.
+Internal links to the St. Vital Park, Rainbow Stage, Arctic Glacier Winter Park and
+winter activities guides. No drive or walk time from the house is stated anywhere on
+it; none of these parks is in the verified distance table.
+
+**Events queue: `new-years-day-at-the-forks` skipped for the sixth time.**
+theforks.com was behind its bot-check interstitial again today, so neither the January
+calendar nor a programme could be read. Nothing is known beyond the 2026-12-08
+reading ("New Year's Day at The Forks", The Forks Market, "More information coming
+soon!", no start time, no admission rule), so the post still cannot be written without
+inventing it. The entry stays in place; the week-before reading falls around
+2026-12-25.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no data errors and
+ten stale entries, all fewer than 30 days past (Candlelight on 11-28, Handel's Messiah
+12-03, Amero 12-04, Sesame Street Live 12-05, WSO Christmas Pops 12-06, Jann Arden and
+Jets vs Philadelphia 12-08, Gene Simmons and Leaf After Dark 12-09, Jets vs Chicago
+12-10), so all were left for a later run to remove; the Leaf's January dates are
+already on the calendar as separate confirmed entries. Four `typical` entries start
+within 60 days. A Maze in Corn's own site now reads "Opens: mid January 2027" with no
+firm date, so the snow maze entry stays typical; warminghuts.com and theforks.com were
+both behind bot checks, so the warming huts, Arctic Glacier Winter Park and Nestaweya
+River Trail entries stay typical as well. Today's post is not a dated event, so no
+entry was added for it. `update-events.py` was rerun and `events.html` regenerated
+(110 upcoming, 85 confirmed in the JSON-LD); its sitemap `<lastmod>` is today.
+**Added to the events queue:** Toque at Club Regent Event Centre on Saturday January
+2, 2027 (doors 7 p.m., show 8 p.m., from $35) and JD Fortune Rocks INXS there on
+Friday January 15, 2027 (same times and price), both confirmed on the Casinos of
+Winnipeg entertainment page today.
+
 ## 2026-12-10
 
 **Part 1, businesses verified (6, the stalest batch: four at 2026-11-13, two at

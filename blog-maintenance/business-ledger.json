@@ -982,7 +982,8 @@
       "address": "3514 Pembina Hwy",
       "pages": [
         "blog-winnipeg-farmers-markets-guide.html",
-        "blog-winnipeg-food-trucks.html"
+        "blog-winnipeg-food-trucks.html",
+        "blog-winnipeg-free-things-to-do.html"
       ],
       "status": "open",
       "last_verified": "2026-11-23"
@@ -1382,7 +1383,8 @@
         "blog-the-forks.html",
         "blog-things-to-do.html",
         "blog-transportation.html",
-        "blog-winnipeg-48-hour-itinerary.html"
+        "blog-winnipeg-48-hour-itinerary.html",
+        "blog-winnipeg-free-things-to-do.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -2581,7 +2583,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-11"
     },
     {
       "name": "Baekho",
@@ -2590,7 +2592,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-11"
     },
     {
       "name": "Champs",
@@ -2599,7 +2601,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-11"
     },
     {
       "name": "Casama",
@@ -2608,7 +2610,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-11"
     },
     {
       "name": "Engocha Ethiopian Eatery",
@@ -2617,7 +2619,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-11"
     },
     {
       "name": "Miss Tiny's Jamaican Food Truck",
@@ -2626,7 +2628,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-11"
     },
     {
       "name": "La Taqueria",
