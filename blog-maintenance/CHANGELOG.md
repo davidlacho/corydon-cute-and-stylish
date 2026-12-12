@@ -7,6 +7,110 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-12
+
+**Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
+unverified backfill from `blog-winnipeg-food-trucks.html`).** One correction, on
+that page. All six stamped 2026-12-12.
+
+- **Bigg Smoak BBQ: open, and the page's claim was corrected.** The page called
+  it "Bigg Smoak BBQ's award-winning brisket". Golden West's Steinbach coverage
+  reports that owners Rob and Brigette Turner took the Grand Champion title at
+  the first Blue Bombers Pitmaster Showdown on Canada Day, with chicken first,
+  ribs second, brisket third and pork twelfth, winning a custom championship
+  belt, now on display at their Steinbach restaurant, and $6,500. Third in
+  brisket is a thinner fact than "award-winning brisket" implies and the Grand
+  Champion title is the better one, so the sentence now names it. Worth knowing
+  for a later run: Bigg Smoak is a Steinbach smokehouse that travels a trailer,
+  not a Winnipeg truck, which is the same scope question the 2026-12-11 run
+  settled for Miss Tiny's. It competes in Winnipeg, so it was left on the page.
+- **La Taqueria: open, address added.** Current listings give 1863 Ness Avenue,
+  Unit B, in St. James, owners Cristhel Pipper and Lyle Jackman, open since the
+  summer of 2021, 4.6 stars across 286 reviews, and it still turns up in Winnipeg
+  food truck roundups. The ledger `address` was blank and is now filled. **For a
+  later run:** it reads as a bricks-and-mortar restaurant rather than a truck,
+  which the page's framing assumes; settle that before trusting it.
+- **The Poutine King: open, weak evidence.** Montreal-style poutine with
+  untraditional toppings, Instagram @poutine_king, and a Manitoba-territory
+  franchise that tours Winnipeg. No closure flag anywhere, but nothing dated
+  either. Note for the ledger's sake that the Poutine King Restaurant & Lounge
+  at 130 Osborne Street is a separate operation.
+- **Tot Wheels: open, weak evidence.** Chef Darryl Crumb, established 2013,
+  hand-rolled tots named after cars, which is what our page's "hand-rolled tater
+  tots with loaded toppings" claims. Every source found is from 2013 to 2014 or
+  undated. Left unchanged.
+- **My Heart Melts: unverified.** Nothing found under that name in Winnipeg at
+  all. Status left as open and unchanged, per the playbook's rule against
+  guessing in either direction.
+- **Just Loaded: unverified.** Same result, nothing found. If a third run comes
+  back empty on both, the sentence that names them is the one to reconsider.
+
+**Part 1, backfill sweep.** `blog-winnipeg-fringe-festival-guide.html` swept.
+Nothing added: the post names no business in ledger scope. Its named
+organisations are the Fringe itself, the Royal Manitoba Theatre Centre, which
+founded and still produces it and sells advance tickets from 174 Market Avenue,
+and Old Market Square at 275 Bannatyne Avenue. A festival, a theatre company and
+a public square are all outside the ledger. One incidental fix while the post was
+open: a doubled "and and" in its "Before you go" box.
+
+**Part 2, new post: `blog-club-regent-toque-winnipeg.html`**, "Toque Winnipeg
+2027: January 2 Tickets, Doors and Parking". First entry of the Events queue,
+taken as written. A one-day plan written hour by hour, 4:38 p.m., 6 p.m., 7 p.m.
+and 8 p.m., each heading stating what the choice at that hour costs. Everything
+dated or priced comes from the Casinos of Winnipeg entertainment and event centre
+pages read today: Saturday January 2, 2027, doors 7 p.m., show 8 p.m., all ages,
+from $35 plus taxes and fees, on-sale September 17, 2026, tickets through
+Ticketmaster or either casino box office. The bag cap of 14 by 14 by 6 inches in
+force since February 2026, the no-lockers and no-bags-in-coat-check rules, the
+ban on outside food and drink, and the original-photo-ID requirement all come
+from the same source, as do the accessibility facts. Transit is the FX3
+Regent-Grant and stop 40174, westbound Regent at Club Regent, with its heated
+shelter, plus the warning that the 70 park-and-ride stalls beside the building
+are a weekday commuter lot posted 6 a.m. to 6 p.m., Monday to Friday, and not for
+a Saturday night. The January 2 sunset of 4:38 p.m. and the day length of about
+eight hours eleven minutes were computed and cross-checked against
+timeanddate.com. **No drive or walk time from the house to Club Regent appears
+anywhere on the page**; the venue is not in the verified distance table, so the
+post says only that it is at the far east end of Regent Avenue West. Hero photo
+is an Unsplash shot of a band on a smoke-lit stage, new to the site. Internal
+links to the transportation, Corydon date night, New Year's Eve at The Forks and
+live music venues guides. Four businesses added to the ledger (Club Regent Event
+Centre, Toukies Restaurant & Bar, Coors Centre Bar, Heineken Banyan Bar) and
+`blog-club-regent-toque-winnipeg.html` appended to the existing Club Regent
+Casino entry.
+
+**One source trap worth recording.** The individual Toque page on
+casinosofwinnipeg.com served a stale edition of the same recurring booking today,
+headed "DEC 28" with a September 2024 on-sale and a line-up that had Brad
+Whitford and Derek St. Holmes in it. The entertainment index is the page that
+matches the 2027 booking, and it is the one the post was written from. A later
+run writing another Club Regent show should read the index, not the event page.
+
+**Part 2b, events calendar.** `update-events.py --check` found no data errors and
+the same ten stale entries as yesterday, all fewer than 30 days past, so all were
+left for a later run to remove. Four `typical` entries start within 60 days and
+all four were checked again: theforks.com loaded normally today but lists no
+January 2027 events at all and gives no opening date for either the Arctic Glacier
+Winter Park or the Nestaweya River Trail, and cornmaze.ca still reads "Opens: mid
+January 2027" with no firm day (it does now state sleigh rides on Saturdays and
+Sundays, 12:30 to 4:30 p.m., and The Den opening in February 2027). All four stay
+typical. Today's post is a dated event, so Toque at Club Regent was added as a
+confirmed entry for January 2, 2027, 8 p.m. with 7 p.m. doors. `update-events.py`
+rerun and `events.html` regenerated: 111 upcoming, 86 confirmed in the JSON-LD.
+Its sitemap `<lastmod>` is today. **Added to the events queue:** The Incredibly
+Hip & The Stoneheads at Club Regent on Saturday January 16, 2027 (doors 6 p.m.,
+show 7 p.m., all ages, from $30) and Kim Mitchell with The Pumps and Orphan there
+on Saturday January 23, 2027 (all ages, from $39, on-sale October 8, 2026), both
+read on the Casinos of Winnipeg pages today. The Burton Cummings Theatre calendar
+was checked for the same window and holds nothing the calendar lacks.
+
+**Events queue: `new-years-day-at-the-forks` still unwritable.** Not taken this
+run, since Toque was the top entry, but theforks.com was read today and its events
+page now lists no January 2027 dates at all, so the January 1 listing that the
+2026-12-08 reading found has nothing added to it. Seventh run without a programme,
+start time or admission rule. The week-before reading still falls around
+2026-12-25.
+
 ## 2026-12-11
 
 **Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the

@@ -1952,10 +1952,11 @@
       "name": "Club Regent Casino",
       "address": "1425 Regent Ave W",
       "pages": [
-        "blog-transportation.html"
+        "blog-transportation.html",
+        "blog-club-regent-toque-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-25"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "Kildonan Place",
@@ -2632,12 +2633,12 @@
     },
     {
       "name": "La Taqueria",
-      "address": "",
+      "address": "1863 Ness Avenue, Unit B, Winnipeg",
       "pages": [
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "The Poutine King",
@@ -2646,7 +2647,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "Tot Wheels",
@@ -2655,7 +2656,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "My Heart Melts",
@@ -2664,7 +2665,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "Just Loaded",
@@ -2673,7 +2674,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "Bigg Smoak BBQ",
@@ -2682,7 +2683,7 @@
         "blog-winnipeg-food-trucks.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-12"
     },
     {
       "name": "Blue Haze BBQ",
@@ -2800,6 +2801,42 @@
       ],
       "status": "open",
       "last_verified": "2026-12-10"
+    },
+    {
+      "name": "Club Regent Event Centre",
+      "address": "1425 Regent Ave W",
+      "pages": [
+        "blog-club-regent-toque-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "name": "Toukies Restaurant & Bar",
+      "address": "1425 Regent Ave W",
+      "pages": [
+        "blog-club-regent-toque-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "name": "Coors Centre Bar",
+      "address": "1425 Regent Ave W",
+      "pages": [
+        "blog-club-regent-toque-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-12"
+    },
+    {
+      "name": "Heineken Banyan Bar",
+      "address": "1425 Regent Ave W",
+      "pages": [
+        "blog-club-regent-toque-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-12"
     }
   ]
 }

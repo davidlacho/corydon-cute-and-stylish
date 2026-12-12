@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-club-regent-toque-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-12",
+    "title": "Toque Winnipeg 2027: January 2 Tickets, Doors and Parking",
+    "image": "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "Two guitarists and a drummer on a smoke-filled club stage under blue and orange lights",
+    "description": "Toque plays Club Regent Event Centre, 1425 Regent Avenue West, on Saturday January 2, 2027. Doors 7 p.m., show 8 p.m., all ages, tickets from $35.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>December 12, 2026</span>"
+  },
+  {
     "url": "/blog-winnipeg-toboggan-hills.html",
     "category": "winnipeg",
     "date": "2026-12-11",

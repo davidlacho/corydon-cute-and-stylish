@@ -16,6 +16,98 @@ Newest first.
 
 ---
 
+## blog-club-regent-toque-winnipeg.html, published 2026-12-12
+
+- **The date, doors, show time, age rule and price** come from the Casinos of
+  Winnipeg entertainment listing (casinosofwinnipeg.com/entertainment, read
+  2026-12-12): "Toque: Canada's Classic Rock Supergroup!", Saturday January 2,
+  2027, doors 7:00pm, show 8:00pm, all ages, tickets from $35.00 plus taxes and
+  fees, public on-sale Thursday September 17, 2026. The same listing gives the
+  surrounding bills quoted on the page: Streetheart on Thursday December 31, 2026
+  (7pm doors, 8pm show, from $44) and The Incredibly Hip & The Stoneheads on
+  Saturday January 16, 2027 (6pm doors, 7pm show, from $30). The Club Regent
+  Event Centre page (casinosofwinnipeg.com/club-regent-event-centre, read
+  2026-12-12) adds Kim Mitchell with The Pumps/Orphan on January 23, 2027 from
+  $39, on-sale October 8, 2026.
+  **Caution for a later run:** the individual Toque event page
+  (casinosofwinnipeg.com/entertainment/toque-canadas-classic-rock-supergroup/)
+  served a stale edition of the same recurring booking when read on 2026-12-12,
+  dated "DEC 28" with a September 2024 on-sale and a garbled line-up that
+  included Brad Whitford and Derek St. Holmes. Do not take that page's dates;
+  the entertainment index is the one that matches the 2027 booking.
+- **The band**: the entertainment listing names Todd Kerns, Brent Fitz, Shane
+  Gaalaas and Cory Churko and calls them a classic rock supergroup; the event
+  page gives the material they draw on (Streetheart, Kim Mitchell, Platinum
+  Blonde, April Wine, Tom Cochrane), the two albums, *Give'r* in late 2016 and
+  *Never Enough* in August 2019, and the members' other work with Slash and
+  Myles Kennedy & The Conspirators, Gene Simmons, Shania Twain and Kelly
+  Clarkson.
+- **Bags, prohibited items, coat check and ID** come from the Club Regent Event
+  Centre page (read 2026-12-12): bags capped at 14" x 14" x 6" at casino
+  entrances effective February 2, 2026, all bags subject to search including
+  medically necessary bags granted an exception, refusing a search means refused
+  entry, no bag storage in coat check and no lockers, no outside food, beverages
+  or alcohol, and entry requires valid original photo ID (photos, scans and
+  photocopies not accepted). The same page gives the accessibility facts:
+  accessible seats found through the "Accessible" toggle on the Ticketmaster
+  seating map, wheelchair access, gender-neutral accessible washrooms, Braille
+  and large-print materials, and the venue's warning that it takes no liability
+  for secondary-market tickets.
+- **The casino's food and drink outlets** (Toukies Restaurant & Bar, Coors
+  Centre Bar, Heineken Banyan Bar, Ice Cream Shoppe) come from
+  casinosofwinnipeg.com/club-regent-casino, read 2026-12-12.
+- **Transit**: the FX3 Regent-Grant route and stop 40174, "Westbound Regent at
+  Club Regent (Park & Ride)", come from Winnipeg Transit's Winter 2025 FX3
+  timetable (wtlivewpg.com), which also lists the route's Grant Avenue stops
+  (Pembina, Lilac, Stafford, Cambridge Park & Ride, Wilton, Campbell, Kenaston)
+  and its downtown stops (Portage & Main, Main at James by the Concert Hall).
+  The route runs in branches, which is why the post tells the reader to plan the
+  trip rather than the route. The 70 stalls on Regent by the building's
+  southwest corner, the heated shelter and benches at the stop, and the
+  park-and-ride hours of 6 a.m. to 6 p.m. Monday to Friday come from the City of
+  Winnipeg park-and-ride page
+  (winnipeg.ca/services-programs/transportation-roads-parking/transit/riding-transit/park-ride,
+  read 2026-12-12).
+- **Daylight**: sunset in Winnipeg on January 2, 2027 is 4:38 p.m. CST with a
+  day length of about 8 hours 11 minutes, gaining about a minute a day. Computed
+  with the standard NOAA solar formula for 49.8951 N, 97.1384 W and cross-checked
+  against timeanddate.com/sun/canada/winnipeg for January 2027, whose figures
+  matched after correcting for the one-hour offset that page rendered in.
+- **Not stated on the page, deliberately**: no drive or walk time from the house
+  to Club Regent. The venue is not in the verified distance table in
+  `AGENT-INSTRUCTIONS.md`, so the post says only that it is at the far east end
+  of Regent Avenue West and across the city. The valet parking price quoted on
+  Ticketmaster's venue page ($5.00, or $2.50 with a Club Card) was left off the
+  post because that page carries no date; only the fact that accessible stalls
+  sit close to the entrance doors was used.
+
+## Part 1 verifications, 2026-12-12
+
+- **Bigg Smoak BBQ**: the Steinbach-based outfit run by Rob and Brigette Turner
+  took the Grand Champion title at the first Blue Bombers Pitmaster Showdown,
+  held on Canada Day, with chicken first, ribs second, brisket third and pork
+  twelfth; the prize was a custom championship belt, now displayed at the
+  Steinbach restaurant, and $6,500 (Golden West / Steinbach coverage, read
+  2026-12-12). `blog-winnipeg-food-trucks.html` had called the brisket
+  "award-winning", which understated and slightly misstated the result; the
+  sentence now names the Grand Champion title instead.
+- **La Taqueria**: current listings give 1863 Ness Avenue, Unit B, in St. James,
+  owners Cristhel Pipper and Lyle Jackman, opened summer 2021, 4.6 stars across
+  286 reviews, and it still appears in Winnipeg food truck roundups. The address
+  was added to the ledger. **For a later run:** it now reads as a bricks-and-mortar
+  restaurant rather than a truck, which is worth settling before the page's
+  framing of it is trusted.
+- **The Poutine King** (Montreal-style poutine, @poutine_king) and **Tot Wheels**
+  (Chef Darryl Crumb, hand-rolled tots named after cars, established 2013) both
+  have live listings and no closure flag, but every source found is undated or
+  years old. Both left as open on weak evidence. Note that the Poutine King
+  Restaurant & Lounge at 130 Osborne Street is a separate operation from the
+  truck.
+- **My Heart Melts** and **Just Loaded**: nothing at all found under either name
+  in Winnipeg. Treated as unverified and unchanged, per the playbook, rather than
+  guessed at either way. If a later run finds nothing again, the sentence naming
+  them is the one to reconsider.
+
 ## blog-winnipeg-toboggan-hills.html, published 2026-12-11
 
 - **The whole list of sites, their addresses and their facilities** comes from the

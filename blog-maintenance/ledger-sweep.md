@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-fringe-festival-guide.html
 - blog-winnipeg-general-strike.html
 - blog-winnipeg-goldeyes.html
 - blog-winnipeg-grocery-shopping-guide.html
@@ -75,6 +74,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-fringe-festival-guide.html (2026-12-12, nothing added: the post names no business in ledger scope. Its named organisations are the Winnipeg Fringe Theatre Festival itself, the Royal Manitoba Theatre Centre, which founded and still produces it and sells the advance tickets from 174 Market Avenue, and Old Market Square at 275 Bannatyne Avenue, a public square; a festival, a theatre company and a city square are all outside the ledger's scope. The post names no restaurant, cafe, bar, shop or vendor. One incidental fix while the post was open: a doubled "and and" in the "Before you go" box)
 - blog-winnipeg-free-things-to-do.html (2026-12-11, nothing added: the post names only two businesses in ledger scope and both were already listed, so this filename was appended to the `pages` of The Forks Market and St. Norbert Farmers' Market. Everything else in it is a park, a public institution or a street: Assiniboine Park, Kildonan Park, St. Vital Park, Vimy Ridge Memorial Park, The Forks riverwalk, the Exchange District and the West End murals, the Manitoba Legislative Building grounds, Union Station, the Winnipeg Art Gallery and Qaumajuq, the Manitoba Museum, the Millennium Library, Corydon Avenue, Osborne Village, Provencher Boulevard, Canada Day at The Forks, Nuit Blanche and the Assiniboine Park summer concerts.)
 - blog-winnipeg-food-trucks.html (2026-12-10, twenty-four added, all unverified at 2026-01-01 because the sweep did not source them: Goldie's Fries, Baekho, Champs, Casama, Engocha Ethiopian Eatery, Miss Tiny's Jamaican Food Truck, La Taqueria, The Poutine King, Tot Wheels, My Heart Melts, Just Loaded, Bigg Smoak BBQ, Blue Haze BBQ, The Churro Stop, G.G. Gelati, Mighty Micki's Mini Donuts, Trendy Treats, Knapsack Coffee, Just a Little Squeeze, Blank Slush, Bright Side Kitchen, KYU Grill, The Red Ember and Prairie Solar Cafe. The post states no address for any of them, so every `address` is blank. The Indigenous Kitchen (food truck) and St. Norbert Farmers' Market were already listed and this filename was appended to both. Nothing else in the post is in ledger scope: ManyFest Food Truck Wars, the Winnipeg Folk Festival and Festival du Voyageur are festivals, and The Forks and Old Market Square are public places.)
 - blog-winnipeg-folk-festival.html (2026-12-09, nothing added: the post names no business in ledger scope. The Winnipeg Folk Festival itself and its office at 203-211 Bannatyne Avenue are a festival, Birds Hill Provincial Park and Winnipeg Transit are public bodies, and the stages, campgrounds and the Chickadee Big Top are festival infrastructure. Front Gate Tickets is the festival's online ticketing platform, not a restaurant, shop or venue, so it falls outside the categories the ledger tracks. On-site food is sold by unnamed festival vendors.)

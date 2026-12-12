@@ -345,6 +345,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Toque at Club Regent",
+      "url": "/blog-club-regent-toque-winnipeg.html",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "8 p.m., doors 7 p.m.",
+      "venue": "Club Regent Event Centre, 1425 Regent Ave W",
+      "status": "confirmed"
+    },
+    {
       "title": "Candlelight: Queen and the Beatles, then Drake",
       "url": "/blog-candlelight-concerts-winnipeg.html",
       "start": "2027-01-02",
