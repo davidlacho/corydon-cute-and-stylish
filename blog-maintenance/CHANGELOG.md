@@ -111,6 +111,19 @@ page now lists no January 2027 dates at all, so the January 1 listing that the
 start time or admission rule. The week-before reading still falls around
 2026-12-25.
 
+**Pa11y and deploy.** Pushed to `main` as ecafa63; the GitHub Pages
+build-and-deployment run for that commit finished successfully and all five
+changed pages return 200 live, with the new post's card on `blog.html` and its
+title serving correctly. `pa11y --standard WCAG2AA` run after the deploy on
+`blog-club-regent-toque-winnipeg.html`, `blog.html`, `events.html`,
+`blog-winnipeg-food-trucks.html` and `blog-winnipeg-fringe-festival-guide.html`:
+five pages checked, five passed, no issues found, no retests needed. Pa11y needed
+`--config` with `chromeLaunchConfig` carrying `--no-sandbox` and the sandbox's
+Chromium at `/opt/pw-browsers/chromium`, since the plain command line fails as
+root; worth knowing for the next run. No stale remote branches: `origin/main` is
+the only one. The local session branch `claude/dazzling-mayer-6305bf` held nothing
+`main` lacked and was deleted.
+
 ## 2026-12-11
 
 **Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
