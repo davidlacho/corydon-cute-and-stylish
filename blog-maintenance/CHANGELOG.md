@@ -7,6 +7,104 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-13
+
+**Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
+unverified backfill from `blog-winnipeg-food-trucks.html`).** One correction, on
+that page. Three blank addresses filled. All six stamped 2026-12-13.
+
+- **Blue Haze BBQ: open, and the page's claim was corrected.** The page said
+  "Blue Haze BBQ's championship-winning ribs". The company's own food-truck page
+  claims no ribs title: it lists Best Overall at Winnipeg's ManyFest and Best
+  Food Truck at both the Winnipeg and Brandon food truck battles, and names the
+  Kansas City ribs as its permanent, most-requested item. A CHVN Radio feature
+  puts the ribs second at the now-defunct Winnipeg BBQ & Blues Festival. The
+  sentence now names the awards the business actually holds. Address filled as
+  318 Fourth Street North, Beausejour. **Worth knowing for a later run:** like
+  Bigg Smoak, settled yesterday, this is an out-of-town operation that travels
+  into Winnipeg, which is the scope question that page keeps raising.
+- **The Churro Stop: open, claims hold.** Jacko and Tara Garcia, running since
+  2015; Judge's Gold Award for "best bang for your buck" at ManyFest Food Truck
+  Wars in 2015 and 2017; Argentinian empanadas from family recipes from Cordoba,
+  added in 2018. The page's sentence is supported. Newest source is 2021.
+- **G.G. Gelati: open, address added.** 705 Corydon Avenue, small-batch gelato,
+  about half the flavours vegan, 4.6 across 83 reviews. Not Nucci's Gelati at
+  643 Corydon, which is a separate shop.
+- **Mighty Micki's Mini Donuts: open, weak evidence.** Its own Instagram calls it
+  the original Winnipeg vendor since 1992 and "UNDER NEW OWNERSHIP 2023", and
+  winnipegminidonuts.ca, 2025 copyright, presents it as its mobile truck. A 2022
+  "end of an era" post surfaced in a search summary but could not be found or
+  dated at source, so nothing was changed in either direction.
+- **Trendy Treats: open, address added.** 333 Broadway. The page's "boozy ice
+  cream for adults" is confirmed by the business's own flavour list (Baileys,
+  Mudslide, Amaretto, Limoncello, Kahlua Fudge, Whiskey Maple Walnut).
+- **Knapsack Coffee: open, claims hold.** Quinton Anderson's retro 1978 Boler
+  camper, parked along the bike routes, mobile May 4 to October 31 with an
+  indoor espresso bar in winter. The page's sentence is accurate as written.
+
+**Part 1, backfill sweep.** `blog-winnipeg-general-strike.html` swept. Nothing
+added: the post names no business in ledger scope. Everything it names is an
+institution or a public place, including the Pantages Theatre Plaza artwork, City
+Hall, the Centennial Concert Hall, the Royal Manitoba Theatre Centre, The
+Manitoba Museum, the Canadian Museum for Human Rights, the Winnipeg Arts Council,
+CentreVenture and The Winnipeg Foundation.
+
+**Part 2, new post: `blog-club-regent-jd-fortune-inxs-winnipeg.html`**, "JD
+Fortune in Winnipeg 2027: January 15 Tickets and Doors". First entry of the
+Events queue, taken as written. Written as a question and answer, seven questions
+a visitor types before buying, each answered in one paragraph. Everything dated
+or priced comes from the Casinos of Winnipeg entertainment and event-centre pages
+read today: Friday January 15, 2027, doors 7 p.m., show 8 p.m., all ages, from
+$35 plus taxes and fees, public on-sale Thursday September 17, 2026, through
+Ticketmaster or either casino box office, with the venue disclaiming liability
+for a secondary-market ticket. The bag cap of 14 by 14 by 6 inches, the
+no-lockers and no-bags-in-coat-check rules, the search-any-bag rule and the
+original-photo-ID requirement come from the same source, as does the accessible
+seating method. **No tier price above $35 is quoted**, because none is published.
+Transit (FX3 Regent-Grant, stop 40174, westbound Regent at Club Regent, heated
+shelter) and the park-and-ride warning carry over from yesterday's Toque post.
+JD Fortune's biography is the venue's own copy, checked against Wikipedia and a
+CBC piece on the twentieth anniversary of *Rock Star: INXS*. Sunset 4:55 p.m. and
+eight hours thirty-five minutes of daylight on January 15, 2027, computed from
+the solar API. **No drive or walk time from the house to Club Regent appears
+anywhere on the page**, since the venue is not in the verified distance table.
+Hero is an Unsplash shot of a singer with a handheld microphone under coloured
+stage lights, new to the site. Internal links to the transportation guide, the
+Toque post, the live music venues guide and the winter activities guide. Ledger:
+McPhillips Station Casino added; Club Regent Casino and Club Regent Event Centre
+gained this filename.
+
+**Part 2b, events calendar.** `update-events.py --check` found no data errors and
+twelve stale entries, all fewer than 30 days past, so all were left for a later
+run to remove under the 30-day rule. The four `typical` entries starting within
+60 days were all checked again and all four stay typical: theforks.com publishes
+no opening date for either the Arctic Glacier Winter Park or the Nestaweya River
+Trail (its skating-conditions page lists the rinks and trail sections but assigns
+no status to any of them), cornmaze.ca still reads "Opens: mid January 2027" with
+no firm day, and the Warming Huts V.2027 winners are not announced yet, the call
+for proposals putting the announcement in December on The Forks' channels. Today's
+post is a dated event, so JD Fortune Rocks INXS was added as a confirmed entry for
+January 15, 2027, 8 p.m. with 7 p.m. doors. The January 16 bill was deliberately
+not added: it is the next Events queue entry and gets its own post, and the
+calendar rule is one entry per post that covers it. `update-events.py` rerun and
+`events.html` regenerated: 110 upcoming, 85 confirmed in the JSON-LD. Its sitemap
+`<lastmod>` is today. **Added to the events queue:** The Simon and Garfunkel Story
+at the Centennial Concert Hall on Tuesday February 9, 2027 at 7:30 p.m., and the
+WSO's *Barbie The Movie: In Concert* there on Friday February 12 and Saturday
+February 13, 2027, both at 7:30 p.m. The Canada Life Centre calendar was read for
+the same window and holds nothing the site lacks (Globetrotters, Hilary Duff,
+Simple Plan and Ram Motorsports all already have posts and entries).
+
+**Owner action: a possible second Nurse John performance.** The Burton Cummings
+Theatre's own events list now shows two Nurse John listings for Sunday January 24,
+2027, one at 9:30 a.m. and one at 7 p.m. `blog-nurse-john-winnipeg.html`,
+published 2026-12-06, states the 7 p.m. show only, which is the one both readings
+agree on. The 9:30 a.m. listing has its own event page giving that time and date,
+but the 7 p.m. page shows no date, so the two cannot be reconciled from the
+theatre's site alone and a morning comedy show is odd enough to be a data error.
+Nothing was changed on the post. A later run should read
+burtoncummingstheatre.ca again and either add the second performance or leave it.
+
 ## 2026-12-12
 
 **Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the

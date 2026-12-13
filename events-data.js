@@ -486,6 +486,15 @@ const EVENTS_DATA = [
       "status": "typical"
     },
     {
+      "title": "JD Fortune Rocks INXS",
+      "url": "/blog-club-regent-jd-fortune-inxs-winnipeg.html",
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "time": "8 p.m., doors 7 p.m.",
+      "venue": "Club Regent Event Centre, 1425 Regent Ave W",
+      "status": "confirmed"
+    },
+    {
       "title": "Candlelight: Hans Zimmer, then ABBA",
       "url": "/blog-candlelight-concerts-winnipeg.html",
       "start": "2027-01-16",

@@ -16,6 +16,94 @@ Newest first.
 
 ---
 
+## blog-club-regent-jd-fortune-inxs-winnipeg.html, published 2026-12-13
+
+- **Date, doors, show time, age rule, price and on-sale.** casinosofwinnipeg.com,
+  the entertainment listing and the JD Fortune Rocks INXS event page, both read
+  2026-12-13: Friday January 15, 2027, doors 7 p.m., show 8 p.m., all ages,
+  tickets from $35 plus taxes and fees, public on-sale Thursday September 17,
+  2026, sold through Ticketmaster or the Club Regent or McPhillips Station box
+  offices. The same page states the venue takes no liability for a ticket bought
+  on the secondary market. **No tier prices above $35 are published**, so none
+  are quoted.
+- **Door policies.** casinosofwinnipeg.com's Club Regent Event Centre page, read
+  2026-12-13: bags capped at 14 by 14 by 6 inches, all bags searchable whatever
+  their size, no lockers at either casino, bags not accepted at the coat check,
+  food, drink and alcohol prohibited, original government-issued photo ID
+  required (Manitoba driver's licence, Manitoba Identification Card or passport;
+  photographs, scans and photocopies refused), accessible seats found with the
+  Accessible filter on the Ticketmaster seating map. The page gives no street
+  address, no capacity and no box office hours.
+- **Venue address.** 1425 Regent Avenue West, carried over from
+  blog-club-regent-toque-winnipeg.html and the ledger entry made on 2026-12-12.
+- **Transit and parking.** Carried over from
+  blog-club-regent-toque-winnipeg.html, sourced there from Winnipeg Transit and
+  the City of Winnipeg park-and-ride page: FX3 Regent-Grant, stop 40174,
+  westbound Regent at Club Regent, heated shelter; the 70 stalls at the
+  building's southwest corner are a city park-and-ride posted 6 a.m. to 6 p.m.,
+  Monday to Friday.
+- **JD Fortune's biography.** The venue's own event copy, corroborated by the
+  Wikipedia articles on J.D. Fortune, Switch and "Pretty Vegas" and by a CBC
+  piece on the twentieth anniversary of Rock Star: INXS: Nova Scotian, won the
+  CBS series in 2005, fronted INXS for close to a decade after Michael
+  Hutchence, co-wrote "Pretty Vegas" with Andrew Farriss as the first single
+  from Switch (November 2005), and both single and album reached number one and
+  went platinum in Canada.
+- **The January 16 bill.** casinosofwinnipeg.com's entertainment listing read
+  2026-12-13: The Incredibly Hip and The Stoneheads, Saturday January 16, 2027,
+  from $30, with the doors 6 p.m. / show 7 p.m. figure taken from the
+  2026-12-12 reading recorded in post-ideas.md.
+- **Daylight.** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-01-15, read
+  from the UTC fields and converted to CST per the daylight-saving correction
+  recorded in this file: sunrise 8:20 a.m., sunset 4:55 p.m., day length 8 hours
+  35 minutes, civil twilight ending 5:32 p.m.
+- **Not stated on the page.** No drive or walk time from the house to Club
+  Regent, because the venue is not in the verified distance table in
+  AGENT-INSTRUCTIONS.md. No transit fare, because the figures on file are 2026
+  fares and the show is in 2027. No capacity, because the venue publishes none.
+
+## Part 1 verifications, 2026-12-13
+
+- **Blue Haze BBQ: open, and the page's claim was corrected.**
+  blog-winnipeg-food-trucks.html called it "Blue Haze BBQ's championship-winning
+  ribs". The company's own food-truck page at bluehazebbq.ca lists Best Overall
+  at Winnipeg's ManyFest and Best Food Truck at both the Winnipeg and Brandon
+  food truck battles, and names the Kansas City ribs as its permanent,
+  most-requested item. It claims no ribs title. A CHVN Radio feature reports
+  first, second and third place finishes across ribs, chicken and brisket at the
+  now-defunct Winnipeg BBQ & Blues Festival, with the ribs taking second. The
+  sentence now names the awards the business actually holds. Pitmaster Jason
+  Dornbush started it in Beausejour; listings give 318 Fourth Street North there,
+  which is now the ledger address. **For a later run:** like Bigg Smoak, settled
+  on 2026-12-12, this is an out-of-town operation that travels into Winnipeg,
+  which is the same scope question that page keeps raising.
+- **The Churro Stop: open, claims hold.** Tourism Winnipeg's food truck guide and
+  listing: run by Jacko and Tara Garcia since 2015, Judge's Gold Award for "best
+  bang for your buck" at ManyFest Food Truck Wars in both 2015 and 2017, later
+  described as five-time award-winning, and Argentinian empanadas from Jacko's
+  family recipes from Cordoba added in 2018. The page's "award-winning churros
+  and Argentinian empanadas" is supported. Newest source found is 2021.
+- **G.G. Gelati: open, address added.** Current listings give 705 Corydon Avenue,
+  small-batch gelato, about half the flavours vegan, 4.6 across 83 reviews. The
+  ledger address was blank and is now filled. Not to be confused with Nucci's
+  Gelati at 643 Corydon Avenue, a separate shop.
+- **Mighty Micki's Mini Donuts: open, weak evidence.** The business's own
+  Instagram describes it as the original Winnipeg vendor since 1992 and
+  "UNDER NEW OWNERSHIP 2023", and winnipegminidonuts.ca, carrying a 2025
+  copyright, presents Mighty Mickis as its mobile truck. A 2022 post calling it
+  "the end of an era" turned up in search summaries but could not be found or
+  dated at source, and nothing else supports a closure, so status is unchanged.
+- **Trendy Treats: open, address added.** Its own site and the Tourism Winnipeg
+  listing give 333 Broadway and confirm the page's "boozy ice cream for adults":
+  adult flavours include Baileys, Mudslide, Amaretto, Limoncello, Kahlua Fudge
+  and Whiskey Maple Walnut, alongside a Swiss Ice product. The ledger address was
+  blank and is now filled.
+- **Knapsack Coffee: open, claims hold.** knapsackcoffee.ca and a 2021 CBC
+  Manitoba radio segment: Quinton Anderson runs it from a retro 1978 Boler
+  camper, it parks along Winnipeg's bike routes, and Tourism Winnipeg's guide
+  gives the mobile season as May 4 to October 31, with an indoor mobile espresso
+  bar in winter. The page's sentence is accurate as written.
+
 ## blog-club-regent-toque-winnipeg.html, published 2026-12-12
 
 - **The date, doors, show time, age rule and price** come from the Casinos of
