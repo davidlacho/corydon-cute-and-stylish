@@ -16,6 +16,23 @@ Newest first.
 
 ---
 
+## blog-winnipeg-transit-winter-schedule.html, published 2026-12-13
+
+- **Dates, both route lists, the school-ridership reason, the four-times-a-year
+  revision, GPS data and 311 feedback.** CBC Manitoba, December 13, 2026, text
+  supplied by the owner:
+  https://www.cbc.ca/news/canada/manitoba/winnipeg-transit-winter-schedule-9.7459843
+  The article gives no headways and no new first or last bus times, so the post
+  gives none.
+- **D18 routing.** City of Winnipeg summer schedule notice, June 8, 2026.
+- **Absent routes.** D19, D12, D13 and BLUE are missing from the published lists.
+  That is all the post claims; it does not say their schedules are identical.
+- **Fares, D19, airport buses, network date.** Taken from `blog-transportation.html`.
+- **Holiday service.** The 2026 details were not found, so the post states no
+  pattern and sends the reader to winnipegtransit.com.
+- **Photo.** Wikimedia Commons, File:Winnipeg_Transit_586-a.jpg, FlyerBusFan,
+  February 2026, CC BY 4.0. The licence requires the credit line on the page.
+
 ## blog-club-regent-jd-fortune-inxs-winnipeg.html, published 2026-12-13
 
 - **Date, doors, show time, age rule, price and on-sale.** casinosofwinnipeg.com,

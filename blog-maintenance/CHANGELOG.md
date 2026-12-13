@@ -7,6 +7,14 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-13 (owner request, outside the daily schedule)
+
+- **New post:** `blog-winnipeg-transit-winter-schedule.html`, "Winnipeg Transit Winter Schedule 2026-27: Routes Changed". Form: explainer. No businesses named, so no
+  ledger entries; a schedule period is not an event, so no calendar entry.
+- **Lucent Gallery + Design Studio, 52 Albert Street:** closed indefinitely after
+  water damage from a fire in its building (CBC, December 13, 2026). The owner
+  asked for any listing to be removed; a search of every tracked file found none.
+
 ## 2026-12-13
 
 **Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
