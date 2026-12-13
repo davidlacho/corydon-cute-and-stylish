@@ -328,9 +328,15 @@
     color: var(--accent);
 }
 
-.feature h3 {
+.feature .feature-title {
     margin: 0 0 0.5rem;
     font-size: 1.28rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
 }
 
 .feature p {
@@ -487,6 +493,25 @@
     border-bottom: 1px solid var(--rule);
 }
 
+/* ---------- Guide cards ----------
+   Only the title is the link, so its anchor text stays short; the ::after
+   stretches the click area over the whole card. */
+
+.articles-grid .article-card {
+    position: relative;
+}
+
+.article-card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.article-card h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
 /* ---------- Nearby ---------- */
 
 .map-frame {
@@ -532,6 +557,11 @@
     text-align: left;
     color: var(--ink-body);
     padding-right: 1rem;
+}
+
+.nearby-table th a {
+    color: var(--accent);
+    text-underline-offset: 3px;
 }
 
 .nearby-table td {

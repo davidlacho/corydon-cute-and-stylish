@@ -246,7 +246,7 @@ engines and AI search quote.
 - Internal links: `<a href="https://staywinnipeg.ca/[page].html">[text]</a>`
 - Always use descriptive link text
 - **Links to the Airbnb listing always go through the redirect page**, never straight to
-  airbnb.ca: `<a href="/book-now.html?source=[post-slug-without-blog-]" target="_blank" rel="noopener noreferrer">[text]</a>`.
+  airbnb.ca: `<a href="/book-now.html?source=[post-slug-without-blog-]" target="_blank" rel="nofollow noopener noreferrer">[text]</a>`.
   `book-now.html` records the click in Google Analytics (with `source`) and then forwards to
   the listing. Owner's rule, 2026-11-25. `check-blog-listing.py` fails if any page links to
   the listing directly. The only exceptions are `book-now.html` and `reviews-now.html`
