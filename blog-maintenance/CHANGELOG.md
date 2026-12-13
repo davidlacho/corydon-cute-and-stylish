@@ -105,6 +105,21 @@ theatre's site alone and a morning comedy show is odd enough to be a data error.
 Nothing was changed on the post. A later run should read
 burtoncummingstheatre.ca again and either add the second performance or leave it.
 
+**Pa11y and deploy.** Pushed to `main` as 247f70d, then c38dda4 for one
+editing-pass fix (a reflexive three-item list in the "turn up at ten to eight"
+answer cut to two). The GitHub Pages build-and-deployment runs for both commits
+finished successfully and all five changed pages return 200 live, with the new
+post's card on `blog.html`, its title serving correctly, the January 15 entry on
+`events.html` and the homepage guide count at 211. `pa11y --standard WCAG2AA`
+run after the deploy on `blog-club-regent-jd-fortune-inxs-winnipeg.html`,
+`blog.html`, `events.html`, `blog-winnipeg-food-trucks.html` and `index.html`:
+five pages checked, five passed, no issues found, no retests needed. Pa11y again
+needed `--config` with `chromeLaunchConfig` carrying `--no-sandbox` and the
+sandbox's Chromium at `/opt/pw-browsers/chromium`. The sandbox started this run
+on a session branch, `claude/dazzling-mayer-eaz8rh`, rather than on `main`; its
+commit was fast-forwarded onto `main` and the branch deleted locally and on the
+remote. `origin/main` is now the only remote branch.
+
 ## 2026-12-12
 
 **Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
