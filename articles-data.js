@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-14",
+    "title": "Incredibly Hip and Stoneheads Winnipeg 2027: Jan 16 Tickets",
+    "image": "https://images.unsplash.com/photo-1501962679900-bea61483313b?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A guitarist playing under a single spotlight in stage smoke at a rock concert",
+    "description": "The Incredibly Hip and The Stoneheads play Club Regent Event Centre, 1425 Regent Avenue West, on Saturday January 16, 2027. Doors 6 p.m., show 7, from $30.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 14, 2026</span>"
+  },
+  {
     "url": "/blog-winnipeg-transit-winter-schedule.html",
     "category": "winnipeg",
     "date": "2026-12-13",

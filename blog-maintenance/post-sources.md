@@ -16,6 +16,107 @@ Newest first.
 
 ---
 
+## blog-club-regent-incredibly-hip-stoneheads-winnipeg.html, published 2026-12-14
+
+- **Date, doors, start, price, age rule, on-sale date, ticket outlets, the
+  secondary-market disclaimer, the bag rule and the identification rule:** the
+  Casinos of Winnipeg entertainment listing and the event's own page on
+  casinosofwinnipeg.com, read 2026-12-14. Saturday January 16, 2027, doors
+  6 p.m., show 7 p.m., all ages, from $30 plus taxes and fees, sold through
+  Ticketmaster or the Club Regent and McPhillips Station box offices, public
+  on-sale Thursday October 8, 2026. Bag cap 14 by 14 by 6 inches effective
+  February 2, 2026, all bags searchable, no lockers and no bag storage,
+  refusing a search may mean refused entry, and identification must be valid
+  original documents rather than a photograph or photocopy.
+- **The two acts:** the same event page. The Incredibly Hip formed in October
+  2014 as a tribute to The Tragically Hip; The Stoneheads play The Headstones,
+  also of Kingston, described there as punk and hard rock in the spirit of the
+  originals; members of both source bands attended Kingston Collegiate and
+  Vocational Institute. Nothing beyond the venue's own copy is stated about
+  either band.
+- **The comparison with the other two Club Regent dates:** the same
+  entertainment listing, which gives JD Fortune Rocks INXS on January 15, 2027
+  at doors 7 p.m. and show 8 p.m. from $35, and Toque on January 2, 2027 at
+  doors 7 p.m. and show 8 p.m. from $35.
+- **Transit and the park-and-ride stalls:** carried over from
+  `blog-club-regent-jd-fortune-inxs-winnipeg.html` (2026-12-13), which sourced
+  the FX3 Regent-Grant routing, stop 40174 westbound Regent at Club Regent with
+  its heated shelter, and the 70 city park-and-ride stalls on Regent at the
+  building's southwest corner posted 6 a.m. to 6 p.m. Monday to Friday. The
+  Saturday-versus-Friday reading of that posted window is this post's own, and
+  the page still tells the reader to read the sign on the stall.
+- **Daylight:** sunset 4:56 p.m. and 8 hours 37 minutes of daylight on
+  January 16, 2027, computed for 49.8951 N, 97.1384 W from the solar API on
+  2026-12-14.
+- **No drive or walk time from the house to Club Regent appears on the page.**
+  The venue is not in the verified distance table in `AGENT-INSTRUCTIONS.md`,
+  so only the table's downtown and Forks figures are quoted.
+
+## blog-nurse-john-winnipeg.html, corrected 2026-12-14
+
+- The 2026-12-13 run flagged two Nurse John listings on the Burton Cummings
+  Theatre's own events list for Sunday January 24, 2027, one at 9:30 a.m. and
+  one at 7 p.m., and left the post alone because the 7 p.m. page showed no date.
+  burtoncummingstheatre.ca was read again on 2026-12-14 and still lists both
+  performances for that date, so one sentence was added to the opening
+  paragraph stating that the theatre lists a second performance at 9:30 a.m.
+  and that the rest of the post is written for the evening show. The calendar
+  entry's `time` became "7 p.m., also 9:30 a.m." Nothing else on the page
+  changed; no price, door time or policy was added for the morning show,
+  because none is published.
+
+## Part 1 verifications, 2026-12-14
+
+All six are food trucks named in `blog-winnipeg-food-trucks.html`, all stamped
+2026-12-14, all open, three page corrections.
+
+- **Blank Slush: open.** Its Facebook page presents it as a bubble tea food
+  truck serving Winnipeg and area; Tourism Winnipeg's 2022 and 2023 food truck
+  guides date it to the end of the 2021 season and list seven slush flavours and
+  milk teas with boba; the South Winnipeg Community Centre's 2026 Summer
+  Festival lists it among its food trucks. DoorDash gives 1295 Pembina Hwy and
+  Uber Eats 2255 King Edward St, which disagree, so `address` was left blank for
+  a truck. The page's sentence holds as written.
+- **Bright Side Kitchen: open, and the page gained two facts.** Tourism
+  Winnipeg's guides credit Kirstie Brooks, date the launch to 2022 and describe
+  the Plant Boy as a nod to Winnipeg's Fat Boy burgers; brightsidewpg.ca states
+  an April to November season with year-round catering and gives no address.
+  Those were added to the vegan callout.
+- **Just a Little Squeeze: open.** Tourism Winnipeg's listing places it at the
+  St. Norbert Farmers' Market, Saturdays 8 a.m. to 3 p.m., and its guides from
+  2019 to 2022 describe a lime-green truck using real fruit and no syrups;
+  justalittlesqueeze.com answered 503 today, but its Facebook page and the
+  Tourism Winnipeg listing are both live. The page's "real fruit" claim holds.
+- **KYU Grill: open, claims hold.** CBC and Global News both report KYU Grill
+  taking the 2017 ManyFest Food Truck Wars People's Choice award with 192 votes,
+  CBC calling it the third year in a row and Global the three-time defending
+  champion; Tourism Winnipeg's listing calls it the perennial People's Choice
+  champion from 2015 to 2021. Current listings show fixed locations at 1 Forks
+  Market Road and 260 Henderson Highway, which supports "multiple brick-and-
+  mortar locations". `address` left blank because the entry is the truck.
+- **Prairie Solar Cafe: open, and the page's sentence was rewritten.** It said
+  "one of the city's newest trucks", which has drifted: Canadian Mennonite
+  University's alumni profile of Stephen Kang puts the opening in the autumn of
+  2023, after a summer renovating a former vegan ice cream trailer, and
+  describes three roof panels charging the batteries that run the espresso
+  machine, water heater and two fridges, plus mochi doughnuts from Umaido and a
+  milder-months season. Tourism Winnipeg calls it one of the city's greenest
+  trucks. The page now carries those specifics instead of the age claim.
+- **The Red Ember: open, and one unsupported clause was replaced.** Tourism
+  Winnipeg's guides support the sentence as written on the truck itself, once
+  ranked second-largest in North America and built by owner Steffen Zinn from a
+  converted shipping container, though later guides hedge the ranking and a
+  2015-era CBC piece quotes Zinn calling it the largest, so the page's "once
+  North America's second-largest" was left as the fairest reading. What could
+  not be supported was "multiple restaurant concepts at The Forks": only Red
+  Ember Common could be verified, and theforks.com's current listing for it
+  gives 11:30 a.m. to 8 p.m. Sunday to Thursday, to 9 p.m. Friday and Saturday,
+  a neo-Neapolitan pizza and a stone oven built in Naples. The clause now names
+  that one restaurant and its hours. Worth knowing for a later run: Tourism
+  Winnipeg's 2022 guide called that season the truck's last and its 2023 guide
+  says it returned for an eleventh season, so the truck's own status is the part
+  to re-check, not the restaurant's.
+
 ## blog-winnipeg-transit-winter-schedule.html, published 2026-12-13
 
 - **Dates, both route lists, the school-ridership reason, the four-times-a-year

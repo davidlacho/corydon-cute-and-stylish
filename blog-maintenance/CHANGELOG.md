@@ -7,6 +7,117 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-14
+
+**Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the
+unverified backfill from `blog-winnipeg-food-trucks.html`).** All six open, all
+stamped 2026-12-14, three corrections on that page. Addresses left blank for all
+six: every one is a mobile operation and the listings that do give an address
+either disagree with each other or point at a separate restaurant.
+
+- **Blank Slush: open, claims hold.** Its Facebook page presents it as a bubble
+  tea food truck serving Winnipeg and area, Tourism Winnipeg's guides date it to
+  the end of the 2021 season with seven slush flavours and milk teas with boba,
+  and the South Winnipeg Community Centre's 2026 Summer Festival lists it among
+  its trucks. DoorDash says 1295 Pembina Hwy and Uber Eats 2255 King Edward St,
+  so no address was recorded.
+- **Bright Side Kitchen: open, and the page gained two sourced facts.** Tourism
+  Winnipeg credits Kirstie Brooks and dates the launch to 2022, and describes
+  the Plant Boy as a nod to Winnipeg's Fat Boy burgers; brightsidewpg.ca states
+  an April to November season. Both are now in the vegan callout, and the Fat Boy
+  comparison explains a menu name that meant nothing to a visitor before.
+- **Just a Little Squeeze: open, claims hold.** Tourism Winnipeg's listing puts
+  it at the St. Norbert Farmers' Market on Saturdays, 8 a.m. to 3 p.m., and its
+  guides from 2019 to 2022 describe real fruit and no syrups. The company site
+  answered 503 today; its Facebook page and the Tourism Winnipeg listing are live.
+- **KYU Grill: open, claims hold.** CBC and Global News both report the 2017
+  ManyFest Food Truck Wars People's Choice win, 192 votes, CBC calling it the
+  third consecutive year; Tourism Winnipeg calls it the perennial champion from
+  2015 to 2021. Fixed locations at 1 Forks Market Road and 260 Henderson Highway
+  support the page's "multiple brick-and-mortar locations".
+- **Prairie Solar Cafe: open, and the page's sentence was rewritten.** "One of
+  the city's newest trucks" has drifted: Canadian Mennonite University's profile
+  of Stephen Kang puts the opening in the autumn of 2023 and describes three roof
+  panels charging the batteries that run the espresso machine, water heater and
+  two fridges, plus mochi doughnuts from Umaido and a milder-months season. The
+  page now says that instead.
+- **The Red Ember: open, and one unsupported clause was replaced.** "The business
+  has grown into multiple restaurant concepts at The Forks" could not be
+  supported; only Red Ember Common could be verified, so the clause now names it
+  with the hours and the stone oven from theforks.com's current listing. The
+  truck's own sentence was left as written, which Tourism Winnipeg supports.
+  **Worth knowing for a later run:** Tourism Winnipeg's 2022 guide called that
+  season the truck's last and its 2023 guide says it came back for an eleventh
+  season, so the truck, not the restaurant, is the part to re-check.
+
+**Part 1, backfill sweep.** `blog-winnipeg-goldeyes.html` swept. Nothing added:
+the post names no business in ledger scope. Blue Cross Park and Canada Life
+Centre are stadiums, the Goldeyes, Sea Bears, the American Association and the
+CEBL are clubs and leagues, Winnipeg Transit is a public body, and the ballpark
+and arena concessions are unnamed.
+
+**Part 2, new post: `blog-club-regent-incredibly-hip-stoneheads-winnipeg.html`**,
+"Incredibly Hip and Stoneheads Winnipeg 2027: Jan 16 Tickets". First entry of the
+Events queue, taken as written. Written as a **comparison**, the form the
+rotation rule left open after a ranked short list, a one-day plan, a question and
+answer set and an explainer. The comparison is the one a January visitor actually
+faces: three shows in the same room within a fortnight, set against each other on
+price, how late the night runs, tribute against original, and the parking sign.
+Everything dated or priced comes from the Casinos of Winnipeg entertainment page
+and the event's own page read today: Saturday January 16, 2027, doors 6 p.m.,
+show 7 p.m., all ages, from $30 plus taxes and fees, public on-sale Thursday
+October 8, 2026, through Ticketmaster or either casino box office, with the venue
+disclaiming liability for a secondary-market ticket. The bag cap of 14 by 14 by 6
+inches, the no-lockers rule, the search rule and the original-identification rule
+come from the same source. The bands are the venue's own copy and nothing more:
+The Incredibly Hip formed October 2014, The Stoneheads play The Headstones, both
+source bands came out of Kingston and members of both went to KCVI. **The one
+genuinely new logistical point** is that the 70 city park-and-ride stalls on
+Regent are posted 6 a.m. to 6 p.m., Monday to Friday, so a Saturday night falls
+outside that window where the Friday show sits an hour past the end of it; the
+page still tells the reader to read the sign, because it is a commuter lot.
+Sunset 4:56 p.m. and 8 hours 37 minutes of daylight on January 16, 2027, computed
+from the solar API. **No drive or walk time from the house to Club Regent appears
+on the page**, since the venue is not in the verified distance table. Hero is an
+Unsplash photograph of a guitarist under a single spotlight in stage smoke, new
+to the site. Internal links to the JD Fortune and Toque posts, the transportation
+guide, the live music venues guide and the winter activities guide. Ledger: no
+new business, with this filename appended to the `pages` of Club Regent Casino,
+Club Regent Event Centre and McPhillips Station Casino.
+
+**Owner action closed: the second Nurse John performance.** The 2026-12-13 run
+left this open. burtoncummingstheatre.ca was read again today and still lists two
+performances for Sunday January 24, 2027, at 9:30 a.m. and 7 p.m., so one
+sentence was added to `blog-nurse-john-winnipeg.html` stating that the theatre
+lists a second performance that morning and that the rest of the post is written
+for the evening show. Its `article:modified_time`, `dateModified` and sitemap
+`<lastmod>` are today; the calendar entry's `time` is now "7 p.m., also
+9:30 a.m." No price, door time or policy was added for the morning show, because
+none is published.
+
+**Part 2b, events calendar.** `update-events.py --check` found no data errors and
+fourteen stale entries, all fewer than 30 days past, so all were left for a later
+run under the 30-day rule. The four `typical` entries starting within 60 days
+were checked again and all four stay typical: theforks.com publishes no opening
+date for the Arctic Glacier Winter Park or the Nestaweya River Trail (its
+activities/skating URL now 404s and the home page carries only a "Skating Trail &
+Park Conditions" link with no dates), cornmaze.ca still reads "Opens: mid January
+2027", and no Warming Huts opening date is published. Today's post is a dated
+event, so The Incredibly Hip and The Stoneheads was added as a confirmed entry
+for January 16, 2027, 7 p.m. with 6 p.m. doors. `update-events.py` rerun and
+`events.html` regenerated: 109 upcoming, 84 confirmed in the JSON-LD. Its sitemap
+`<lastmod>` is today. **Added to the events queue:** Symphonic Speedrun at the
+Centennial Concert Hall on Wednesday February 17, 2027 at 7:30 p.m., confirmed on
+the orchestra's own listing, where it is titled Video Game Music + Speedrun Live.
+Only one event was added rather than two: the Canada Life Centre calendar and the
+Burton Cummings Theatre list were both read for the two-to-eight-week window and
+hold nothing the site lacks (Globetrotters, Hilary Duff, Simple Plan, Ram
+Motorsports and Trooper all already have posts and entries), and the Casinos of
+Winnipeg page ends at January 23, which is already queued. **Owner action, minor:**
+third-party listings show Symphonic Floyd at the same hall on February 19 and 20,
+2027, but the orchestra's own page for it could not be found today (several wso.ca
+slugs 404), so it was not queued; a later run should confirm it on wso.ca.
+
 ## 2026-12-13 (owner request, outside the daily schedule)
 
 - **New post:** `blog-winnipeg-transit-winter-schedule.html`, "Winnipeg Transit Winter Schedule 2026-27: Routes Changed". Form: explainer. No businesses named, so no

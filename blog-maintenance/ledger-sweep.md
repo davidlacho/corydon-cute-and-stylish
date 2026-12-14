@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-goldeyes.html
 - blog-winnipeg-grocery-shopping-guide.html
 - blog-winnipeg-guest-guide.html
 - blog-winnipeg-indian-south-asian-food.html
@@ -73,6 +72,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-goldeyes.html (2026-12-14, nothing added: the post names no business in ledger scope. Blue Cross Park at One Portage Avenue East and Canada Life Centre at 300 Portage Avenue are stadiums, the Goldeyes, Sea Bears, the American Association and the CEBL are clubs and leagues, and Winnipeg Transit is a public body. No restaurant, cafe, bar, shop or vendor is named; ballpark and arena concessions are unnamed.)
 - blog-winnipeg-general-strike.html (2026-12-13)
 - blog-winnipeg-fringe-festival-guide.html (2026-12-12, nothing added: the post names no business in ledger scope. Its named organisations are the Winnipeg Fringe Theatre Festival itself, the Royal Manitoba Theatre Centre, which founded and still produces it and sells the advance tickets from 174 Market Avenue, and Old Market Square at 275 Bannatyne Avenue, a public square; a festival, a theatre company and a city square are all outside the ledger's scope. The post names no restaurant, cafe, bar, shop or vendor. One incidental fix while the post was open: a doubled "and and" in the "Before you go" box)
 - blog-winnipeg-free-things-to-do.html (2026-12-11, nothing added: the post names only two businesses in ledger scope and both were already listed, so this filename was appended to the `pages` of The Forks Market and St. Norbert Farmers' Market. Everything else in it is a park, a public institution or a street: Assiniboine Park, Kildonan Park, St. Vital Park, Vimy Ridge Memorial Park, The Forks riverwalk, the Exchange District and the West End murals, the Manitoba Legislative Building grounds, Union Station, the Winnipeg Art Gallery and Qaumajuq, the Manitoba Museum, the Millennium Library, Corydon Avenue, Osborne Village, Provencher Boulevard, Canada Day at The Forks, Nuit Blanche and the Assiniboine Park summer concerts.)

@@ -495,6 +495,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "The Incredibly Hip and The Stoneheads",
+      "url": "/blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "time": "7 p.m., doors 6 p.m.",
+      "venue": "Club Regent Event Centre, 1425 Regent Ave W",
+      "status": "confirmed"
+    },
+    {
       "title": "Candlelight: Hans Zimmer, then ABBA",
       "url": "/blog-candlelight-concerts-winnipeg.html",
       "start": "2027-01-16",
@@ -587,7 +596,7 @@ const EVENTS_DATA = [
       "url": "/blog-nurse-john-winnipeg.html",
       "start": "2027-01-24",
       "end": "2027-01-24",
-      "time": "7 p.m.",
+      "time": "7 p.m., also 9:30 a.m.",
       "venue": "Burton Cummings Theatre, 364 Smith St",
       "status": "confirmed"
     },
