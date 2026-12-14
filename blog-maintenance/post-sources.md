@@ -4410,12 +4410,11 @@ through search snippets, not fetched.
 
 The owner flagged two separate errors after the day's backfill runs: the house
 is a **three-bedroom** home, not two, and gave the agent the house's precise
-address (on Ruskin Row) to use as the origin for distance checks. The street
-name alone is already public (it's the subject of `blog-ruskin-row-residents.html`);
-the house number is deliberately **not** repeated in this file or anywhere
+address to use as the origin for distance checks. The address, street name
+included, is deliberately **not** repeated in this file or anywhere
 else in the repo, since this file is served as a plain static page at
 `/blog-maintenance/post-sources.md` and anything written here is effectively
-public. The number is recorded only in Claude's own local memory, outside the
+public. The address is recorded only in Claude's own local memory, outside the
 repo.
 
 - **Bedroom count.** `two-bedroom` had drifted into 17 posts across the
@@ -4424,7 +4423,7 @@ repo.
   2-bedroom property in Puerto Vallarta). All 17 corrected to `three-bedroom`
   to match `index.html`'s own `numberOfRooms: 3`.
 - **Distances, verified against Google Maps driving/walking directions from
-  the house on Ruskin Row (2026-10-12):**
+  the house (2026-10-12):**
   - To Gas Station Arts Centre (the "Gas Station Theatre"), 445 River Ave:
     23 min / 1.6 km walking, mostly flat, no bridge crossing (home and the
     venue are on the same side of the Assiniboine).

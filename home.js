@@ -17,7 +17,7 @@
        HERO_SIZES must match imagesizes on the preload link in index.html. */
     var HERO_SIZES = '(max-width: 960px) 100vw, 55vw';
     var PHOTOS = [
-        ['00001', 'The front of the house on Ruskin Row, a mid-century bungalow under tall trees'],
+        ['00001', 'The front of the house in Crescentwood, a mid-century bungalow under tall trees'],
         ['00002', 'Mid-century modern living room in the house in Crescentwood'],
         ['00003', 'Kitchen with vintage touches in the Winnipeg rental'],
         ['00004', 'Bedroom with retro furniture near Corydon Avenue'],
@@ -45,7 +45,7 @@
     ];
 
     function src(id, w) {
-        return '/images/2025-10-09-5-Ruskin-Row-' + id + '-' + w + 'w.webp';
+        return '/images/stay-winnipeg-house-' + id + '-' + w + 'w.webp';
     }
 
     function ready(fn) {

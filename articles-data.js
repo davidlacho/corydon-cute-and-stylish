@@ -1527,7 +1527,7 @@ const ARTICLES_DATA = [
     "category": "winnipeg",
     "date": "2025-12-05",
     "title": "Stay Winnipeg: Your Crescentwood Airbnb Guide",
-    "image": "images/2025-10-09-5-Ruskin-Row-00001.jpg",
+    "image": "images/stay-winnipeg-house-00001.jpg",
     "imageAlt": "Mid-century modern Airbnb in Crescentwood, Winnipeg",
     "description": "A top-rated mid-century Airbnb in Crescentwood. Mid-century modern 3-bedroom home in historic Crescentwood with 134 guest reviews. Superhost. Perfect location near restaurants, attractions & downtown.",
     "metaHtml": "<span>Winnipeg Accommodations</span>\n                                <span>10 min read</span>\n                                <span>December 5, 2025</span>"
@@ -1607,7 +1607,7 @@ const ARTICLES_DATA = [
     "category": "hosting",
     "date": "2025-11-20",
     "title": "Airbnb Guest Guide Template: What Winnipeg Hosts Include",
-    "image": "https://staywinnipeg.ca/images/2025-10-09-5-Ruskin-Row-00005.jpg",
+    "image": "https://staywinnipeg.ca/images/stay-winnipeg-house-00005.jpg",
     "imageAlt": "Living room with a green sectional sofa at the Stay Winnipeg Airbnb in Crescentwood",
     "description": "How we write our Airbnb guest guide after 14 years of hosting in Winnipeg: winter parking, thermostat rules, house rules, safety and check-in details.",
     "metaHtml": "<span>Hosting Tips</span>\n                                <span>12 min read</span>\n                                <span>November 20, 2025</span>"

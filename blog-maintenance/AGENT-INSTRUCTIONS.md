@@ -51,6 +51,11 @@ overstated drive times to downtown venues by estimating rather than checking.
 Both errors happened because a "Where to stay" paragraph was copied from a
 recent post and lightly reworded rather than verified against anything real.
 
+- **Never name the street the house is on** (owner's rule, 2026-12-14). In
+  posts, metadata, alt text, image file names, changelog entries and commit
+  messages, say the house is "in Crescentwood" or "in the area". This includes
+  hints such as "a few doors down from" a named address. History posts may name
+  any street as their subject, without placing the house on it.
 - **The home has three bedrooms.** Always "three-bedroom", never "two-bedroom"
   or any other count.
 - **Never state a home-to-venue drive time, walk time, distance, or direction
@@ -349,8 +354,8 @@ What this changes, in order of priority:
    pages either; list them in the run's CHANGELOG entry for the owner to
    decide.
 6. **Leave `blog-ruskin-row-residents.html` alone.** It draws searches for
-   individual Ruskin Row house addresses. Do not optimise it, add addresses,
-   or connect it to the fact that the home is on that street.
+   individual heritage house addresses. Do not optimise it or add addresses.
+   Where it mentions the Airbnb, it says only that it is in the area.
 
 A retitle has to reach every copy of the title and description: `<title>`,
 `meta name="title"`, `description`, `og:` and `twitter:` titles and
