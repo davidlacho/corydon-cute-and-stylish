@@ -16,6 +16,116 @@ Newest first.
 
 ---
 
+## blog-club-regent-kim-mitchell-winnipeg.html, published 2026-12-15
+
+- **Date, doors, start, price, age rule, on-sale date, ticket outlets and the
+  opening acts:** the Casinos of Winnipeg entertainment listing on
+  casinosofwinnipeg.com, read 2026-12-15. Saturday January 23, 2027, doors
+  6 p.m., show 7 p.m., all ages, from $39 plus taxes and fees, sold through
+  Ticketmaster or the Club Regent and McPhillips Station box offices, public
+  on-sale Thursday October 8, 2026, with The Pumps and Orphan opening.
+  **Caution for a later run:** casinosofwinnipeg.com/entertainment/kim-mitchell/
+  still serves the 2023 Kim Mitchell page (January 27, 2023, doors 7, show 8,
+  from $35) under that slug, and the 2027 show has no detail page of its own.
+  The entertainment listing, not that slug, is the source for this date.
+- **Bag rule, identification rule, prohibited items, accessible seating and the
+  secondary-market disclaimer:** the Club Regent Event Centre page on
+  casinosofwinnipeg.com, read 2026-12-15. Bag cap 14 by 14 by 6 inches
+  effective February 2, 2026, all bags searchable, no lockers and no bag
+  storage, coat check will not take guest bags, refusing a search may mean
+  refused entry, identification must be valid original documents rather than a
+  photograph, scan or photocopy. The page publishes no capacity and no general
+  parking information, so neither is on the post.
+- **The artists:** the venue's own biography copy on the entertainment page.
+  Kim Mitchell, more than 1.5 million records sold in Canada, 17 Juno
+  nominations, three wins, Canadian Songwriters Hall of Fame 2021, and the
+  songs Go For Soda, Rock N Roll Duty, Patio Lanterns, I Am A Wild Party, Easy
+  To Tame and All We Are. The Pumps, out of Winnipeg in 1979, touring with
+  Triumph and AC/DC, radio on Success, Coffee with The Queen and Bust The TV;
+  renamed Orphan in 1983, two albums recorded in New York, the songs Miracle,
+  Lonely At Night and Open Up The Skies; the documentary *Just A Little
+  Success* released summer 2017; a fortieth-anniversary reissue of the debut
+  *Gotta Move* with three new tracks. The post says the bill reads "The
+  Pumps/Orphan" because it is one band under both names, which is what that
+  copy describes.
+- **Transit and parking:** carried over from
+  `blog-club-regent-toque-winnipeg.html` and
+  `blog-club-regent-jd-fortune-inxs-winnipeg.html`, sourced there from Winnipeg
+  Transit and the City of Winnipeg park-and-ride page. FX3 Regent-Grant, stop
+  40174, westbound Regent at Club Regent, heated shelter; 70 city park-and-ride
+  stalls at the building's southwest corner posted 6 a.m. to 6 p.m., Monday to
+  Friday, so a Saturday night falls outside the posted window. No fare is
+  quoted, because the figures on file are 2026 fares and the show is in 2027.
+- **Daylight:** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-01-23,
+  read from the UTC fields and converted to CST per the daylight-saving
+  correction recorded in this file: sunset 5:08 p.m., day length 8 hours
+  55 minutes, which is 18 minutes longer than January 16, 2027.
+- **Not stated on the page.** No drive or walk time from the house to Club
+  Regent, because the venue is not in the verified distance table in
+  `AGENT-INSTRUCTIONS.md`. No capacity. No ticket tier above the $39 starting
+  price, because none is published.
+
+---
+
+## blog-nurse-john-winnipeg.html, corrected again 2026-12-15
+
+- The 2026-12-14 run recorded the theatre's second January 24, 2027
+  performance as **9:30 a.m.** and wrote that into the post and the calendar.
+  burtoncummingstheatre.ca/events was read twice on 2026-12-15 and both reads
+  return **"7:00 pm"** and **"9:30 pm"**. The post now says the second
+  performance is later the same night, at 9:30 p.m., and the calendar entry's
+  `time` reads "7 p.m., also 9:30 p.m." No price, door time or policy was added
+  for the second show, because none is published.
+
+---
+
+## Part 1 verifications, 2026-12-15
+
+- **Buffalo Stone Cafe (FortWhyte Alive): open, claims hold.** fortwhyte.org
+  places the cafe at FortWhyte Alive in the Alloway Reception Centre with
+  seasonal patio seating, and the park posts 9 a.m. to 5 p.m. daily with
+  9 a.m. to 1 p.m. on December 24 and 31 and closed December 25. The cafe runs
+  an active Eventbrite organiser page. Third-party cafe hours (Minube, weekdays
+  9 to 4:30, weekends 10 to 4:30) are undated and were not added to the post.
+  `blog-winnipeg-vegan-restaurants.html` says only that it has vegan options
+  such as hummus bowls with pita, which nothing contradicts.
+- **Cafe Carlo: open, claims hold.** 243 Lilac Street confirmed across
+  OpenTable, Yellow Pages, Canpages, Trip.com and MapQuest, with dinner Monday
+  to Saturday 5 to 10 p.m. and Sunday 5 to 9 p.m. and Friday lunch 11:30 to 2.
+  No closure notice in any source. The business's own domain,
+  www.cafecarlo.ca, does not resolve from this environment, so no hours were
+  put on the page; `blog-best-places-nearby-winnipeg.html` carries only the
+  address and "A reliable local favourite", which stands.
+- **Cargo Bar: open and seasonal, claims hold.** assiniboinepark.ca describes
+  it as a pop-up patio built from a 20-foot shipping container on the banks of
+  the Riley Family Duck Pond, serving cocktails, mocktails, local craft beer
+  and wine, with all hours weather dependent; its 2025-26 winter hours were
+  Fridays 4 to 8 p.m. and weekends and holidays noon to 8 p.m., and the park
+  listed it closed from January 12 to spring 2026. Travel Manitoba's July 2026
+  piece still names it. `blog-best-places-nearby-winnipeg.html` marks it
+  "(seasonal)", which is the right level of claim; no hours were added, since
+  the published ones are last season's.
+- **Chaeban Ice Cream: open, claims hold.** chaebanicecream.com read today
+  gives 390 Osborne Street, winter hours Thursday 5 to 10, Friday 5 to 11,
+  Saturday noon to 11 and Sunday noon to 10, and holiday closures on December
+  24, 25, 26, 31 and January 1 with regular hours resuming January 2.
+  `blog-winnipeg-ice-cream-gelato.html` states the address and the small-batch
+  claim and nothing that conflicts.
+- **Cho Ichi Ramen: open, claims hold.** choichi.ca answered 503 to a direct
+  fetch, but the site's own content, surfaced in search and matched by Apple
+  Maps, gives 1151 Pembina Hwy with hours 11:30 a.m. to 9 p.m. daily and a
+  December 24 and 25 holiday notice, which is a live, current-season page.
+  Restaurant Guru shows 4 out of 5 across 1,158 reviews. No closure notice
+  anywhere. `blog-winnipeg-ramen-japanese-guide.html` describes a slow-cooked
+  tonkotsu and house-made noodles, which the restaurant's own menu supports.
+- **Clementine Cafe: open, claims hold.** 123 Princess Street confirmed across
+  Roadtrippers, Threebestrated and a Winnipeg cafe directory, all giving 9 a.m.
+  to 2 p.m. daily; Mainmenus is the one outlier at 7 to 3 weekdays and 8 to 4
+  weekends. No closure notice. `blog-winnipeg-brunch-breakfast.html` already
+  tells the reader to check the site for current hours, so no hours were added.
+
+---
+
 ## blog-club-regent-incredibly-hip-stoneheads-winnipeg.html, published 2026-12-14
 
 - **Date, doors, start, price, age rule, on-sale date, ticket outlets, the

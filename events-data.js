@@ -583,6 +583,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Kim Mitchell, with The Pumps and Orphan",
+      "url": "/blog-club-regent-kim-mitchell-winnipeg.html",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "time": "7 p.m., doors 6 p.m.",
+      "venue": "Club Regent Event Centre, 1425 Regent Ave W",
+      "status": "confirmed"
+    },
+    {
       "title": "WSO: Beethoven's Violin Concerto and Sibelius' Symphony No. 1",
       "url": "/blog-wso-beethoven-sibelius-winnipeg.html",
       "start": "2027-01-23",
@@ -596,7 +605,7 @@ const EVENTS_DATA = [
       "url": "/blog-nurse-john-winnipeg.html",
       "start": "2027-01-24",
       "end": "2027-01-24",
-      "time": "7 p.m., also 9:30 a.m.",
+      "time": "7 p.m., also 9:30 p.m.",
       "venue": "Burton Cummings Theatre, 364 Smith St",
       "status": "confirmed"
     },

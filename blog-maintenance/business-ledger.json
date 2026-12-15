@@ -298,7 +298,7 @@
         "blog-winnipeg-vegan-restaurants.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-15"
     },
     {
       "name": "Café Carlo",
@@ -307,7 +307,7 @@
         "blog-best-places-nearby-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-15"
     },
     {
       "name": "Capital K Distillery",
@@ -326,7 +326,7 @@
         "blog-best-places-nearby-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-15"
     },
     {
       "name": "Chaeban Ice Cream",
@@ -335,7 +335,7 @@
         "blog-winnipeg-ice-cream-gelato.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-14"
+      "last_verified": "2026-12-15"
     },
     {
       "name": "Chez-Nous (formerly Chaise Café & Lounge)",
@@ -356,7 +356,7 @@
         "blog-nhl-heritage-classic-winnipeg-2026.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-15"
+      "last_verified": "2026-12-15"
     },
     {
       "name": "Cibo Waterfront Café",
@@ -385,7 +385,7 @@
         "blog-winnipeg-vegan-restaurants.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-15"
+      "last_verified": "2026-12-15"
     },
     {
       "name": "Confusion Corner Drinks + Food",
@@ -1956,7 +1956,8 @@
         "blog-transportation.html",
         "blog-club-regent-toque-winnipeg.html",
         "blog-club-regent-jd-fortune-inxs-winnipeg.html",
-        "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html"
+        "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
+        "blog-club-regent-kim-mitchell-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-12"
@@ -2811,7 +2812,8 @@
       "pages": [
         "blog-club-regent-toque-winnipeg.html",
         "blog-club-regent-jd-fortune-inxs-winnipeg.html",
-        "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html"
+        "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
+        "blog-club-regent-kim-mitchell-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-12"
@@ -2848,7 +2850,8 @@
       "address": "",
       "pages": [
         "blog-club-regent-jd-fortune-inxs-winnipeg.html",
-        "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html"
+        "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
+        "blog-club-regent-kim-mitchell-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-13"
@@ -2861,6 +2864,51 @@
       ],
       "status": "open",
       "last_verified": "2026-12-14"
+    },
+    {
+      "name": "Real Canadian Superstore",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-grocery-shopping-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Safeway (River Avenue, Osborne Village)",
+      "address": "River Ave, Osborne Village",
+      "pages": [
+        "blog-winnipeg-grocery-shopping-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Sobeys",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-grocery-shopping-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Food Fare",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-grocery-shopping-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "De Luca's",
+      "address": "Portage Ave",
+      "pages": [
+        "blog-winnipeg-grocery-shopping-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
     }
   ]
 }

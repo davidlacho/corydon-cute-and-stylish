@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-grocery-shopping-guide.html
 - blog-winnipeg-guest-guide.html
 - blog-winnipeg-indian-south-asian-food.html
 - blog-winnipeg-jets.html
@@ -72,6 +71,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-grocery-shopping-guide.html (2026-12-15, five chains added, all with last_verified 2026-01-01 because none was checked: Real Canadian Superstore, Sobeys and Food Fare with no address because the post names several locations and no street number, Safeway (River Avenue, Osborne Village) and De Luca's on Portage Avenue as the post states them. The post's other named places are streets and districts, not businesses.)
 - blog-winnipeg-goldeyes.html (2026-12-14, nothing added: the post names no business in ledger scope. Blue Cross Park at One Portage Avenue East and Canada Life Centre at 300 Portage Avenue are stadiums, the Goldeyes, Sea Bears, the American Association and the CEBL are clubs and leagues, and Winnipeg Transit is a public body. No restaurant, cafe, bar, shop or vendor is named; ballpark and arena concessions are unnamed.)
 - blog-winnipeg-general-strike.html (2026-12-13)
 - blog-winnipeg-fringe-festival-guide.html (2026-12-12, nothing added: the post names no business in ledger scope. Its named organisations are the Winnipeg Fringe Theatre Festival itself, the Royal Manitoba Theatre Centre, which founded and still produces it and sells the advance tickets from 174 Market Avenue, and Old Market Square at 275 Bannatyne Avenue, a public square; a festival, a theatre company and a city square are all outside the ledger's scope. The post names no restaurant, cafe, bar, shop or vendor. One incidental fix while the post was open: a doubled "and and" in the "Before you go" box)

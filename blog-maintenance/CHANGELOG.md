@@ -7,6 +7,113 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-15
+
+**Part 1, businesses verified (6, the stalest batch: four at 2026-11-14 and two
+at 2026-11-15).** All six open, all stamped 2026-12-15, no corrections needed on
+any page. Addresses were already on file for all six and all six matched.
+
+- **Buffalo Stone Cafe (FortWhyte Alive): open.** fortwhyte.org places it in the
+  Alloway Reception Centre with seasonal patio seating, the park posts 9 a.m. to
+  5 p.m. daily with 9 to 1 on December 24 and 31 and closed December 25, and the
+  cafe runs an active Eventbrite organiser page. The only cafe-specific hours
+  found were undated third-party ones, so none were added to the page.
+- **Cafe Carlo: open.** 243 Lilac Street across five directories with a
+  consistent dinner schedule and no closure notice. Its own domain,
+  www.cafecarlo.ca, does not resolve from this environment; the page carries no
+  hours, so nothing needed fixing.
+- **Cargo Bar: open and seasonal.** assiniboinepark.ca still describes the
+  20-foot shipping-container pop-up on the Riley Family Duck Pond, weather
+  dependent; Travel Manitoba named it in July 2026. The page marks it
+  "(seasonal)", which is the right level of claim. **Worth knowing for a later
+  run:** the only published winter hours are last season's (Fridays 4 to 8,
+  weekends and holidays noon to 8, closed from January 12 to spring), so a run
+  that wants to state hours has to find this season's first.
+- **Chaeban Ice Cream: open.** Its own site gives 390 Osborne Street, winter
+  hours Thursday to Sunday, and holiday closures December 24, 25, 26, 31 and
+  January 1 with regular hours back on January 2.
+- **Cho Ichi Ramen: open.** choichi.ca answered 503 to a direct fetch, but its
+  own content gives 1151 Pembina Hwy, 11:30 a.m. to 9 p.m. daily and a December
+  24 and 25 notice, which is a current-season page; Apple Maps matches it.
+- **Clementine Cafe: open.** 123 Princess Street, 9 a.m. to 2 p.m. daily in
+  three listings. The brunch post already tells readers to check the site for
+  hours, so no hours were added.
+
+**Part 1, backfill sweep.** `blog-winnipeg-grocery-shopping-guide.html` swept.
+Five chains added, all at `last_verified: "2026-01-01"` because none was
+verified: Real Canadian Superstore, Sobeys and Food Fare with blank addresses,
+since the post names several locations and no street number for any of them,
+plus Safeway (River Avenue, Osborne Village) and De Luca's on Portage Avenue as
+the post states them. The ledger now holds 308 businesses.
+
+**Part 2, new post: `blog-club-regent-kim-mitchell-winnipeg.html`**, "Kim
+Mitchell Winnipeg 2027: Jan 23 Tickets and Openers". First entry of the Events
+queue, taken as written; no rollover was due and the Refresh queue is empty, so
+the every-third-run refresh rule was skipped. Written as **host's notes**, the
+form the rotation rule left open after an explainer, a comparison and a one-day
+plan; question and answer was out because the JD Fortune post used it on the
+same stage two days earlier. The voice claims no attendance: the opinions are
+about what to arrive for, which start time to prefer in January, and which of
+the four January shows in that room is worth the extra money. Everything dated
+or priced comes from the Casinos of Winnipeg entertainment page and the Club
+Regent Event Centre page read today: Saturday January 23, 2027, doors 6 p.m.,
+show 7 p.m., all ages, from $39 plus taxes and fees, public on-sale Thursday
+October 8, 2026, through Ticketmaster or either casino box office, with the bag
+cap of 14 by 14 by 6 inches, the no-lockers and no-storage rules, the search
+rule and the original-identification rule from the same source. **The genuinely
+local point** is that the opener is one Winnipeg band under two names: the
+venue's own copy dates The Pumps to Winnipeg in 1979, touring with Triumph and
+AC/DC, and says it became Orphan in 1983 and recorded two albums in New York.
+Sunset 5:08 p.m. and 8 hours 55 minutes of daylight on January 23, 2027,
+computed from the solar API, 18 minutes longer than the January 16 show. **No
+drive or walk time from the house to Club Regent appears on the page**, since
+the venue is not in the verified distance table. Hero is an Unsplash close-up of
+a guitarist's hands on an electric guitar neck, new to the site. Ledger: no new
+business, with this filename appended to Club Regent Casino, Club Regent Event
+Centre and McPhillips Station Casino.
+
+**Caution recorded for a later run.**
+`casinosofwinnipeg.com/entertainment/kim-mitchell/` still serves the **2023**
+Kim Mitchell page (January 27, 2023, doors 7, show 8, from $35) under that slug,
+and the 2027 show has no detail page of its own. The entertainment listing, not
+that slug, is the source for this date. A run that reads the slug alone will
+publish the wrong year.
+
+**`blog-club-regent-toque-winnipeg.html` gained one link**, to the new post,
+which is what that queue entry asked for; its `article:modified_time`,
+`dateModified` and sitemap `<lastmod>` are today. Nothing else on it changed.
+
+**Correction: `blog-nurse-john-winnipeg.html`.** The 2026-12-14 run recorded the
+theatre's second January 24, 2027 performance as **9:30 a.m.**
+burtoncummingstheatre.ca/events was read twice today and both reads return
+"7:00 pm" and "9:30 pm". The post now says the second performance is later the
+same night, at 9:30 p.m., and the calendar entry's `time` reads "7 p.m., also
+9:30 p.m." Its `article:modified_time`, `dateModified` and sitemap `<lastmod>`
+are today.
+
+**Part 2b, events calendar.** `update-events.py --check` found no data errors
+and fourteen stale entries, all fewer than 30 days past (the oldest, Candlelight
+Hans Zimmer, ended 17 days ago), so all were left under the 30-day rule. The
+four `typical` entries starting within 60 days were checked again and all four
+stay typical: theforks.com publishes no opening date for the Arctic Glacier
+Winter Park or the Nestaweya River Trail (the home page shows only a Trail
+Together donation banner and a conditions link), cornmaze.ca still reads
+"Opens: mid January 2027", and warminghuts.com publishes only a registration
+date for v.2027 and no installation dates. Today's post is a dated event, so Kim
+Mitchell with The Pumps and Orphan was added as a confirmed entry for January
+23, 2027, 7 p.m. with 6 p.m. doors. `update-events.py` rerun and `events.html`
+regenerated: 111 upcoming, 86 confirmed in the JSON-LD. Its sitemap `<lastmod>`
+is today. **Added to the events queue:** Symphonic Floyd at the Centennial
+Concert Hall on February 19 and 20, 2027, both 7:30 p.m., confirmed on the
+orchestra's own event page at wso.ca/whats-on/p3-symphonic-floyd/, which
+**closes the owner action the 2026-12-14 run left open**. Only one event was
+added rather than two: the Burton Cummings Theatre list was read for the two-to-
+eight-week window and holds only Trooper and Nurse John, both already posted and
+on the calendar, and the next thing on it, Dexter and The Moonrocks on February
+13, falls outside the window.
+
+---
+
 ## 2026-12-14 (off-cycle, owner request)
 
 **New post: `blog-canadian-pride-curling-championship-winnipeg.html`**, "Pride Curling Championship Winnipeg 2027:
