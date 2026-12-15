@@ -14,14 +14,15 @@ Owner: Stay Winnipeg
 - [Booking Redirect](https://staywinnipeg.ca/book-now.html)
 
 # Content Overview
-Total Blog Posts: 213
-- Winnipeg Attractions & Activities: 195 guides
+Total Blog Posts: 214
+- Winnipeg Attractions & Activities: 196 guides
 - Hosting & Airbnb Philosophy: 13 posts
 - Travel Experiences & Stories: 5 posts
 
 # Content Pages by Category
 
-## Winnipeg Attractions & Activities (195 guides)
+## Winnipeg Attractions & Activities (196 guides)
+- [Pride Curling Championship Winnipeg 2027: February 10 to 14](https://staywinnipeg.ca/blog-canadian-pride-curling-championship-winnipeg.html)
 - [Incredibly Hip and Stoneheads Winnipeg 2027: Jan 16 Tickets](https://staywinnipeg.ca/blog-club-regent-incredibly-hip-stoneheads-winnipeg.html)
 - [Winnipeg Transit Winter Schedule 2026-27: Routes Changed](https://staywinnipeg.ca/blog-winnipeg-transit-winter-schedule.html)
 - [JD Fortune in Winnipeg 2027: January 15 Tickets and Doors](https://staywinnipeg.ca/blog-club-regent-jd-fortune-inxs-winnipeg.html)
@@ -264,10 +265,10 @@ Secondary: mid-century modern Winnipeg, Winnipeg accommodation, things to do Win
 
 # Site Structure
 - Main homepage showcasing boutique accommodation with booking information, guest review highlights, a two-column property overview with image carousel, and a centred booking CTA
-- Blog index page listing all 213 blog posts by category
+- Blog index page listing all 214 blog posts by category
 - Winnipeg Events Calendar page (events.html) with day, week and month views of festivals, games, markets, parades and shows; every calendar event links to the blog post that covers it, and the data lives in events-data.js
 - Accessibility statement page outlining WCAG goals, testing tools, and pre-deployment safeguards
-- 213 individual blog post pages covering local guides, hosting insights, and travel stories
+- 214 individual blog post pages covering local guides, hosting insights, and travel stories
 - Image gallery with 70+ property and local attraction photos
 - Sitemap.xml for search engine indexing
 - Robots.txt for search engine crawling guidelines

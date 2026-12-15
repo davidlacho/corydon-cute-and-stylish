@@ -7,6 +7,24 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-14 (off-cycle, owner request)
+
+**New post: `blog-canadian-pride-curling-championship-winnipeg.html`**, "Pride Curling Championship Winnipeg 2027:
+February 10 to 14". Keystone Rainbow Curling League hosts the 21st Canadian
+Pride Curling Championship with its 20th Bison Cup at the Granite Curling Club,
+February 10 to 14, 2027 (keystonecurling.com). Form: one-day plan for finals
+Sunday. No drive time to the Granite is stated (not in the verified table).
+
+- Calendar: one confirmed entry added, February 10 to 14, 2027, Granite Curling
+  Club. The 14 stale entries `update-events.py` reports were left for the daily
+  run.
+- Ledger: Granite Curling Club gained this filename; Keystone Rainbow Curling
+  League added (no address).
+- articles-data.js, articles_data.json, blog.html (card and blogPost JSON-LD),
+  sitemap.xml, llms.txt and guide counts updated; `check-blog-listing.py` OK.
+
+---
+
 ## 2026-12-14
 
 **Part 1, businesses verified (6, the stalest batch: all six at 2026-01-01, the

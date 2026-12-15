@@ -5066,3 +5066,51 @@ _Recorded 2026-09-30, on the refresh that rewrote the page for the 2026-27 seaso
   because it is announced fresh each December.
 - **Daylight.** Sunrise 8:24 a.m. and sunset 4:29 p.m. on December 21, 2026, about eight
   hours and five minutes, computed for Winnipeg (49.895 N, 97.138 W) with `astral`.
+
+## blog-canadian-pride-curling-championship-winnipeg.html
+
+Published 2026-12-14, owner request, off-cycle.
+
+- **Dates, host and venue.** keystonecurling.com/bison-cup (read 2026-12-14):
+  "February 10-14, 2027 Granite Curling Club Winnipeg, MB"; "Curling will start
+  on Thursday, February 11 with finals held on Sunday late afternoon"; cash
+  prizes, Ice Diva Award, Sportsmanship Award, Best Team Costume. Keystone's
+  upcoming-events page says it hosts the Canadian Pride Curling Championships
+  "this year over Bison Cup Weekend", February 10 to 14, 2027. The 21st CPCC and
+  20th Bison Cup numbering is from the league's site as quoted in search results.
+  prcl.ca/cpcc gives February 11 to 14 (play days), which does not conflict.
+  Note: the "finals late Sunday afternoon" line is on the Bison Cup page; the
+  post attributes that timing to the Bison Cup only and says the CPCC "ends the
+  same day". No draw times, spectator rules, 2027 fees or socials are published;
+  the $440 team fee seen on rainbowrockers.org is for 2026 and is not on the page.
+- **Championship history.** Wikipedia, Canadian Pride Curling Championships:
+  Winnipeg hosted 2008 and 2016; first edition Edmonton 2006. The Curling News,
+  "19 years of Canadian Pride Curling": 16 teams in two pools of eight, each
+  league picks its own representatives, 2025 field from 11 cities (Toronto,
+  Calgary, Saskatoon, Halifax, Edmonton two each; Winnipeg, Vancouver, Regina,
+  Ottawa, Montreal, St. John's one each), and the six founding cities in 2006.
+- **Granite Curling Club.** granitecurlingclub.ca/history: founded 1880, building
+  1912 by James Chisholm (a club executive), nine sheets, wooden viewing
+  platforms on four sides, windowed viewing area behind the lounge and dining
+  room, first artificial ice in Winnipeg in 1953, riverbank site at the northern
+  foot of the Osborne Bridge. historicplaces.ca (id 8215): built 1912-13, north
+  bank of the Assiniboine west of the Legislative Building, east-west rink,
+  gateway of two brick and stone pillars, two-storey bank of viewing windows.
+  "Oldest curling club in Western Canada" per historicplaces.ca and The Curling
+  News. Address 1 Granite Way as in the ledger.
+- **Daylight.** api.sunrise-sunset.org for 2027-02-14, UTC fields converted at
+  UTC-6 (CST): sunrise 7:40 a.m., sunset 5:45 p.m., day length 10 h 05 min.
+  Mid-January comparison (8 h 37 min on January 16) from
+  blog-club-regent-incredibly-hip-stoneheads-winnipeg.html.
+- **Festival du Voyageur and Louis Riel Day** facts (opens February 12, Whittier
+  Park, 836 Rue St Joseph, day ticket 10 a.m. to midnight, evening ticket from
+  6 p.m., $10 lot, free shuttle lots, long-weekend demand) carried over from
+  blog-festival-du-voyageur.html.
+- **1987 Legislature vote and first Pride march** carried over from
+  blog-winnipeg-pride.html.
+- **Distances.** The Granite is not in the verified table; the page says only
+  "a short drive". The Forks 3.9 km is from the table.
+- **Image.** Unsplash photo-1703231528251-0be08c16b6a7, archival curling in
+  Central Park, checked unused across articles-data.js, articles_data.json and
+  blog.html, HTTP 200, viewed before use. The only other free Unsplash curling
+  photo (photo-1770505071943-040ceb4f34f3) was rejected for Olympic branding.

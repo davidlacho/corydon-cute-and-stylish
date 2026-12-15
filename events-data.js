@@ -680,6 +680,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Canadian Pride Curling Championship and Bison Cup",
+      "url": "/blog-canadian-pride-curling-championship-winnipeg.html",
+      "start": "2027-02-10",
+      "end": "2027-02-14",
+      "time": "Curling from Thursday, February 11",
+      "venue": "Granite Curling Club, 1 Granite Way",
+      "status": "confirmed"
+    },
+    {
       "title": "Candlelight: Vivaldi, then Valentine's Classical Romance",
       "url": "/blog-candlelight-concerts-winnipeg.html",
       "start": "2027-02-12",

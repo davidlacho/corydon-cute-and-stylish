@@ -528,7 +528,8 @@
       "name": "Granite Curling Club",
       "address": "1 Granite Way",
       "pages": [
-        "blog-winnipeg-breweries.html"
+        "blog-winnipeg-breweries.html",
+        "blog-canadian-pride-curling-championship-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -2851,6 +2852,15 @@
       ],
       "status": "open",
       "last_verified": "2026-12-13"
+    },
+    {
+      "name": "Keystone Rainbow Curling League",
+      "address": "",
+      "pages": [
+        "blog-canadian-pride-curling-championship-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-14"
     }
   ]
 }
