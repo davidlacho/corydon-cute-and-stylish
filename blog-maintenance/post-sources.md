@@ -5110,7 +5110,8 @@ Published 2026-12-14, owner request, off-cycle.
   blog-winnipeg-pride.html.
 - **Distances.** The Granite is not in the verified table; the page says only
   "a short drive". The Forks 3.9 km is from the table.
-- **Image.** Unsplash photo-1703231528251-0be08c16b6a7, archival curling in
-  Central Park, checked unused across articles-data.js, articles_data.json and
-  blog.html, HTTP 200, viewed before use. The only other free Unsplash curling
-  photo (photo-1770505071943-040ceb4f34f3) was rejected for Olympic branding.
+- **Image.** Unsplash photo-1518550005986-039b89cb62b9, a curler in plaid
+  releasing a stone on outdoor ice, chosen by the owner on 2026-12-14; checked
+  unused, HTTP 200, viewed before use. It replaced photo-1703231528251-0be08c16b6a7
+  (archival curling in Central Park). photo-1770505071943-040ceb4f34f3 was
+  rejected for Olympic branding.

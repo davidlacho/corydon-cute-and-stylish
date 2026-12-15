@@ -7,8 +7,8 @@ const ARTICLES_DATA = [
     "category": "winnipeg",
     "date": "2026-12-14",
     "title": "Pride Curling Championship Winnipeg 2027: February 10 to 14",
-    "image": "https://images.unsplash.com/photo-1703231528251-0be08c16b6a7?q=80&w=1200&h=800&fit=crop",
-    "imageAlt": "Curlers in overcoats and bowler hats sliding stones across an outdoor pond in winter, in an old black-and-white photograph",
+    "image": "https://images.unsplash.com/photo-1518550005986-039b89cb62b9?q=80&w=1200&h=800&fit=crop",
+    "imageAlt": "A curler in a red plaid jacket and grey toque crouches low on outdoor ice to release a stone",
     "description": "Canada's gay curling championship, the Canadian Pride Curling Championship, is at Winnipeg's Granite Curling Club February 10 to 14, 2027, with the Bison Cup.",
     "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 14, 2026</span>"
   },
