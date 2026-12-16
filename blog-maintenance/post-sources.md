@@ -16,6 +16,70 @@ Newest first.
 
 ---
 
+## blog-simon-garfunkel-story-winnipeg.html, published 2026-12-16
+
+Date, start time and the two in-room rules come from the Centennial Concert
+Hall's own box-office site (centennialconcerthall.com, the Tessitura listing
+behind /Online/default.asp), rendered with a headless browser on 2026-12-16
+because the listing is built by JavaScript and plain fetches return an empty
+shell: "The Simon & Garfunkel Story, Tue., February 9, 2027 7:30 p.m.,
+Centennial Concert Hall, Winnipeg. All ages require a ticket. No flash
+photography and no video allowed."
+
+The tour's own North American schedule
+(thesimonandgarfunkelstory.com/events/north-america/4/1/, read 2026-12-16)
+confirms the Winnipeg date and venue and the routing around it: Thunder Bay
+Community Auditorium on Sunday February 7, Winnipeg on Tuesday February 9,
+Conexus Arts Centre in Regina on Wednesday February 10. That page and the
+show's own event page for Winnipeg publish no start time, no price and no
+on-sale date, which is why the post quotes no price at all and sends the reader
+to the hall's listing for one. The hall's listing itself shows a booking link
+rather than a printed price. Third-party resale pages do print a 7:30 p.m.
+start, but the time in the post is the hall's own, not theirs.
+
+What the show is: the BroadwayWorld tour announcement of 2026-09-15 and the
+tour site. Created and directed by Dean Elliott, produced by Ruckus
+Entertainment, close to thirty songs played live against photographs, archive
+film and projection, running from the Tom and Jerry years through the 1970
+split to the 1981 Central Park reunion. Mrs. Robinson, Cecilia, Homeward Bound
+and Bridge Over Troubled Water are named in that announcement.
+
+Box-office rules, all of them from centennialconcerthall.com/Online/article/boxoffice
+read 2026-12-16: 555 Main Street; Wednesday to Saturday 11 a.m. to 4 p.m.;
+204-949-3999 answered during those hours only; opens one hour before each show;
+tickets released only to the purchase credit card with photo ID, with a
+pre-approved family member needing their own ID plus that card; online and
+phone orders need one business day before pickup unless it is show day; orders
+placed from outside Canada can be collected only in person by the cardholder,
+with no digital delivery; no refunds or exchanges unless the show is cancelled,
+and a rescheduled show is refunded on the deadline the artist, venue or
+promoter sets; the hall states it is not affiliated with resale sites and
+advises against them.
+
+Parking and transit, from centennialconcerthall.com/Online/article/locationparking
+read 2026-12-16: the Rupert Avenue entrance is closed until Manitoba Museum
+construction is finished; the indoor parkade entrance is behind the hall on
+Lily Avenue with a 6 foot 10 inch height restriction; event parking $25, first
+come first served; otherwise $5 an hour to a $20 maximum, or $20 flat from
+5 p.m. to 11:59 p.m.; lost ticket $35; the page says rates change and the pay
+station shows the current price, which the post repeats. Outdoor Imperial
+Parking lots Market Avenue P#256, Rupert Avenue P#257 and James Avenue P#258 at
+$4 an hour to a $17 maximum with variable event rates. The Centennial Concert
+Hall stop is in front of the building and the City Hall stop across Main
+Street; the page names routes FX2, FX3, F8, D16 and 43.
+
+The 10 minute, 4.3 km drive from the house is the figure in the playbook's
+verified distance table, not a fresh check. Festival du Voyageur's February 12
+to 21, 2027 dates are the confirmed entry already in events-data.js, and the
+Beetlejuice run at the same hall in the last days of January is on the hall's
+own listing alongside this show.
+
+Hero image: Unsplash photo-1631926039342-9defea7955ed by Anderson Schmig, free
+licence, an acoustic guitar leaning on a stage riser beside two microphone
+stands. Checked against articles-data.js before use; no other post has it.
+
+---
+
 ## blog-club-regent-kim-mitchell-winnipeg.html, published 2026-12-15
 
 - **Date, doors, start, price, age rule, on-sale date, ticket outlets and the

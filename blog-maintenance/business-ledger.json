@@ -404,7 +404,7 @@
         "blog-winnipeg-bakeries-artisan-bread.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-15"
+      "last_verified": "2026-12-16"
     },
     {
       "name": "Deer + Almond",
@@ -2867,21 +2867,21 @@
     },
     {
       "name": "Real Canadian Superstore",
-      "address": "",
+      "address": "550 Kenaston Blvd and 1578 Regent Ave W",
       "pages": [
         "blog-winnipeg-grocery-shopping-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-16"
     },
     {
       "name": "Safeway (River Avenue, Osborne Village)",
-      "address": "River Ave, Osborne Village",
+      "address": "499 River Ave",
       "pages": [
         "blog-winnipeg-grocery-shopping-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-16"
     },
     {
       "name": "Sobeys",
@@ -2890,7 +2890,7 @@
         "blog-winnipeg-grocery-shopping-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-16"
     },
     {
       "name": "Food Fare",
@@ -2899,16 +2899,16 @@
         "blog-winnipeg-grocery-shopping-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-16"
     },
     {
       "name": "De Luca's",
-      "address": "Portage Ave",
+      "address": "950 Portage Ave",
       "pages": [
         "blog-winnipeg-grocery-shopping-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-16"
     }
   ]
 }

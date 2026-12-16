@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-guest-guide.html
 - blog-winnipeg-indian-south-asian-food.html
 - blog-winnipeg-jets.html
 - blog-winnipeg-live-music-venues.html
@@ -71,6 +70,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-guest-guide.html (2026-12-16, nothing added: the post names no business in ledger scope. It is about our own guest guide and house rules, and the only outside bodies it names are Tourism Winnipeg, the City of Winnipeg snow-route and Know Your Zone services, and Airbnb itself. No restaurant, cafe, bar, shop, bakery or vendor appears in it.)
 - blog-winnipeg-grocery-shopping-guide.html (2026-12-15, five chains added, all with last_verified 2026-01-01 because none was checked: Real Canadian Superstore, Sobeys and Food Fare with no address because the post names several locations and no street number, Safeway (River Avenue, Osborne Village) and De Luca's on Portage Avenue as the post states them. The post's other named places are streets and districts, not businesses.)
 - blog-winnipeg-goldeyes.html (2026-12-14, nothing added: the post names no business in ledger scope. Blue Cross Park at One Portage Avenue East and Canada Life Centre at 300 Portage Avenue are stadiums, the Goldeyes, Sea Bears, the American Association and the CEBL are clubs and leagues, and Winnipeg Transit is a public body. No restaurant, cafe, bar, shop or vendor is named; ballpark and arena concessions are unnamed.)
 - blog-winnipeg-general-strike.html (2026-12-13)

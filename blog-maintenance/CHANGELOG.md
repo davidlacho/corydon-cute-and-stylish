@@ -7,6 +7,106 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-16
+
+**Part 1, businesses verified (6, the stalest batch: the five grocery chains
+backfilled at 2026-01-01 on 2026-12-15, plus the oldest 2026-11-15 entry).**
+All six open, all stamped 2026-12-16. One correction made to a page.
+
+- **Real Canadian Superstore: open.** Loblaw's own release confirms the Regent
+  Avenue West store at 1578 Regent Ave W, rebuilt and reopened May 1, 2025, now
+  7 a.m. to 10 p.m. daily; 550 Kenaston Blvd is current across directories. The
+  grocery guide names exactly those two streets, so nothing needed fixing.
+  Address filled in on the ledger entry, which was blank.
+- **Safeway (River Avenue, Osborne Village): open.** safeway.ca lists the store
+  at 499 River Avenue with 7 a.m. to 11 p.m. hours. The ledger address was
+  widened to the street number. Worth knowing: the nearest other Safeway is at
+  655 Osborne at Kylemore, a separate store, so the post's "River Avenue" is
+  the right one to name.
+- **Sobeys: open, multiple Winnipeg stores.** Unicity at 3635 Portage Ave,
+  Pembina at 2850 Pembina Hwy, St. Vital at 1500 Dakota St, Rivergrove at 2575
+  Main St, plus Grant Park, Reenders and St. Annes all listed on sobeys.com.
+  The post claims only "multiple Winnipeg locations", which holds.
+- **Food Fare: open.** foodfare.ca does not resolve from this environment, with
+  or without www, which looks like the host rather than the allowlist, so the
+  check rests on directory listings: 247 Lilac St, 839 Cavalier Dr, 905 Portage
+  Ave and 2285 Portage Ave, the same three streets the post names. No closure
+  reporting found; the 2026 Winnipeg grocery closure stories are Dakota Family
+  Foods and two Giant Tigers, not this chain.
+- **De Luca's: open.** 950 Portage Avenue in current directory listings with
+  weekday hours and Sunday closed. The post carries no hours, so nothing was
+  added. Ledger address sharpened from "Portage Ave" to the street number.
+- **COBS Bread (Tuxedo Park): open, but the page's link to it was dead.**
+  2025 Corydon Ave is confirmed across listings with current hours and an
+  active review stream. The chain has restructured its site, though: every
+  /local-bakery/ URL now redirects to /pages/bakeries/<slug>, which returns 404.
+  `blog-winnipeg-bakeries-artisan-bread.html` linked straight at the old
+  Tuxedo Park URL, so the link was repointed to the store locator at
+  cobsbread.com/pages/store-locator, which answers 200. The sentence around it
+  already said hours are listed through the national site, so the wording still
+  reads correctly. That post's `article:modified_time`, `dateModified` and
+  sitemap `<lastmod>` were bumped to today. **Worth knowing for a later run:**
+  any other post linking a /local-bakery/ URL has the same dead link.
+
+**Part 1, backfill sweep.** `blog-winnipeg-guest-guide.html` swept, nothing
+added. The post is about our own guest guide and house rules; the only outside
+bodies it names are Tourism Winnipeg, the City of Winnipeg's snow-route and
+Know Your Zone services, and Airbnb. The ledger stays at 308 businesses.
+
+**Part 2, new post: `blog-simon-garfunkel-story-winnipeg.html`**, "The Simon
+and Garfunkel Story Winnipeg 2027: Feb 9". First entry of the Events queue,
+taken as written; no rollover was due and the Refresh queue is empty, so the
+every-third-run refresh rule was skipped. Written as an **explainer**, the form
+the rotation left open after a comparison, a one-day plan and host's notes.
+
+The queue entry asked for the hall's listing to be re-read before writing,
+because centennialconcerthall.com returned 404 for the event page last time.
+It still does for every pretty URL, and the hall's box-office site is built by
+JavaScript, so a plain fetch returns an empty shell. Rendering it with a
+headless browser settled the open question: the hall's own listing reads "The
+Simon & Garfunkel Story, Tue., February 9, 2027 7:30 p.m., Centennial Concert
+Hall, Winnipeg. All ages require a ticket. No flash photography and no video
+allowed." That is the start time the post uses; the tour's own schedule and
+event page publish none, and the only other 7:30 figures are on resale sites.
+**No price is quoted anywhere in the post**, because neither the hall nor the
+tour publishes one, exactly as the queue entry required.
+
+The rest of the post is the hall's own box-office and parking pages: the
+Wednesday-to-Saturday 11 to 4 window and the one-hour-before-show opening, the
+rule that tickets are released only to the purchase card with photo ID, the
+line about orders from outside Canada being collectable in person only, the
+hall's own warning against resale sites, the closed Rupert Avenue entrance, the
+Lily Avenue parkade with its 6 foot 10 inch clearance and $25 event rate, the
+Imperial Parking lots at $4 an hour, and routes FX2, FX3, F8, D16 and 43 at the
+door. Internal links go to the transit winter schedule, Festival du Voyageur
+and the Beetlejuice run at the same hall. Full provenance in `post-sources.md`.
+
+**Part 2b, events calendar.** One entry added: The Simon and Garfunkel Story,
+February 9, 2027, 7:30 p.m., Centennial Concert Hall, confirmed. Fifteen stale
+entries remain and all were left in place; the oldest, the November 28
+Candlelight programme, is 18 days past, so none has reached the 30-day removal
+line. Of the four typical entries starting within 60 days, the snow maze was
+rechecked at cornmaze.ca, which still says only "mid January 2027", so it stays
+typical; theforks.com was behind its bot-check interstitial again, so Arctic
+Glacier Winter Park (opening in three days) and the Nestaweya River Trail could
+not be rechecked and stay typical. Warming Huts was not rechecked this run.
+`update-events.py` regenerated `events.html`: 111 upcoming events, 86 confirmed
+in the JSON-LD.
+
+**Events queue refilled** with two Centennial Concert Hall dates found on the
+hall's own listing while confirming this post, neither of which has a post or a
+calendar entry: the Banff Centre Mountain Film Festival World Tour on Saturday
+February 6, 2027 at 7 p.m. with doors and trade show at 6, and Classic Albums
+Live performing Van Halen's 1984 on Monday February 22, 2027 at 7:30 p.m.
+
+**Owner action, carried forward.** `foodfare.ca` does not resolve from the
+routine's environment, with or without `www`, the same symptom `redriver.coop`
+has shown since 2026-11-20. Nothing on the site depends on it, and the Food
+Fare check was completed from directories instead, but a future grocery refresh
+would be stronger with the chain's own store list.
+
+---
+
 ## 2026-12-15
 
 **Part 1, businesses verified (6, the stalest batch: four at 2026-11-14 and two

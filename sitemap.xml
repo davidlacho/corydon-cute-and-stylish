@@ -5,9 +5,15 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
     <url>
         <loc>https://staywinnipeg.ca/</loc>
-        <lastmod>2026-12-15</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://staywinnipeg.ca/blog-simon-garfunkel-story-winnipeg.html</loc>
+        <lastmod>2026-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://staywinnipeg.ca/blog-club-regent-kim-mitchell-winnipeg.html</loc>
@@ -53,7 +59,7 @@
     </url>
     <url>
         <loc>https://staywinnipeg.ca/blog.html</loc>
-        <lastmod>2026-12-15</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
@@ -701,7 +707,7 @@
     </url>
     <url>
         <loc>https://staywinnipeg.ca/events.html</loc>
-        <lastmod>2026-12-15</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
@@ -1145,7 +1151,7 @@
     </url>
     <url>
         <loc>https://staywinnipeg.ca/blog-winnipeg-bakeries-artisan-bread.html</loc>
-        <lastmod>2026-12-14</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

@@ -689,6 +689,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "The Simon and Garfunkel Story",
+      "url": "/blog-simon-garfunkel-story-winnipeg.html",
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "time": "7:30 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
       "title": "Canadian Pride Curling Championship and Bison Cup",
       "url": "/blog-canadian-pride-curling-championship-winnipeg.html",
       "start": "2027-02-10",
