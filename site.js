@@ -10,30 +10,23 @@
     doc.classList.remove('no-js');
     doc.classList.add('js');
 
-    /* Consent and Google Analytics (GA4).
-       Analytics is opt-in. Google Consent Mode v2 defaults every storage type
-       to "denied", and gtag.js is not even requested until the visitor
-       presses Accept, so nothing reaches Google and no cookie is set before
-       consent. The choice is kept in localStorage under CONSENT_KEY (a
+    /* Consent and Google Analytics (GA4), Consent Mode v2 "advanced".
+       gtag.js loads on every page view, but every storage type starts as
+       "denied". Until the visitor presses Accept, GA sets no cookies and
+       sends only cookieless pings (no client identifier), which Google uses
+       to model the traffic it cannot count. Accept switches
+       analytics_storage to "granted"; the advertising types stay denied in
+       every case. The choice is kept in localStorage under CONSENT_KEY (a
        strictly necessary record, not a cookie). A Global Privacy Control
-       signal counts as a refusal and the banner is not shown. The footer's
-       "Cookie settings" button reopens the banner; withdrawing consent
-       deletes the GA cookies and reloads so the loaded tag is gone.
-       book-now.html and reviews-now.html read the same key inline. */
+       signal is treated as a full opt-out: gtag.js is not loaded at all and
+       the banner is not shown. The footer's "Cookie settings" button
+       reopens the banner; withdrawing consent switches storage back to
+       denied and deletes the GA cookies. book-now.html and reviews-now.html
+       read the same key inline. */
     var GA_ID = 'G-70X1LQFQ5R';
     var GA_SRC = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     var CONSENT_KEY = 'sw-consent';
     var CONSENT_VERSION = 1;
-
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-    window.gtag('consent', 'default', {
-        ad_storage: 'denied',
-        ad_user_data: 'denied',
-        ad_personalization: 'denied',
-        analytics_storage: 'denied',
-        wait_for_update: 500
-    });
 
     function readConsent() {
         try {
@@ -58,18 +51,6 @@
         return navigator.globalPrivacyControl === true;
     }
 
-    function loadAnalytics() {
-        if (window.__swGaInitialized) return;
-        window.__swGaInitialized = true;
-        window.gtag('consent', 'update', { analytics_storage: 'granted' });
-        window.gtag('js', new Date());
-        window.gtag('config', GA_ID);
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = GA_SRC;
-        document.head.appendChild(s);
-    }
-
     function clearAnalyticsCookies() {
         var host = window.location.hostname;
         var domains = ['', host, '.' + host, '.' + host.replace(/^www\./, '')];
@@ -83,27 +64,39 @@
         });
     }
 
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+
+    (function initAnalytics() {
+        if (gpcOn()) {
+            if (readConsent() === 'granted') saveConsent('denied');
+            clearAnalyticsCookies();
+            return;
+        }
+        window.gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: readConsent() === 'granted' ? 'granted' : 'denied'
+        });
+        if (window.__swGaInitialized) return;
+        window.__swGaInitialized = true;
+        window.gtag('js', new Date());
+        window.gtag('config', GA_ID);
+        if (!document.querySelector('script[src="' + GA_SRC + '"]')) {
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = GA_SRC;
+            document.head.appendChild(s);
+        }
+    })();
+
     function setConsent(choice) {
         if (choice === 'granted' && gpcOn()) choice = 'denied';
-        var before = readConsent();
         saveConsent(choice);
-        if (choice === 'granted') {
-            loadAnalytics();
-        } else {
-            window.gtag('consent', 'update', { analytics_storage: 'denied' });
-            clearAnalyticsCookies();
-            if (before === 'granted' || window.__swGaInitialized) {
-                window.location.reload();
-            }
-        }
-    }
-
-    var initialConsent = readConsent();
-    if (initialConsent === 'granted' && !gpcOn()) {
-        loadAnalytics();
-    } else if (initialConsent === 'granted' && gpcOn()) {
-        saveConsent('denied');
-        clearAnalyticsCookies();
+        if (gpcOn()) return;
+        window.gtag('consent', 'update', { analytics_storage: choice });
+        if (choice === 'denied') clearAnalyticsCookies();
     }
 
     var banner = null;
@@ -138,7 +131,7 @@
             '<div class="consent-banner__inner">' +
                 '<div class="consent-banner__text">' +
                     '<p class="consent-banner__title" id="consent-banner-title">Analytics cookies</p>' +
-                    '<p>With your permission we use Google Analytics to count page views and see which guides are read. It sets cookies and sends data to Google. Nothing is loaded unless you accept, and the site works the same either way. ' +
+                    '<p>We use Google Analytics to count page views and see which guides are read. If you accept, it sets cookies so a returning visit is recognised. If you reject, it sets no cookies and sends Google only anonymous, cookie-free counts. The site works the same either way. ' +
                     '<a href="/privacy.html#cookies">Privacy policy</a></p>' +
                     '<p class="consent-banner__status" hidden></p>' +
                 '</div>' +

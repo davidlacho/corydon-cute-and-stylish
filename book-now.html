@@ -113,20 +113,21 @@
         }
     </style>
     <script>
-        /* Analytics only with consent (see site.js): the visitor must have
-           pressed Accept on the site's banner, and no Global Privacy Control
-           signal. Otherwise gtag.js is never requested. */
-        window.swAnalyticsAllowed = (function () {
+        /* Consent Mode v2 "advanced", the same rules as site.js: GA loads
+           for everyone; analytics cookies only after the visitor pressed
+           Accept on the site's banner, otherwise a cookieless ping. A Global
+           Privacy Control signal skips GA entirely. */
+        window.swGaOn = navigator.globalPrivacyControl !== true;
+        window.swAnalyticsAllowed = window.swGaOn && (function () {
             try {
                 var saved = JSON.parse(localStorage.getItem('sw-consent'));
-                return !!saved && saved.v === 1 && saved.choice === 'granted' &&
-                    navigator.globalPrivacyControl !== true;
+                return !!saved && saved.v === 1 && saved.choice === 'granted';
             } catch (e) { return false; }
         })();
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
-        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: window.swAnalyticsAllowed ? 'granted' : 'denied' });
-        if (window.swAnalyticsAllowed) {
+        if (window.swGaOn) {
+            gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: window.swAnalyticsAllowed ? 'granted' : 'denied' });
             gtag('js', new Date());
             gtag('config', 'G-70X1LQFQ5R', { transport_type: 'beacon' });
             var ga = document.createElement('script');
@@ -160,7 +161,7 @@
             // Fallback in case ad blockers or network issues prevent callback execution.
             setTimeout(redirectToAirbnb, 900);
 
-            if (window.swAnalyticsAllowed) {
+            if (window.swGaOn) {
                 gtag('event', 'book_now_redirect', {
                     event_category: 'engagement',
                     event_label: source || 'direct',

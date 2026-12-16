@@ -41,7 +41,7 @@
     <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 
     <link rel="stylesheet" href="/blog-styles.min.css?v=4e8feb74">
-    <script src="/site.js?v=71835037" defer></script>
+    <script src="/site.js?v=706bfcff" defer></script>
 
     <!-- Google Analytics 4 (GA4) -->
 
@@ -99,10 +99,14 @@
                 <p>We do not ask for your name, email address, phone number, mailing address, or payment details anywhere on this site. Booking and payment happen entirely on Airbnb, under Airbnb's own terms and privacy policy, not ours.</p>
 
                 <h2>Analytics</h2>
-                <p>The site can use Google Analytics 4 (measurement ID G-70X1LQFQ5R) to understand which pages people read and roughly where visitors come from. It runs only if you agree to it. On your first visit a banner asks whether to allow analytics cookies, with Accept and Reject buttons of equal weight. Until you press Accept, the Google Analytics script is not downloaded, no request goes to Google Analytics, and no analytics cookie is set. If you reject, or ignore the banner, nothing about the site changes.</p>
-                <p>If you accept, Google Analytics sets cookies in your browser and receives your IP address, which Google truncates before storing. We use it in aggregate only: we look at page counts and traffic sources, never at individual visitors, and we do not attempt to identify anyone from it. Advertising features (Google Signals, ad personalisation, ad storage) stay switched off in every case.</p>
-                <p>If your browser sends a <a href="https://globalprivacycontrol.org/" target="_blank" rel="noopener noreferrer">Global Privacy Control</a> signal, we treat it as a refusal: the banner is not shown and analytics never loads, even if you accepted earlier.</p>
-                <p>You can change your choice at any time with the <strong>Cookie settings</strong> button in the footer of every page. When you withdraw consent, the site deletes its Google Analytics cookies and reloads the page without the analytics script.</p>
+                <p>The site uses Google Analytics 4 (measurement ID G-70X1LQFQ5R) to understand which pages people read and roughly where visitors come from. It runs in Google's Consent Mode, and what it does depends on your answer to the banner shown on your first visit, which has Accept and Reject buttons of equal weight.</p>
+                <ul>
+                    <li><strong>Until you accept</strong> (if you reject, or have not answered), Google Analytics sets no cookies and stores nothing in your browser. It sends Google a cookie-free ping for each page view, with no identifier that links one page view to another. Your browser's request still reveals your IP address to Google, as any request to a website does. Google uses these pings to estimate overall traffic.</li>
+                    <li><strong>If you accept</strong>, Google Analytics also sets the cookies listed below, so that a return visit can be counted as the same visitor.</li>
+                </ul>
+                <p>Google truncates IP addresses before storing them. We use the reports in aggregate only: we look at page counts and traffic sources, never at individual visitors, and we do not attempt to identify anyone. Advertising features (Google Signals, ad personalisation, ad storage) stay switched off in every case.</p>
+                <p>If your browser sends a <a href="https://globalprivacycontrol.org/" target="_blank" rel="noopener noreferrer">Global Privacy Control</a> signal, we treat it as a full opt-out: Google Analytics is not loaded at all, not even the cookie-free pings, and the banner is not shown.</p>
+                <p>You can change your choice at any time with the <strong>Cookie settings</strong> button in the footer of every page. When you withdraw consent, the site deletes its Google Analytics cookies and returns to cookie-free pings.</p>
 
                 <h2>Other services that load with our pages</h2>
                 <p>A handful of third parties serve files or embedded content on this site. When your browser requests those files, it necessarily reveals your IP address and browser details to the provider, in the same way as visiting any website. Each one has its own privacy policy:</p>
