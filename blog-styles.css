@@ -1227,6 +1227,134 @@ footer[role="contentinfo"] {
     transition: transform 160ms var(--ease-out);
 }
 
+/* ---------- Consent banner (built by site.js) ----------
+   Non-modal, fixed to the bottom. Accept and Reject share one style so
+   neither is nudged. While it is open the mobile "Book on Airbnb" bar is
+   hidden so the two never stack. */
+
+.consent-banner {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 950;
+    background: var(--walnut);
+    color: var(--walnut-ink);
+    border-top: 1px solid var(--rule-strong);
+    padding: 1.1rem var(--gutter) calc(1.1rem + env(safe-area-inset-bottom, 0px));
+}
+
+.consent-banner[hidden] {
+    display: none;
+}
+
+.consent-banner__inner {
+    max-width: var(--wide);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem 2rem;
+}
+
+.consent-banner__text {
+    flex: 1 1 auto;
+}
+
+.consent-banner__title {
+    margin: 0 0 0.3rem;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--walnut-ink);
+}
+
+.consent-banner p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+}
+
+.consent-banner__text a {
+    color: var(--walnut-ink);
+    text-decoration: underline;
+}
+
+.consent-banner__text a:focus-visible,
+.consent-banner .btn:focus-visible {
+    outline: 2px solid var(--mustard);
+    outline-offset: 3px;
+}
+
+.consent-banner__status {
+    margin-top: 0.4rem !important;
+    color: var(--walnut-muted);
+}
+
+.consent-banner__actions {
+    flex: 0 0 auto;
+    display: flex;
+    gap: 0.75rem;
+}
+
+.consent-banner__actions .btn {
+    min-width: 7.5rem;
+}
+
+.consent-banner__actions .btn[hidden] {
+    display: none;
+}
+
+.consent-pending .floating-book-button {
+    display: none !important;
+}
+
+.footer-link-button {
+    display: inline-block;
+    min-height: 0;
+    padding: 0.3rem 0;
+    font: inherit;
+    font-size: 0.93rem;
+    color: var(--walnut-ink);
+    background: none;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    cursor: pointer;
+    transition: border-color 150ms ease;
+}
+
+.no-js .footer-link-button {
+    display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .footer-link-button:hover {
+        border-bottom-color: var(--walnut-ink);
+    }
+}
+
+.site-footer button:focus-visible {
+    outline: var(--focus-outline);
+    outline-color: var(--mustard);
+    outline-offset: var(--focus-outline-offset);
+}
+
+@media (max-width: 720px) {
+    .consent-banner__inner {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .consent-banner__actions .btn {
+        flex: 1 1 0;
+    }
+}
+
+@media print {
+    .consent-banner {
+        display: none !important;
+    }
+}
+
 /* ---------- Reading progress (article pages; CSS only) ---------- */
 
 @supports (animation-timeline: scroll()) {

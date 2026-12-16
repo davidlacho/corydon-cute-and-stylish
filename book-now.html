@@ -112,12 +112,28 @@
             }
         }
     </style>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-70X1LQFQ5R"></script>
     <script>
+        /* Analytics only with consent (see site.js): the visitor must have
+           pressed Accept on the site's banner, and no Global Privacy Control
+           signal. Otherwise gtag.js is never requested. */
+        window.swAnalyticsAllowed = (function () {
+            try {
+                var saved = JSON.parse(localStorage.getItem('sw-consent'));
+                return !!saved && saved.v === 1 && saved.choice === 'granted' &&
+                    navigator.globalPrivacyControl !== true;
+            } catch (e) { return false; }
+        })();
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-70X1LQFQ5R', { transport_type: 'beacon' });
+        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: window.swAnalyticsAllowed ? 'granted' : 'denied' });
+        if (window.swAnalyticsAllowed) {
+            gtag('js', new Date());
+            gtag('config', 'G-70X1LQFQ5R', { transport_type: 'beacon' });
+            var ga = document.createElement('script');
+            ga.async = true;
+            ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-70X1LQFQ5R';
+            document.head.appendChild(ga);
+        }
     </script>
     <script>
         (function () {
@@ -144,11 +160,15 @@
             // Fallback in case ad blockers or network issues prevent callback execution.
             setTimeout(redirectToAirbnb, 900);
 
-            gtag('event', 'book_now_redirect', {
-                event_category: 'engagement',
-                event_label: source || 'direct',
-                event_callback: redirectToAirbnb
-            });
+            if (window.swAnalyticsAllowed) {
+                gtag('event', 'book_now_redirect', {
+                    event_category: 'engagement',
+                    event_label: source || 'direct',
+                    event_callback: redirectToAirbnb
+                });
+            } else {
+                redirectToAirbnb();
+            }
 
             window.addEventListener('DOMContentLoaded', () => {
                 const continueLink = document.getElementById('continue-link');
