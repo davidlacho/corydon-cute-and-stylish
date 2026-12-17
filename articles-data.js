@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-banff-mountain-film-festival-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-17",
+    "title": "Banff Mountain Film Festival Winnipeg 2027: Feb 6",
+    "image": "images/banff-mountain-film-festival-climbers.jpg",
+    "imageAlt": "Climbers silhouetted along a snow ridge against a low sun, with a layer of cloud below them",
+    "description": "The Banff Centre Mountain Film Festival World Tour plays Centennial Concert Hall, 555 Main St, on Saturday February 6, 2027. Trade show 6 p.m., films at 7 p.m.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>December 17, 2026</span>"
+  },
+  {
     "url": "/blog-simon-garfunkel-story-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-16",

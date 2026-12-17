@@ -16,6 +16,62 @@ Newest first.
 
 ---
 
+## blog-banff-mountain-film-festival-winnipeg.html, published 2026-12-17
+
+- **Date, times, tickets and venue rules:** the Centennial Concert Hall's own
+  box-office listing for this date, `centennialconcerthall.com/Online/article/BCMFF2027`,
+  read 2026-12-17. Verbatim: "live in Winnipeg at Centennial Concert Hall on
+  February 6, 2027. Tickets go on sale November 27, 2026 at 11 a.m."; "Film
+  Ratings: G, PG, and PG-14 (Some PG-rated films may contain coarse language and
+  may not be suitable for young children.)"; "No photography, video cameras or
+  recording devices of any kind"; "Patrons of all ages require a ticket for
+  entry"; Event Date "February 6, 2027 - 6 P.M. - Trade Show (Lobby) - 7 P.M. -
+  Show"; Ticket Sales "Online: CentennialConcertHall.com, In Person: Box Office,
+  By Phone: 204-949-3999"; "Presented by Alpine Club of Canada: Manitoba Section".
+  The same listing carries the tour's own figures: "over 400 entries submitted to
+  the Festival competition each year", "stops planned in over 600 communities and
+  more than 40 countries".
+- **Corrects the queue entry.** The Events-queue entry for this post, written on
+  2026-12-16, recorded the ratings note as "14A or PG-13". The hall's own 2027
+  listing says G, PG and PG-14. The post follows the listing.
+- **Presenter and the volunteer character of the night:** `accmanitoba.ca/bmff`,
+  the Alpine Club of Canada Manitoba Section's own page, read 2026-12-17:
+  "The Banff Centre Mountain Film Festival is back at the Centennial Concert Hall
+  on Saturday, February 6, 2027!"; "Tickets go on sale Friday, November 27, 2026,
+  at 10:00 am."; "The largest mountain culture film festival in the world happens
+  for one night in Winnipeg. Several months of planning go into this, and numerous
+  volunteers are needed to help ensure the night goes smoothly."; "Tradeshow/Doors:
+  6:00 pm / Show starts: 7:00 pm".
+- **On-sale time deliberately omitted from the page.** The two sources disagree
+  (10:00 a.m. on accmanitoba.ca, 11 a.m. on the hall's listing). The post states
+  only the on-sale date, which has passed, so the hour no longer affects a reader.
+- **No price anywhere on the page.** Neither the hall's listing nor Banff Centre
+  publishes a face-value price; the listing carries a booking link only. A resale
+  page quoted $45 before fees and was not used. The hall's own warning against
+  resale sites is carried over from the Simon and Garfunkel page.
+- **Programme questions go to the local host:** `banffcentre.ca/banffmountainfestival/tour/ca`,
+  read 2026-12-17, which gives only the World Tour Program Coordinator's address
+  and says questions about a local screening, tickets and film programs included,
+  go to the local host organiser. It lists no Winnipeg date itself.
+- **Daylight:** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-02-06, read
+  from the UTC fields and converted to CST per the daylight-saving correction
+  recorded in this file: sunrise 7:53 a.m., sunset 5:31 p.m., civil twilight
+  ending 6:05 p.m., day length 9 hours 37 minutes.
+- **Same-day conflict:** `blog-ram-motorsports-spectacular-winnipeg.html` and the
+  arena's own events calendar, read 2026-12-17, for the February 6 and 7 shows at
+  2 p.m. at Canada Life Centre, 300 Portage Avenue.
+- **Not repeated on the page.** The box-office collection rules, the closed Rupert
+  Avenue entrance, the Lily Avenue parkade and its clearance, and the lot rates
+  are linked to `blog-simon-garfunkel-story-winnipeg.html` rather than restated,
+  as the queue entry asked.
+- **Distance:** the 10-minute, 4.3 km drive from the house to the Concert Hall is
+  the verified table in `AGENT-INSTRUCTIONS.md`, not a fresh check.
+- **Hero image.** See the changelog for 2026-12-17: no image host was reachable
+  from the routine's environment, so the post was published with a locally stored
+  public-domain photograph; the file and its provenance are recorded there.
+
+---
+
 ## blog-simon-garfunkel-story-winnipeg.html, published 2026-12-16
 
 Date, start time and the two in-room rules come from the Centennial Concert

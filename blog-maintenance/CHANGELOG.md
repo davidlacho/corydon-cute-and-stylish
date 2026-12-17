@@ -7,6 +7,126 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-17
+
+**Part 1, businesses verified (6, the stalest batch: the three remaining
+2026-11-15 entries and the three oldest 2026-11-16 ones).** All six open, all
+stamped 2026-12-17. One correction made to a page.
+
+- **Deer + Almond: open.** deerandalmond.com, the restaurant's own site, gives
+  85 Princess St and "tuesday - saturday 5:00pm - late", with no closure or
+  relocation notice. The link on `blog-restaurants.html` answers 200. **Ledger
+  correction:** the entry listed `blog-winnipeg-new-music-festival.html` among
+  its pages, but that post does not mention the restaurant anywhere (zero hits
+  for "almond"), so the filename was removed. The page claim itself carries no
+  hours or prices and needed no change.
+- **Chop Steakhouse & Bar: open.** chop.ca's own Winnipeg Airport page lists
+  1750 Sargent Ave with Sunday 3 p.m. to 11 p.m., Monday to Friday 11 a.m. to
+  midnight and Saturday 3 p.m. to midnight. `blog-winnipeg-steakhouses-bbq.html`
+  names it only as a dependable chain option with no hours, so nothing changed.
+- **Carnaval Brazilian BBQ: open.** No official site resolves (both
+  carnavalbbq.ca and carnavalbrazilianbbq.ca fail DNS at the proxy, which looks
+  like the host rather than the allowlist), so the check rests on current
+  listings: Yelp's page for 270 Waterfront Drive was updated October 2026, a
+  DoorDash review is dated 31 October 2026 and a Tripadvisor review 13 August
+  2026. No closure reporting found. Ledger address sharpened to "270 Waterfront
+  Dr, Winnipeg". The steakhouse guide describes only the rodizio format, which
+  still holds.
+- **Feast Café Bistro: open.** feastcafebistro.com does not load from this
+  environment, but Tripadvisor carries reviews into October 2026, including a
+  September 2026 one about roadwork at the entrance, and Indigenous Tourism
+  Manitoba still lists 587 Ellice Avenue. The three pages that name it
+  (`blog-best-places-nearby-winnipeg.html`, `blog-indigenous-winnipeg.html`,
+  `blog-winnipeg-west-end-guide.html`) carry an address and description but no
+  hours, so none needed changing.
+- **Foodfare: open.** Directory listings give 247 Lilac St with 9 a.m. to 9 p.m.
+  weekdays, and the 2026 Winnipeg grocery closure stories are other chains. The
+  page states only the address. **Worth knowing for a later run:** the ledger
+  holds both "Foodfare" (this entry, 247 Lilac St) and "Food Fare" (added
+  2026-12-15 from the grocery guide, no address). They are the same chain and
+  should probably be merged; left alone this run rather than changed without
+  the owner.
+- **French Way Café: open, and a page was wrong.** frenchwaycafe.com's own
+  locations page lists one location, 238 Lilac St, Winnipeg, MB **R3M 2T3**,
+  café hours Tuesday to Saturday 7 a.m. to 5 p.m. and Sunday 9 a.m. to 4 p.m.,
+  closed Mondays. A RestaurantGuru listing flags it "may be permanently closed";
+  that page's own metadata is about 979 days old and the business's own site
+  contradicts it, so the flag is stale and the status stays open.
+  `blog-best-places-nearby-winnipeg.html` gave its Google Maps link the postal
+  code **R3M 2S2**, which belongs to the odd-numbered side of the street (Café
+  Carlo at 243 and Foodfare at 247 both use it); corrected to R3M 2T3 from the
+  café's own site. That post's `article:modified_time`, `dateModified` and
+  sitemap `<lastmod>` were bumped to today.
+
+**Part 1, backfill sweep.** `blog-winnipeg-indian-south-asian-food.html` swept.
+Four businesses added at `last_verified: 2026-01-01` because none was checked
+this run: East India Company Pub & Eatery (349 York Ave), India Palace (770
+Ellice Ave), Copper Chimney (no address; the post names three locations by
+street only) and Zaika The Indian Cuisine (1650 Regent Ave W). This filename was
+appended to the existing Taste of Sri Lanka entry. India Gardens, Mehra's
+Delicatessen and Bombay Restaurant were left out: the post names them only as
+historical predecessors, not as places to visit. The ledger is now 312
+businesses.
+
+**Part 2, new post: `blog-banff-mountain-film-festival-winnipeg.html`**, "Banff
+Mountain Film Festival Winnipeg 2027: Feb 6". First entry of the Events queue,
+taken as written; no rollover was due and the Refresh queue is empty, so the
+every-third-run refresh rule was skipped. Written as **question and answer**,
+the form the rotation left open after a one-day plan, host's notes and an
+explainer.
+
+Both organisers' own pages loaded today. The hall's box-office listing at
+`centennialconcerthall.com/Online/article/BCMFF2027` gives February 6, 2027,
+a 6 p.m. lobby trade show, a 7 p.m. show, an on-sale date of November 27, 2026,
+sales online, in person and on 204-949-3999, and the rules the post states: no
+photography or recording devices of any kind, and patrons of all ages require a
+ticket. **It also corrects the queue entry**, which recorded the content ratings
+as "14A or PG-13"; the hall's 2027 listing says **G, PG and PG-14**, with the
+note that some PG films may contain coarse language and may not be suitable for
+young children. That is what the post says. accmanitoba.ca/bmff confirms the
+date and both times and names the Alpine Club of Canada's Manitoba Section as
+presenter, and is the source for the night being volunteer-run. The two pages
+disagree on the on-sale hour (10 a.m. on the club's page, 11 a.m. on the hall's),
+so **the post states only the on-sale date**, which has passed. **No price is
+quoted anywhere**, because neither the hall nor Banff Centre publishes one; a
+resale page quoting $45 before fees was not used. Parking, the closed Rupert
+Avenue entrance and the box-office collection rules are linked to
+`blog-simon-garfunkel-story-winnipeg.html` rather than repeated, as the queue
+entry asked. Full provenance in `post-sources.md`.
+
+**Hero image, and an owner action.** No image host could be searched from this
+environment today: unsplash.com serves a proof-of-work interstitial, pexels.com
+a Cloudflare challenge, and both the MediaWiki and api.wikimedia.org endpoints
+answered "too many requests" from this shared address, as did
+upload.wikimedia.org. images.unsplash.com itself answers 200 for a URL already
+known, so the block is on *finding* a photo, not on fetching one. The post was
+given a public-domain National Park Service photograph of climbers silhouetted
+on a snow ridge above cloud, fetched from `thumb.wikimedia.org` (which was not
+rate-limited), cropped to 1200 by 800 and stored in the repository as
+`images/banff-mountain-film-festival-climbers.jpg`. It is public domain as a
+work of the United States Government, so it needs no credit line. **If image
+searching keeps failing, the environment's allowlist is worth a look**, since
+the playbook's fallback of taking the next Events-queue entry does not help
+here: the next four entries are all Centennial Concert Hall shows with no
+fitting local photo either.
+
+**Part 2b, events calendar.** One entry added: Banff Centre Mountain Film
+Festival World Tour, February 6, 2027, 7 p.m., Centennial Concert Hall,
+confirmed. The calendar now holds 127 entries, 110 upcoming. Seventeen stale
+entries remain and all were left in place; the oldest, the November 28
+Candlelight programme, is 19 days past, so none has reached the 30-day removal
+line. Of the four typical entries starting within 60 days, Arctic Glacier Winter
+Park opens in two days on the calendar's reading and was the one worth checking,
+but theforks.com is behind its bot-check interstitial again, so it stays typical;
+the snow maze was rechecked yesterday and still says only "mid January 2027",
+and the river trail and warming huts depend on the same unreadable site. Two
+events added to the Events queue from Canada Life Centre's own calendar, read
+today: Guns N' Hoses on February 12, 2027 at 6:30 p.m. and Phoebe Bridgers on
+February 23, 2027 at 7:30 p.m. The same calendar lists Air Supply on February 28,
+2027, noted in the Phoebe Bridgers entry as the next candidate.
+
+---
+
 ## 2026-12-16
 
 **Part 1, businesses verified (6, the stalest batch: the five grocery chains

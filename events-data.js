@@ -689,6 +689,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Banff Centre Mountain Film Festival World Tour",
+      "url": "/blog-banff-mountain-film-festival-winnipeg.html",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "time": "7 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
       "title": "The Simon and Garfunkel Story",
       "url": "/blog-simon-garfunkel-story-winnipeg.html",
       "start": "2027-02-09",
