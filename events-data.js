@@ -680,21 +680,21 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Ram Motorsports Spectacular",
-      "url": "/blog-ram-motorsports-spectacular-winnipeg.html",
-      "start": "2027-02-07",
-      "end": "2027-02-07",
-      "time": "2 p.m.",
-      "venue": "Canada Life Centre, 300 Portage Ave",
-      "status": "confirmed"
-    },
-    {
       "title": "Banff Centre Mountain Film Festival World Tour",
       "url": "/blog-banff-mountain-film-festival-winnipeg.html",
       "start": "2027-02-06",
       "end": "2027-02-06",
       "time": "7 p.m.",
       "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
+      "title": "Ram Motorsports Spectacular",
+      "url": "/blog-ram-motorsports-spectacular-winnipeg.html",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "time": "2 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
       "status": "confirmed"
     },
     {
@@ -823,10 +823,10 @@ const EVENTS_DATA = [
     {
       "title": "Winnipeg Comedy Festival",
       "url": "/blog-winnipeg-comedy-festival.html",
-      "start": "2027-04-19",
-      "end": "2027-04-25",
+      "start": "2027-04-26",
+      "end": "2027-05-02",
       "venue": "Gas Station Arts Centre and Burton Cummings Theatre",
-      "status": "typical"
+      "status": "confirmed"
     },
     {
       "title": "Winnipeg Goldeyes home opener vs Sioux City",
@@ -838,12 +838,12 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Pride Winnipeg festival (40th year)",
+      "title": "Pride Winnipeg season (40th year)",
       "url": "/blog-winnipeg-pride.html",
-      "start": "2027-05-25",
+      "start": "2027-05-28",
       "end": "2027-06-06",
       "venue": "Downtown and The Forks",
-      "status": "typical"
+      "status": "confirmed"
     },
     {
       "title": "Table for 1200",
@@ -851,7 +851,7 @@ const EVENTS_DATA = [
       "start": "2027-05-29",
       "end": "2027-05-29",
       "venue": "Secret location, announced at noon",
-      "status": "typical"
+      "status": "confirmed"
     },
     {
       "title": "Doors Open Winnipeg",
@@ -859,6 +859,14 @@ const EVENTS_DATA = [
       "start": "2027-05-29",
       "end": "2027-05-30",
       "venue": "Buildings across the city",
+      "status": "confirmed"
+    },
+    {
+      "title": "Pride Winnipeg Festival at The Forks",
+      "url": "/blog-winnipeg-pride.html",
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "venue": "The Forks",
       "status": "confirmed"
     },
     {
@@ -1074,9 +1082,8 @@ const EVENTS_DATA = [
       "url": "/blog-santa-claus-parade-winnipeg.html",
       "start": "2027-11-13",
       "end": "2027-11-13",
-      "time": "5 p.m.",
       "venue": "Portage Avenue, downtown",
-      "status": "typical"
+      "status": "confirmed"
     },
     {
       "title": "Third + Bird Christmas Market",

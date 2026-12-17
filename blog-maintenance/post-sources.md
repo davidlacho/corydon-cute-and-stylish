@@ -5345,3 +5345,34 @@ Published 2026-12-14, owner request, off-cycle.
   unused, HTTP 200, viewed before use. It replaced photo-1703231528251-0be08c16b6a7
   (archival curling in Central Park). photo-1770505071943-040ceb4f34f3 was
   rejected for Olympic branding.
+
+## 2026-12-17 — typical calendar entries checked against organisers
+
+All 27 `typical` entries in `events-data.js` checked against organiser sites.
+Four now have published dates and were switched to `confirmed`, with their posts
+refreshed:
+
+- **Pride Winnipeg 2027** (blog-winnipeg-pride.html): pridewinnipeg.com,
+  "Winnipeg Pride Dates: May 28 - June 6, 2027" and "Festival Dates: June 4-6,
+  2027"; pridewinnipeg.com/pride-season, "The 2027 Pride Winnipeg Festival will
+  be held from June 4 to June 6, 2027." 40th anniversary confirmed by the site's
+  press release on the president stepping down after 2027. Rally and parade times
+  not yet published. Calendar was May 25 to June 6 (typical); now May 28 to
+  June 6, plus a June 4 to 6 festival entry.
+- **Winnipeg Comedy Festival 2027** (blog-winnipeg-comedy-festival.html):
+  winnipegcomedyfestival.com, "Join us April 26 - May 2, 2027". Calendar was
+  April 19 to 25 (typical).
+- **Table for 1200, 2027** (blog-table-for-1200-winnipeg.html):
+  storefrontmb.ca/table-for-1200, "Storefront's Table for 1200 is on Saturday,
+  May 29, 2027." Date unchanged.
+- **Manitoba Hydro Santa Parade 2027** (blog-santa-claus-parade-winnipeg.html):
+  mbhydrosantaparade.com, "Join us on November 13, 2027!" Date unchanged; the
+  5 p.m. time was dropped from the calendar entry until the 2027 time is posted.
+
+Still unannounced on the organiser's site (left `typical`): Arctic Glacier Winter
+Park, Nestaweya River Trail, Warming Huts (The Forks says the new huts "arrive at
+the end of January"), snow maze ("Opens: mid January 2027"), Kidsfest, Red River
+Ex, Jazz Festival, Icelandic Festival, StrEAT Feast, Tacos and Tequila, Winnipeg
+Beer Festival (2027 location also unannounced), The Weekender, Reel Pride,
+Culture Days, Manito Ahbee, Scattered Seeds (both weekends), Crafted (wag.ca
+returned 403), Third + Bird, Rise Above, Winnipeg Christmas Market.

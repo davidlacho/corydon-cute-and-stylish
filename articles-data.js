@@ -599,7 +599,7 @@ const ARTICLES_DATA = [
     "title": "Winnipeg Comedy Festival: Galas at the Burton Cummings Theatre",
     "image": "https://images.unsplash.com/photo-1730875647697-eace28e2a77e?q=80&w=1200&auto=format&fit=crop",
     "imageAlt": "A comedian holding a microphone under stage lighting",
-    "description": "The Winnipeg Comedy Festival usually runs in late April, with CBC-taped galas at the Burton Cummings Theatre. What a festival week looks like and where it happens.",
+    "description": "The 2027 Winnipeg Comedy Festival runs April 26 to May 2, with CBC-taped galas at the Burton Cummings Theatre. What the week looks like and where it happens.",
     "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>October 12, 2026</span>"
   },
   {
@@ -1609,7 +1609,7 @@ const ARTICLES_DATA = [
     "title": "Pride Winnipeg 2027: Dates, Parade Route and the 40th Year",
     "image": "https://plus.unsplash.com/premium_photo-1670588493386-84435548e2ca?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "imageAlt": "A rainbow pride flag held up outdoors at a parade",
-    "description": "Pride Winnipeg's 2027 festival is its fortieth. What is known about the dates, the rally and parade route downtown, tickets, transit and where to stay.",
+    "description": "Pride Winnipeg's 40th season runs May 28 to June 6, 2027, with the festival at The Forks June 4 to 6. Parade route, tickets, transit and where to stay.",
     "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>Updated October 15, 2026</span>"
   },
   {
