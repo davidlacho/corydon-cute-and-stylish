@@ -486,13 +486,13 @@
       "last_verified": "2026-12-17"
     },
     {
-      "name": "Fusian Sushi (The Forks Market)",
+      "name": "Fusian Experience (The Forks Market; listed elsewhere as Fusian Sushi)",
       "address": "1 Forks Market Rd",
       "pages": [
         "blog-winnipeg-vegan-restaurants.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-12-18"
     },
     {
       "name": "Gondola Pizza",
@@ -1243,12 +1243,12 @@
     },
     {
       "name": "Danny's Whole Hog BBQ & Smokehouse",
-      "address": "12045 MB-67, Stony Mountain (pickup and catering only)",
+      "address": "12045 PTH 67, Stony Mountain (pickup, catering and retail only; no dine-in)",
       "pages": [
         "blog-winnipeg-steakhouses-bbq.html"
       ],
       "status": "moved",
-      "last_verified": "2026-11-16"
+      "last_verified": "2026-12-18"
     },
     {
       "name": "Smokin' Hawg BBQ",
@@ -2917,7 +2917,7 @@
         "blog-winnipeg-indian-south-asian-food.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-18"
     },
     {
       "name": "India Palace",
@@ -2926,22 +2926,50 @@
         "blog-winnipeg-indian-south-asian-food.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-18"
     },
     {
       "name": "Copper Chimney",
-      "address": "",
+      "address": "305 Madison St, 1910 Pembina Hwy and 1615 Regent Ave W, Winnipeg",
       "pages": [
         "blog-winnipeg-indian-south-asian-food.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-18"
     },
     {
       "name": "Zaika The Indian Cuisine",
       "address": "1650 Regent Ave W",
       "pages": [
         "blog-winnipeg-indian-south-asian-food.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-18"
+    },
+    {
+      "name": "True North Square",
+      "address": "242 Hargrave St",
+      "pages": [
+        "blog-winnipeg-jets.html",
+        "blog-guns-n-hoses-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Cityplace",
+      "address": "333 St Mary Ave",
+      "pages": [
+        "blog-winnipeg-jets.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Winnipeg Square",
+      "address": "360 Main St",
+      "pages": [
+        "blog-winnipeg-jets.html"
       ],
       "status": "open",
       "last_verified": "2026-01-01"

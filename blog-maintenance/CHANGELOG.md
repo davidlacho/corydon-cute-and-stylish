@@ -7,6 +7,123 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-18
+
+**Part 1, businesses verified (6, the stalest batch: the four remaining
+`2026-01-01` backfill entries from the Indian and South Asian food guide, plus
+the two oldest 2026-11-16 ones).** All six trading, all stamped 2026-12-18. One
+page corrected.
+
+- **East India Company Pub & Eatery: open.** No official site resolves, so the
+  check rests on current listings: an active Uber Eats storefront, an AAA
+  TripCanvas entry giving 349 York Ave and (204) 947-3097, and a menu directory
+  carrying lunch and dinner service. No closure flag anywhere.
+  `blog-winnipeg-indian-south-asian-food.html` carries only the restaurant's
+  history and address, no hours or prices, so nothing needed changing.
+- **India Palace: open.** Active ordering pages on order.online and DoorDash for
+  770 Ellice Ave, both showing a 10:00 a.m. to 9:35 p.m. ordering window. Those
+  are ordering hours rather than dine-in hours and are not quoted on the page,
+  which says only "open daily for lunch through late evening".
+- **Copper Chimney: open, and the official domain has changed.**
+  **copperchimney.ca now 301-redirects to an unrelated offshore casino site**;
+  the restaurant's own site is **copperchimney.co**, whose locations page lists
+  all three Winnipeg branches with hours: 305 Madison Street, 1910 Pembina
+  Highway and 1615 Regent Avenue West, one phone number across the three,
+  (204) 691-5777. **Page correction:** the Indian and South Asian food guide
+  named the three streets without numbers, and said Zaika was "a few doors down
+  that same Transcona strip". The three street addresses were added (the
+  Search Console note about giving every business a street address applies), and
+  the Zaika sentence now reads "almost across the road from the Transcona
+  branch", since 1615 and 1650 Regent Avenue West are on opposite sides. Ledger
+  address filled in from blank. No hours were added to the page.
+- **Zaika The Indian Cuisine: open.** Restaurant Guru's page for 1650 Regent Ave
+  W was updated August 2026 and carries 282 reviews; an Uber Eats storefront
+  gives the same address. The page names no hours or prices for it.
+- **Fusian: open, and listed under a different name by its landlord.** The Forks'
+  own vendor directory lists it as **Fusian Experience** at The Forks Market
+  (theforks.com/eat-and-drink/dine/fusian-experience), Sun to Thu 11:30 a.m. to
+  8 p.m., Fri and Sat 11:30 a.m. to 9 p.m., described as a kiosk version of
+  Fusian Experience on Main St. Ledger name updated to carry both names.
+  `blog-winnipeg-vegan-restaurants.html` calls it Fusian Sushi, which most
+  listings still do, and was left as it stands: this is a second trading name,
+  not a closure, move or rename away from the site's wording.
+- **Danny's Whole Hog BBQ & Smokehouse: open, status stays "moved".**
+  dannyswholehog.com now redirects to dannyswholehog.ca, which sells pick-up
+  meals, full and drop-off catering, whole-hog pickup and a retail line, with no
+  dine-in anywhere on it. Its contact page gives 12045 PTH 67, Highway 67 2.5
+  miles east of Highway 7, mailing address Box 288, Stony Mountain, and winter
+  office and shop hours of Monday to Friday 8:00 a.m. to 4:30 p.m. and Saturday
+  10:00 a.m. to 3:00 p.m. Ledger address sharpened to say pickup, catering and
+  retail only. `blog-winnipeg-steakhouses-bbq.html` already reflects the move.
+
+**Ledger backfill sweep.** `blog-winnipeg-jets.html`, now moved to "Swept". It
+names no restaurant, cafe, bar or shop: the arena, Princess Auto Stadium, three
+downtown parking properties and Ticketmaster. **True North Square, Cityplace and
+Winnipeg Square were added** as unverified `2026-01-01` entries, since all three
+are commercial properties the site sends readers to. Canada Life Centre and
+Princess Auto Stadium were left out, following the precedent of every earlier
+sweep, which has treated arenas and stadiums as institutions. Ledger now holds
+315 businesses.
+
+**Part 2, new post.** `blog-guns-n-hoses-winnipeg.html`, "Guns N' Hoses Winnipeg
+2027: February 12 Face-Off", the first entry of the Events queue, taken as
+written. No rollover was due and the Refresh queue is empty, so the
+every-third-run refresh rule was skipped. Form is **comparison**, the last three
+posts having been host's notes, explainer and question and answer. The post sets
+the charity game against the two other things on that Friday evening, Festival du
+Voyageur's opening night and the first Barbie In Concert night, and names
+repeatability as the axis that decides it: ten days, two nights, one night.
+
+The queue entry asked two things of whoever wrote it, and both are answered.
+Who runs it: the two services themselves through the arena, with no third-party
+organiser named on the arena's listing, the 2026 listing or the Special Olympics
+Manitoba page. Where the proceeds go: **the 2027 listing names no charity and no
+sponsor**, so the post says only that each service plays for a charity of its own
+and that the money has in recent years been split 60/40, and the "Before you go"
+box sends the reader to canadalifecentre.ca. The 2026 beneficiaries and sponsors
+are recorded in `post-sources.md` but are not on the page. **No ticket price is
+quoted anywhere**, because the arena publishes none. The Festival du Voyageur
+conflict the entry flagged is the spine of the post.
+
+Facts from the arena's own 2027 listing, published 2026-12-08 and read today:
+Friday February 12, 2027, 6:30 p.m., Canada Life Centre, police against fire
+paramedics, family-friendly, tickets on sale Friday December 11 at 10 a.m.
+through Ticketmaster. Barbie The Movie: In Concert was re-confirmed on the WSO's
+own event page today for February 12 and 13 at 7:30 p.m. Festival du Voyageur
+facts are carried over from our own page; arena entry rules and the True North
+Square parkade are linked to `blog-winnipeg-jets.html` rather than repeated.
+Sunset 5:41 p.m. and full dark about 6:15 p.m. on February 12, 2027, computed
+from the solar API's UTC fields. The 10-minute, 3.9 km drive is the verified
+table's figure. Image: Unsplash photo-1551241784-1058bb555220, a puck on the ice
+in front of an empty net, downloaded to `images/guns-n-hoses-net-and-puck.jpg`
+at 1200x800, checked unused and viewed before use. The post names no commercial
+business needing a new ledger entry.
+
+**Part 2b, events calendar.** One entry added: Guns N' Hoses Charity Hockey
+Challenge, February 12, 2027, 6:30 p.m., Canada Life Centre, confirmed. The
+calendar now holds 129 entries, 110 upcoming. Nineteen stale entries remain and
+all were left in place; the oldest, the November 28 Candlelight programme, is 20
+days past, so none has reached the 30-day removal line. Of the four typical
+entries starting within 60 days, Arctic Glacier Winter Park was the one worth
+checking and theforks.com loaded today, but its skating-trail and park conditions
+page is a live open/closed dashboard with no published season opening date, so
+the entry stays typical; cornmaze.ca still says only "mid January 2027" for the
+snow maze; warminghuts.com is behind its bot-check interstitial, so the huts stay
+typical too. Two events added to the Events queue: Dexter and the Moonrocks at
+the Burton Cummings Theatre on February 13, 2027 at 8 p.m., from the theatre's
+own calendar, and Air Supply at Canada Life Centre on February 28, 2027 at
+7:30 p.m., from the arena's own calendar, which had already been flagged inside
+the Phoebe Bridgers entry.
+
+**Pages changed.** `blog-guns-n-hoses-winnipeg.html` (new),
+`blog-winnipeg-indian-south-asian-food.html` (Copper Chimney addresses, Zaika
+sentence, `dateModified`), `blog.html`, `index.html` and `llms.txt` (guide counts
+and listings, regenerated), `events.html` (regenerated), `articles-data.js`,
+`articles_data.json`, `sitemap.xml`, `events-data.js`, the business ledger,
+`ledger-sweep.md`, `post-ideas.md` and `post-sources.md`.
+
+---
+
 ## 2026-12-17
 
 **Part 1, businesses verified (6, the stalest batch: the three remaining

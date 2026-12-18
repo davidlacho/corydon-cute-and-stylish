@@ -725,6 +725,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Guns N' Hoses Charity Hockey Challenge",
+      "url": "/blog-guns-n-hoses-winnipeg.html",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "time": "6:30 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Festival du Voyageur",
       "url": "/blog-festival-du-voyageur.html",
       "start": "2027-02-12",

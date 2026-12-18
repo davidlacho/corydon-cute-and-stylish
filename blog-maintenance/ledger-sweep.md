@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-jets.html
 - blog-winnipeg-live-music-venues.html
 - blog-winnipeg-middle-eastern-food-guide.html
 - blog-winnipeg-murals.html
@@ -69,6 +68,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-jets.html (2026-12-18; names only the arena, Princess Auto Stadium, three downtown parkades and Ticketmaster. True North Square, Cityplace and Winnipeg Square added to the ledger unverified; no restaurants, cafes or shops named)
 - blog-winnipeg-indian-south-asian-food.html (2026-12-17)
 - blog-winnipeg-guest-guide.html (2026-12-16, nothing added: the post names no business in ledger scope. It is about our own guest guide and house rules, and the only outside bodies it names are Tourism Winnipeg, the City of Winnipeg snow-route and Know Your Zone services, and Airbnb itself. No restaurant, cafe, bar, shop, bakery or vendor appears in it.)
 - blog-winnipeg-grocery-shopping-guide.html (2026-12-15, five chains added, all with last_verified 2026-01-01 because none was checked: Real Canadian Superstore, Sobeys and Food Fare with no address because the post names several locations and no street number, Safeway (River Avenue, Osborne Village) and De Luca's on Portage Avenue as the post states them. The post's other named places are streets and districts, not businesses.)

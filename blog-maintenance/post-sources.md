@@ -16,6 +16,71 @@ Newest first.
 
 ---
 
+## blog-guns-n-hoses-winnipeg.html, published 2026-12-18
+
+**The event itself.** canadalifecentre.ca/calendar-events/guns-n-hoses-2027, the
+arena's own listing, published 2026-12-08 and read 2026-12-18. It gives the date
+(February 12, 2027), the 6:30 p.m. start, the two services (Winnipeg Police
+Service and Winnipeg Fire Paramedic Service), the "family-friendly" description,
+and "Tickets go on sale Friday, December 11 at 10am", with a Ticketmaster link
+(ticketmaster.ca/event/1100657B7AA23134, which answers 401 to a fetch from here).
+**No face-value price appears anywhere on that listing, so none is quoted on the
+page.** Its embedded schema.org block gives startDate 2027-02-12T18:30 and
+endDate 2027-02-12T23:00; the end time is not stated on the page because the 2026
+listing's own block used a flat three-hour block for a 3 p.m. start, so the field
+does not look reliable.
+
+**Charities and the 60/40 split.** The 2027 listing names no charity and no
+sponsor. The split and the format come from the 2026 edition, carried on
+canadalifecentre.ca/calendar-events/guns-n-hoses-2 and on the Special Olympics
+Manitoba event page (specialolympics.mb.ca/event/guns-n-hoses-charity-hockey-challenge/,
+whose schema gives February 28, 2026, 3 p.m. to 6 p.m. at Canada Life Centre):
+presented by 92.1 CITI, Access Credit Union and Smitty's; each team plays for its
+chosen charity; funds split 60/40 between the participating organisations; 2026
+beneficiaries Special Olympics Manitoba (police), Never Alone Cancer Foundation
+(fire paramedics) and Project 11 (50/50 sales). **Only the 60/40 split and the
+"each service plays for a charity of its own" framing are on the page**, because
+the sponsors and beneficiaries are 2026 facts and the 2027 ones are not
+published. The queue entry's open question, who runs it, is answered: the two
+services themselves through the arena, with no third-party organiser named on
+any of the three pages.
+
+**2025 result.** CTV News Winnipeg's headline, "Winnipeg firefighters blaze
+police 7-4 in charity hockey game", article dated 2025-02-16 for a game played
+2025-02-15 at Canada Life Centre. A search engine's gloss of the same event had
+the winner the other way round; the published headline was taken as primary.
+
+**Barbie The Movie: In Concert.** wso.ca's own event page
+(wso.ca/whats-on/mo4-barbie-the-movie-in-concert/), re-confirmed 2026-12-18:
+Friday February 12 and Saturday February 13, 2027, both 7:30 p.m., Centennial
+Concert Hall, 555 Main St, in the Leon and Cecilia Asper Night at the Movies
+series, full film with live orchestra. A third-party listing quotes $27 to $92;
+that was not used and no price is on the page.
+
+**Festival du Voyageur.** Carried over from blog-festival-du-voyageur.html, not
+re-sourced: February 12 to 21, 2027, Whittier Park, 836 Rue St Joseph; evening
+ticket from 6 p.m., day ticket 10 a.m. to midnight; $10 park lot; free shuttle
+lots at the Universite de Saint-Boniface and Centre LaVerendrye; Louis Riel Day
+on Monday February 15; roughly twenty minutes on foot east of the Esplanade Riel.
+
+**Arena entry rules, parkade and transit.** Carried over from
+blog-winnipeg-jets.html and linked rather than repeated: gates an hour before,
+metal detector, small bags only, no bag check on site, the True North Square
+parkade with its walkway connection, and the BLUE line along the Southwest
+Transitway and Portage Avenue. No fare figure is quoted on the page, because the
+site's current fares are 2026 figures and the event is in February 2027; the
+reader is sent to blog-transportation.html instead.
+
+**Daylight.** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-02-12, read
+from the UTC fields per the daylight-saving correction below: sunrise 7:43 a.m.,
+sunset 5:41 p.m., civil twilight ends 6:15 p.m., 9 h 57 m of daylight. The page
+states the sunset and "fully dark by about a quarter past six" only.
+
+**Distance from the house.** 10 minutes and 3.9 km to Canada Life Centre, from
+the verified distance table in AGENT-INSTRUCTIONS.md. Nothing was interpolated.
+
+---
+
 ## blog-banff-mountain-film-festival-winnipeg.html, published 2026-12-17
 
 - **Date, times, tickets and venue rules:** the Centennial Concert Hall's own
