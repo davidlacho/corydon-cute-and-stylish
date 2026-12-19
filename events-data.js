@@ -749,6 +749,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Phoebe Bridgers: The Lost Tour",
+      "url": "/blog-phoebe-bridgers-winnipeg.html",
+      "start": "2027-02-23",
+      "end": "2027-02-23",
+      "time": "7:30 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Broadway Sings with Rainbow Stage",
       "url": "/blog-rainbow-stage.html",
       "start": "2027-02-27",

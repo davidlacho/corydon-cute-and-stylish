@@ -14,14 +14,15 @@ Owner: Stay Winnipeg
 - [Booking Redirect](https://staywinnipeg.ca/book-now.html)
 
 # Content Overview
-Total Blog Posts: 218
-- Winnipeg Attractions & Activities: 200 guides
+Total Blog Posts: 219
+- Winnipeg Attractions & Activities: 201 guides
 - Hosting & Airbnb Philosophy: 13 posts
 - Travel Experiences & Stories: 5 posts
 
 # Content Pages by Category
 
-## Winnipeg Attractions & Activities (200 guides)
+## Winnipeg Attractions & Activities (201 guides)
+- [Phoebe Bridgers Winnipeg 2027: Feb 23, Phones in Pouches](https://staywinnipeg.ca/blog-phoebe-bridgers-winnipeg.html)
 - [Guns N' Hoses Winnipeg 2027: February 12 Face-Off](https://staywinnipeg.ca/blog-guns-n-hoses-winnipeg.html)
 - [Banff Mountain Film Festival Winnipeg 2027: Feb 6](https://staywinnipeg.ca/blog-banff-mountain-film-festival-winnipeg.html)
 - [The Simon and Garfunkel Story Winnipeg 2027: Feb 9](https://staywinnipeg.ca/blog-simon-garfunkel-story-winnipeg.html)
@@ -269,10 +270,10 @@ Secondary: mid-century modern Winnipeg, Winnipeg accommodation, things to do Win
 
 # Site Structure
 - Main homepage showcasing boutique accommodation with booking information, guest review highlights, a two-column property overview with image carousel, and a centred booking CTA
-- Blog index page listing all 218 blog posts by category
+- Blog index page listing all 219 blog posts by category
 - Winnipeg Events Calendar page (events.html) with day, week and month views of festivals, games, markets, parades and shows; every calendar event links to the blog post that covers it, and the data lives in events-data.js
 - Accessibility statement page outlining WCAG goals, testing tools, and pre-deployment safeguards
-- 218 individual blog post pages covering local guides, hosting insights, and travel stories
+- 219 individual blog post pages covering local guides, hosting insights, and travel stories
 - Image gallery with 70+ property and local attraction photos
 - Sitemap.xml for search engine indexing
 - Robots.txt for search engine crawling guidelines
@@ -347,5 +348,5 @@ Booking: Available through Airbnb at https://www.airbnb.ca/rooms/716340250371431
 Host: Stay Winnipeg (Superhost, 15+ years hosting experience)
 
 # Last Updated
-December 18, 2026
+December 19, 2026
 

@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-phoebe-bridgers-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-19",
+    "title": "Phoebe Bridgers Winnipeg 2027: Feb 23, Phones in Pouches",
+    "image": "images/phoebe-bridgers-concert-crowd.jpg",
+    "imageAlt": "A bare hand raised in a dark concert crowd, silhouetted against amber stage lights, with a singer at a microphone stand behind",
+    "description": "Phoebe Bridgers plays Canada Life Centre on Tuesday February 23, 2027 at 7:30 p.m. with Paper Wings. The arena says every phone goes into a Yondr pouch at the door.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 19, 2026</span>"
+  },
+  {
     "url": "/blog-guns-n-hoses-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-18",

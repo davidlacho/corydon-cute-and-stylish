@@ -548,7 +548,8 @@
       "name": "Gusto North (Hargrave St. Market)",
       "address": "242 Hargrave St",
       "pages": [
-        "blog-hargrave-st-market.html"
+        "blog-hargrave-st-market.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -582,7 +583,8 @@
         "blog-winnipeg-coffee.html",
         "blog-simple-plan-winnipeg.html",
         "blog-ram-motorsports-spectacular-winnipeg.html",
-        "blog-nurse-john-winnipeg.html"
+        "blog-nurse-john-winnipeg.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -672,7 +674,8 @@
       "pages": [
         "blog-hargrave-st-market.html",
         "blog-winnipeg-breweries.html",
-        "blog-nurse-john-winnipeg.html"
+        "blog-nurse-john-winnipeg.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -899,7 +902,8 @@
       "name": "Saburo Kitchen (Hargrave St. Market)",
       "address": "242 Hargrave St",
       "pages": [
-        "blog-hargrave-st-market.html"
+        "blog-hargrave-st-market.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1033,7 +1037,8 @@
       "name": "The Beer Can",
       "address": "1 Granite Way",
       "pages": [
-        "blog-winnipeg-breweries.html"
+        "blog-winnipeg-breweries.html",
+        "blog-winnipeg-live-music-venues.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1052,7 +1057,8 @@
       "name": "The Good Fight Taco",
       "address": "242 Hargrave St",
       "pages": [
-        "blog-hargrave-st-market.html"
+        "blog-hargrave-st-market.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1190,7 +1196,8 @@
       "name": "Yard Burger (Hargrave St. Market)",
       "address": "242 Hargrave St, 2nd floor",
       "pages": [
-        "blog-hargrave-st-market.html"
+        "blog-hargrave-st-market.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1293,7 +1300,7 @@
         "blog-bali-nyaman.html"
       ],
       "status": "moved",
-      "last_verified": "2026-11-17"
+      "last_verified": "2026-12-19"
     },
     {
       "name": "Baked (Canggu)",
@@ -1302,7 +1309,7 @@
         "blog-bali-nyaman.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-17"
+      "last_verified": "2026-12-19"
     },
     {
       "name": "Finns Beach Club (Canggu)",
@@ -1311,7 +1318,7 @@
         "blog-bali-nyaman.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-17"
+      "last_verified": "2026-12-19"
     },
     {
       "name": "Atlas Beach Club (Canggu)",
@@ -1635,7 +1642,8 @@
       "address": "242 Hargrave St (Hargrave St. Market)",
       "pages": [
         "blog-hargrave-st-market.html",
-        "blog-winnipeg-coffee.html"
+        "blog-winnipeg-coffee.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1644,7 +1652,8 @@
       "name": "Rose Bar (Hargrave St. Market)",
       "address": "242 Hargrave St",
       "pages": [
-        "blog-hargrave-st-market.html"
+        "blog-hargrave-st-market.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -2110,7 +2119,8 @@
       "name": "The Park Theatre",
       "address": "698 Osborne St",
       "pages": [
-        "blog-winterruption-winnipeg.html"
+        "blog-winterruption-winnipeg.html",
+        "blog-winnipeg-live-music-venues.html"
       ],
       "status": "open",
       "last_verified": "2026-11-22"
@@ -2948,31 +2958,68 @@
     },
     {
       "name": "True North Square",
-      "address": "242 Hargrave St",
+      "address": "242 Hargrave St (parkade entrance off Carlton St)",
       "pages": [
         "blog-winnipeg-jets.html",
-        "blog-guns-n-hoses-winnipeg.html"
+        "blog-guns-n-hoses-winnipeg.html",
+        "blog-phoebe-bridgers-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-19"
     },
     {
       "name": "Cityplace",
-      "address": "333 St Mary Ave",
+      "address": "333 St Mary Ave at Hargrave St",
       "pages": [
         "blog-winnipeg-jets.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "name": "Winnipeg Square",
+      "address": "360 Main St, underground at Portage and Main",
+      "pages": [
+        "blog-winnipeg-jets.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "name": "Burton Cummings Theatre",
+      "address": "364 Smith St",
+      "pages": [
+        "blog-winnipeg-live-music-venues.html"
       ],
       "status": "open",
       "last_verified": "2026-01-01"
     },
     {
-      "name": "Winnipeg Square",
-      "address": "360 Main St",
+      "name": "Times Change(d) High & Lonesome Club",
+      "address": "234 Main St",
       "pages": [
-        "blog-winnipeg-jets.html"
+        "blog-winnipeg-live-music-venues.html"
       ],
       "status": "open",
       "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Good Will Social Club",
+      "address": "625 Portage Ave",
+      "pages": [
+        "blog-winnipeg-live-music-venues.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "The 44 (Hargrave St. Market)",
+      "address": "242 Hargrave St, second level of True North Square",
+      "pages": [
+        "blog-phoebe-bridgers-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-19"
     }
   ]
 }

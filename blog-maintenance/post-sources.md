@@ -16,6 +16,64 @@ Newest first.
 
 ---
 
+## blog-phoebe-bridgers-winnipeg.html, published 2026-12-19
+
+**The show.** canadalifecentre.ca's own listing for Phoebe Bridgers, read
+2026-12-19: Tuesday February 23, 2027, 7:30 p.m., Canada Life Centre. Tickets on
+sale Friday November 20 at 10 a.m. CT through Ticketmaster, after an artist
+presale registered at phoebebridgers.com. The phone paragraph in full: "At the
+artist's request, this will be a phone and device-free performance." Phones are
+secured in Yondr pouches on arrival, guests keep their phones and can reach them
+in designated Phone Use Areas, pouches are unlocked at the end of the event, and
+smartwatches, smart glasses, headphones, cameras and other recording devices are
+not permitted inside the venue. The listing gives no door time, no bag policy and
+no price.
+
+**Tour and support.** livenation.com's event page for this date, read 2026-12-19:
+the tour is The Lost Tour and Paper Wings appears in the lineup. The artist's own
+site, phoebebridgers.com, carries no routing or Winnipeg date at all, so the
+venue and Live Nation pages are the only primary sources.
+
+**No price anywhere on the page.** Neither the arena nor Live Nation publishes a
+face value. AXS, StubHub, SeatGeek, TickPick and Findticker each gave a different
+starting figure, some in US dollars, and those are resale. AXS and StubHub also
+disagree with the venue on the start time (8:00 p.m. and 8:30 p.m. against the
+arena's and Live Nation's 7:30 p.m.), which is another reason none of them was
+used for anything.
+
+**Hargrave St. Market.** hargravestmarket.com/visit, read 2026-12-19: 242 Hargrave
+Street, first and second levels of True North Square with the food hall on the
+second, Monday to Friday 7:30 a.m. to 10 p.m., Saturday 9 a.m. to 11 p.m., closed
+Sunday, individual vendor hours may vary. Vendors listed: Gusto North, Yard
+Burger, The Good Fight Taco, Saburo Kitchen, Empty Cup, The 44, Rose Bar and Lake
+of the Woods Brewing Company.
+
+**The parkade.** truenorthsquare.com/visitors, read 2026-12-19 as part of this
+run's ledger batch: over 200 climate-controlled underground stalls with access
+off Carlton Street, casual parking at an hourly rate with a two-hour maximum, and
+a payment kiosk on P1 near the 242 Hargrave elevator lobby. parkchirp.com gives
+the facility as 242 Hargrave Street, accessible on Carlton Street and Hargrave
+Street. This is the reading that corrected `blog-winnipeg-jets.html`, which had
+said the parkade entrance was on Hargrave Street.
+
+**Daylight.** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-02-23, read
+from the UTC fields per the daylight-saving correction recorded in this file:
+sunrise 7:23 a.m., sunset 6:00 p.m., civil twilight ending 6:33 p.m., 10 hours
+37 minutes of daylight. The page states the sunset, "fully dark by about half
+past six" and the comparison with the start of the month only.
+
+**Distance from the house.** 10 minutes and 3.9 km to Canada Life Centre, from
+the verified distance table in AGENT-INSTRUCTIONS.md. Nothing was interpolated,
+and no walk time between True North Square and the arena doors is stated, since
+none is in the table.
+
+**Not repeated on the page.** The metal detectors, the small-bag limit and the
+absence of a bag check are linked to `blog-winnipeg-jets.html`. No transit fare
+is quoted, because the figures on file are 2026 fares and the show is in 2027;
+the reader is sent to `blog-transportation.html`.
+
+---
+
 ## blog-guns-n-hoses-winnipeg.html, published 2026-12-18
 
 **The event itself.** canadalifecentre.ca/calendar-events/guns-n-hoses-2027, the

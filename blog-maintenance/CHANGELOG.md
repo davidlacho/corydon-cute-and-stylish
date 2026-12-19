@@ -7,6 +7,132 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-19
+
+**Part 1, businesses verified (6, the stalest batch: the three `2026-01-01`
+backfill entries the Jets sweep added yesterday, plus the three oldest
+`2026-11-17` ones).** All six trading, all stamped 2026-12-19. One page
+corrected.
+
+- **True North Square: open, and the Jets page had its parkade entrance on the
+  wrong street.** truenorthsquare.com's own visitors page gives over 200
+  climate-controlled underground stalls with **access off Carlton Street**,
+  casual parking at an hourly rate with a two-hour maximum, and a payment kiosk
+  on P1 near the 242 Hargrave elevator lobby. Parkchirp lists the facility at
+  242 Hargrave Street, accessible on Carlton Street and Hargrave Street.
+  **Page correction:** `blog-winnipeg-jets.html` said the parkade's "entrance
+  [is] on Hargrave Street", which is the building's address rather than the way
+  in. It now says the parkade is at 242 Hargrave Street with the vehicle
+  entrance around the corner on Carlton Street. Ledger address updated to carry
+  both. `dateModified` and the sitemap `<lastmod>` bumped.
+- **Cityplace: open.** cityplacewinnipeg.com's own parking page lists Lot 1
+  (266 Hargrave St, covered, with indoor Skywalk access), Lot 3 (190 Donald St,
+  uncovered, 24/7, $4 an hour and a $14 daily maximum) and Lot 4 (215 Hargrave
+  St, covered, floors 3 and 4), with mall hours of Monday to Saturday 10 a.m. to
+  6 p.m. and Sunday noon to 5 p.m. On weeknights after 6 p.m. and at weekends,
+  Lots 1 and 4 are event parking only, which is consistent with how the Jets
+  page describes Cityplace. No hours or rates are quoted on any page, so nothing
+  needed changing. Ledger address sharpened to name the Hargrave corner.
+- **Winnipeg Square: open.** winnipegsquare.ca states that "Winnipeg Square and
+  the underground Parkade are open regular operating hours", with the office
+  Monday to Friday 9 a.m. to 5:30 p.m. and individual store hours varying. A
+  commercial listing updated May 7, 2026 still describes the underground retail
+  concourse connected to 360 Main Street and the skywalk system. The separate
+  CBC reporting on the **city-owned** Portage and Main underground concourse, and
+  the $11 million decommissioning estimate, concerns the crossing beneath the
+  intersection, not the mall; the city's own concourse page answers 403 from this
+  environment, so nothing about the walkway connection was changed on the Jets
+  page. Ledger address sharpened.
+- **Cafe Cinta (Canggu): status stays "moved", current trading unverified.** The
+  only source that addresses it directly is a Restaurants for Kings brunch
+  ranking updated June 2026, which repeats that the original Berawa site closed
+  and the cafe relocated toward Pererenan, and advises confirming before
+  visiting. No new address and no closure flag. `blog-bali-nyaman.html` names it
+  only in the past tense, as somewhere we could walk to on a stay, so a move does
+  not make the sentence wrong and it was left alone.
+- **Baked (Canggu): open.** The Urban List's 2026 bakery guide and a 2026
+  Honeycombers listing both carry it, with the Pererenan branch open daily
+  7 a.m. to 4 p.m. Sources disagree on the Pererenan street number (No. 118
+  against No. 11); the ledger keeps 118 and the page states no address.
+- **Finns Beach Club (Canggu): open.** finnsbeachclub.com is live and
+  advertising free entry to the beach club with paid day passes for the
+  recreation facilities and daybeds; Concrete Playground reported a new VIP
+  section in 2026. The page names no price or hours for it.
+
+**Ledger backfill sweep.** `blog-winnipeg-live-music-venues.html`, now moved to
+"Swept". **Burton Cummings Theatre (364 Smith St), Times Change(d) High &
+Lonesome Club (234 Main St) and Good Will Social Club (625 Portage Ave) were
+added** as unverified `2026-01-01` entries. The Park Theatre and The Beer Can
+were already in the ledger and gained this filename. Canada Life Centre and the
+other arenas stay out, following every earlier sweep.
+
+**Part 2, new post.** `blog-phoebe-bridgers-winnipeg.html`, "Phoebe Bridgers
+Winnipeg 2027: Feb 23, Phones in Pouches", the first entry of the Events queue,
+taken as written. No rollover was due and the Refresh queue is empty, so the
+every-third-run refresh rule was skipped. Form is **host's notes**, the last
+three posts having been explainer, question and answer and comparison.
+
+The page is built around the one thing the arena's listing says that no other
+Winnipeg show this winter does: at the artist's request this is a phone and
+device-free performance, with every phone sealed into a Yondr pouch on arrival,
+designated Phone Use Areas to open it, pouches unlocked at the end, and
+smartwatches, smart glasses, headphones, cameras and other recording devices
+banned outright. The two consequences the post draws out are the ones a visitor
+actually has to plan for: agree a physical meeting point before you go in,
+because you cannot text the people you came with, and look up the last BLUE line
+departure before the pouch closes rather than from your seat.
+
+Facts from the arena's own listing read today: Tuesday February 23, 2027,
+7:30 p.m., Canada Life Centre, 300 Portage Avenue, tickets on sale Friday
+November 20 at 10 a.m. CT through Ticketmaster after an artist presale registered
+at phoebebridgers.com. The tour name, The Lost Tour, and Paper Wings on the bill
+come from the Live Nation page for this date; the artist's own site carries no
+routing at all. **No price is quoted anywhere on the page**, because neither the
+arena nor Live Nation publishes a face value and the only figures available are
+resale, which also disagree with the venue on the start time. **No door time**,
+because the arena publishes none. **No transit fare**, since the figures on file
+are 2026 fares. Hargrave St. Market's Monday-to-Friday 7:30 a.m. to 10 p.m.
+hours, its floor and its eight vendors are from hargravestmarket.com, read today.
+The parkade detail is the same reading that corrected the Jets page above, which
+is how the two halves of this run met. Daylight on February 23, 2027: sunset
+6:00 p.m., full dark about 6:33 p.m., 10 hours 37 minutes of light, computed from
+the solar API's UTC fields. The 10-minute, 3.9 km drive is the verified table's
+figure, and no walk time between True North Square and the arena doors is stated
+because none is in the table. Image: Unsplash photo-1755152825416-a7b660d3bf1c by
+Joshua Hoehne, a bare hand raised in a dark crowd against amber stage lights with
+no phones in the air, downloaded to `images/phoebe-bridgers-concert-crowd.jpg` at
+1200x800, checked unused and viewed before use.
+
+**Part 2b, events calendar.** One entry added: Phoebe Bridgers: The Lost Tour,
+February 23, 2027, 7:30 p.m., Canada Life Centre, confirmed. The calendar now
+holds 130 entries, 109 upcoming. Twenty-one stale entries remain and all were
+left in place; the oldest, the November 28 Candlelight programme, is 21 days
+past, so none has reached the 30-day removal line. Of the four typical entries
+starting within 60 days, cornmaze.ca still gives only "mid January 2027" for the
+snow maze, which matches the entry as it stands, and theforks.com is behind its
+bot-check interstitial again, so the Arctic Glacier Winter Park and Nestaweya
+River Trail entries stay typical; warminghuts.com was not reached. One event
+added to the Events queue: **Dropkick Murphys at the Burton Cummings Theatre on
+February 18 and 19, 2027, both 8 p.m.**, from the theatre's own calendar. The
+arena's calendar was read in full for January and February 2027 and every other
+event on it already has a post, and the Casinos of Winnipeg entertainment page
+lists nothing after January 23, so only one event was found rather than two.
+
+**Owner note.** `centennialconcerthall.com/events` answered 403 to `WebFetch`
+today, as `tourismwinnipeg.com` has been doing since November. Individual
+box-office listings on that domain have been readable on recent runs, so this
+looks like the events index rather than the whole host; no action is needed
+unless it spreads.
+
+**Pages changed.** `blog-phoebe-bridgers-winnipeg.html` (new),
+`blog-winnipeg-jets.html` (parkade entrance street, `dateModified`), `blog.html`,
+`index.html` and `llms.txt` (guide counts and listings, regenerated),
+`events.html` (regenerated), `articles-data.js`, `articles_data.json`,
+`sitemap.xml`, `events-data.js`, the business ledger, `ledger-sweep.md`,
+`post-ideas.md` and `post-sources.md`.
+
+---
+
 ## 2026-12-18
 
 **Part 1, businesses verified (6, the stalest batch: the four remaining

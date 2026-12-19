@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-live-music-venues.html
 - blog-winnipeg-middle-eastern-food-guide.html
 - blog-winnipeg-murals.html
 - blog-winnipeg-must-sees.html
@@ -68,6 +67,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-live-music-venues.html (2026-12-19; Burton Cummings Theatre at 364 Smith St, Times Change(d) High & Lonesome Club at 234 Main St and Good Will Social Club at 625 Portage Ave added as unverified 2026-01-01 entries. The Park Theatre and The Beer Can were already in the ledger and gained this filename.)
 - blog-winnipeg-jets.html (2026-12-18; names only the arena, Princess Auto Stadium, three downtown parkades and Ticketmaster. True North Square, Cityplace and Winnipeg Square added to the ledger unverified; no restaurants, cafes or shops named)
 - blog-winnipeg-indian-south-asian-food.html (2026-12-17)
 - blog-winnipeg-guest-guide.html (2026-12-16, nothing added: the post names no business in ledger scope. It is about our own guest guide and house rules, and the only outside bodies it names are Tourism Winnipeg, the City of Winnipeg snow-route and Know Your Zone services, and Airbnb itself. No restaurant, cafe, bar, shop, bakery or vendor appears in it.)
