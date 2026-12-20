@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-classic-albums-live-van-halen-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-20",
+    "title": "Classic Albums Live Winnipeg 2027: Van Halen 1984, Feb 22",
+    "image": "images/classic-albums-live-guitar-amp-stage.jpg",
+    "imageAlt": "An electric guitar leaning against a valve amplifier on an empty stage, with a microphone and cables on the floor",
+    "description": "Classic Albums Live performs Van Halen's 1984 at the Centennial Concert Hall on Monday February 22, 2027 at 7:30 p.m. The walk to the doors, and what is open that night.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 20, 2026</span>"
+  },
+  {
     "url": "/blog-phoebe-bridgers-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-19",

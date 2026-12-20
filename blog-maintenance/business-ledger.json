@@ -1327,7 +1327,7 @@
         "blog-bali-nyaman.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-17"
+      "last_verified": "2026-12-20"
     },
     {
       "name": "Adventure Caving Bt. (Budapest)",
@@ -1544,7 +1544,7 @@
         "blog-grocery-runs-near-corydon-airbnb.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-17"
+      "last_verified": "2026-12-20"
     },
     {
       "name": "Safeway (Osborne at Kylemore)",
@@ -1553,7 +1553,7 @@
         "blog-grocery-runs-near-corydon-airbnb.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-17"
+      "last_verified": "2026-12-20"
     },
     {
       "name": "Fair Havens Pharmacy",
@@ -2989,10 +2989,11 @@
       "name": "Burton Cummings Theatre",
       "address": "364 Smith St",
       "pages": [
-        "blog-winnipeg-live-music-venues.html"
+        "blog-winnipeg-live-music-venues.html",
+        "blog-classic-albums-live-van-halen-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-20"
     },
     {
       "name": "Times Change(d) High & Lonesome Club",
@@ -3001,7 +3002,7 @@
         "blog-winnipeg-live-music-venues.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-20"
     },
     {
       "name": "Good Will Social Club",
@@ -3009,8 +3010,8 @@
       "pages": [
         "blog-winnipeg-live-music-venues.html"
       ],
-      "status": "open",
-      "last_verified": "2026-01-01"
+      "status": "closed",
+      "last_verified": "2026-12-20"
     },
     {
       "name": "The 44 (Hargrave St. Market)",
@@ -3020,6 +3021,60 @@
       ],
       "status": "open",
       "last_verified": "2026-12-19"
+    },
+    {
+      "name": "West End Cultural Centre",
+      "address": "586 Ellice Ave",
+      "pages": [
+        "blog-winnipeg-live-music-venues.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-20"
+    },
+    {
+      "name": "The Falafel Place",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-middle-eastern-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Les Saj",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-middle-eastern-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Yafa Cafe",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-middle-eastern-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Ramallah Cafe",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-middle-eastern-food-guide.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Royal Albert Arms Hotel",
+      "address": "48 Albert St",
+      "pages": [
+        "blog-classic-albums-live-van-halen-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-20"
     }
   ]
 }

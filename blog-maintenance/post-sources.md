@@ -16,6 +16,75 @@ Newest first.
 
 ---
 
+## blog-classic-albums-live-van-halen-winnipeg.html, published 2026-12-20
+
+**The show.** classicalbumslive.com's own tour-date list, read 2026-12-20, carries
+"Van Halen - 1984, Winnipeg, MB" on February 22, 2027, with Regina on the 24th,
+Medicine Hat on the 25th, Calgary on the 26th and Sherwood Park on the 27th, which
+is the western run this date sits in. The 7:30 p.m. start and the Centennial Concert
+Hall, 555 Main Street, are carried by the hall's own ticketing listing
+(centennialconcerthall.com/Online/article/CALVanHalen) and by the ticket page for the
+date; the Events-queue entry recorded the same reading from the hall's own box-office
+listing on 2026-12-16, including "No professional video or cameras." and the absence
+of any printed face-value price, which is why the post quotes no price.
+
+**centennialconcerthall.com could not be read on 2026-12-20.** Both WebFetch and a
+browser-UA curl returned HTTP 403 with a Cloudflare "Just a moment..." interstitial,
+so this is the host's own bot check, not the routine's network allowlist. The hall
+loaded normally on 2026-12-16. Nothing was changed on the strength of a source we
+could not read; every hall fact on the page is either the 2026-12-16 reading or the
+band's own tour list.
+
+**What the show is.** The Esplanade's listing for the same tour (Medicine Hat,
+February 25, 2027) describes it as a note-for-note recreation of the album by
+musicians from across Canada. No source found on 2026-12-20 confirms a two-set
+"album then greatest hits" structure for this production, so the post does not claim
+one.
+
+**Walking distances and times.** Routed on OpenStreetMap pedestrian data through
+the public Valhalla service (valhalla1.openstreetmap.de), 2026-12-20, with endpoints
+geocoded by Nominatim: Portage and Main to the Concert Hall direct, 820 m / 10 min
+north on Main Street; Portage and Main to the Royal Albert Arms Hotel, 48 Albert
+Street, 309 m / 3.8 min; Royal Albert Arms to Old Market Square, 294 m / 3.6 min;
+Old Market Square to the Manitoba Museum, 190 Rupert Avenue, 467 m / 5.7 min;
+Manitoba Museum to the Concert Hall, 164 m / 1.9 min, including a flight of stairs;
+whole route 1.24 km / 15.1 min. These are routed figures, not estimates. The
+house-to-hall figure of 10 minutes and 4.3 km is the verified one in
+AGENT-INSTRUCTIONS.md, unchanged.
+
+**Daylight.** Weather2Travel's Winnipeg 2027 table gives sunset at 17:45 on
+February 14 and 18:09 on February 28, which is why the post says the sun goes down
+between about a quarter to six and ten past six across the back half of February
+rather than naming a minute for the 22nd. timeanddate.com's February 2027 page was
+read the same day but returned times about 59 minutes off that bracket, apparently
+rendered in another time zone, so it was not used.
+
+**Manitoba Museum, closed Mondays in winter.** manitobamuseum.ca answers 403 to
+WebFetch. The Association of Manitoba Museums' directory entry gives Tuesday to
+Sunday for September 4 to May 19, and Todocanada gives winter hours of Tuesday to
+Sunday, 10 a.m. to 4 p.m.; neither lists Monday as open. The post states the
+Tuesday-to-Sunday winter schedule and nothing more precise.
+
+**Royal Albert Arms Hotel, 48 Albert Street.** Doors Open Winnipeg's 2026 listing
+describes the building as a hotel, restaurant and music venue; Historic Places and
+the Manitoba Historical Society carry its municipal heritage designation. **Owner
+action, small:** `blog-exchange-district.html` still says the Royal Albert "now
+houses restaurants and offices", which the 2026 listing contradicts. It was left
+alone this run because that page was not in this run's scope; a later run should
+correct the sentence.
+
+**The Rupert Avenue approach, the Lily Avenue parkade, the box-office rules and
+transit routes FX2, FX3, F8, D16 and 43** are all carried by
+`blog-simon-garfunkel-story-winnipeg.html`, sourced there on 2026-12-16 from the
+hall's own pages, and are linked rather than restated.
+
+**WAR on the Catwalk, Burton Cummings Theatre, February 22, 2027 at 8 p.m.** Read on
+burtoncummingstheatre.ca's own events calendar, 2026-12-20, in the same fetch that
+verified the theatre for Part 1.
+
+**Festival du Voyageur, February 12 to 21, 2027** is the confirmed entry already in
+`events-data.js`.
+
 ## blog-phoebe-bridgers-winnipeg.html, published 2026-12-19
 
 **The show.** canadalifecentre.ca's own listing for Phoebe Bridgers, read

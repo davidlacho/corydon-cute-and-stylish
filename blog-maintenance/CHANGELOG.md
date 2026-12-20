@@ -7,6 +7,142 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-20
+
+**Part 1, businesses verified (6, the stalest batch: the three `2026-01-01`
+backfill entries yesterday's live-music sweep added, plus the three oldest
+`2026-11-17` ones).** Five trading, **one permanently closed**, all six stamped
+2026-12-20. One page corrected.
+
+- **Good Will Social Club: permanently closed, and the live-music guide still
+  described it as trading.** The club announced in November 2023 that it would
+  close its Portage Avenue room, and CTV and CBC both reported the final day as
+  February 1, 2024; CTV's later retrospective treats the closure as done after
+  ten years. Directory listings carry it as permanently closed (RockGod's status
+  changed 2025-07-10). Songkick still shows auto-generated 2026 dates at 625
+  Portage Ave on a page that simultaneously labels the venue closed, which is
+  the sort of listing that kept this error alive. No successor venue at the
+  address was found in 2025 or 2026 reporting. **Page correction:**
+  `blog-winnipeg-live-music-venues.html` carried a "Good Will Social Club, West
+  End" section in the present tense. It is replaced by the **West End Cultural
+  Centre**, 586 Ellice Avenue, which is in the same part of the city and the same
+  scope, is selling its own tickets through wecc.ca for dates into 2027 (the
+  holiday panto to January 3, the Winnipeg Song Slam on January 29, a Folk
+  Festival presentation on March 30), and whose section now also states plainly
+  that the Good Will closed on February 1, 2024, so a reader who arrives from an
+  old listing gets the answer. Keywords meta updated, `dateModified` and the
+  sitemap `<lastmod>` bumped. Ledger: Good Will set to `closed`, West End
+  Cultural Centre added as a new verified entry.
+- **Burton Cummings Theatre (364 Smith St): open.** burtoncummingstheatre.ca's
+  own events calendar loaded and lists Trooper on December 30, Nurse John on
+  January 24, Dexter and the Moonrocks on February 13, Dropkick Murphys on
+  February 18 and 19, WAR on the Catwalk on February 22, Gerry Dee on February
+  27, and on into March. Two of those are new to us and went into the events
+  queue (below).
+- **Times Change(d) High & Lonesome Club (234 Main St): open.**
+  highandlonesomeclub.ca is live and posting, with a "Winter Hours!" notice and
+  door times of 7 p.m. on Sundays and weeknights, 8 p.m. on Fridays and
+  Saturdays, 2 p.m. for matinees. Songkick and Eventbrite carry 2026 and 2027
+  dates at the address. The post names no hours, so nothing needed changing.
+- **7-Eleven (781 Corydon Ave): open.** 7-eleven.ca answers 403 to this
+  environment. A directory listing carries the store at 781 Corydon Avenue as
+  24 hours, and Uber Eats lists "781 Corydon & Arbuthnot" as an active delivery
+  storefront, which is live commerce rather than a stale directory row. The
+  Corydon store appears in none of the Winnipeg closure reporting (CTV counts at
+  least eight city closures since August 2024, none of them this one). The page
+  says only "open long hours", which stands.
+- **Safeway (Osborne at Kylemore): open.** safeway.ca answers 403 to this
+  environment, but its own store page for Osborne and Kylemore is indexed with a
+  9:30 p.m. close and the store line 204-475-0793, and a directory carries 655
+  Osborne St. The page says the store "closes in the evening rather than late at
+  night", which is consistent; no hours are quoted on the page, so nothing
+  changed.
+- **Atlas Beach Club (Canggu): open.** Still selling admission through Klook,
+  Pelago, Traveloka and Luxury Escapes, the last of which logged a January 27,
+  2026 change of opening hour to noon. Listings disagree on whether it opens at
+  10 a.m. or noon, so no hour was added anywhere; `blog-bali-nyaman.html` names
+  none.
+
+**Ledger backfill sweep.** `blog-winnipeg-middle-eastern-food-guide.html`, now
+moved to "Swept". The Falafel Place, Les Saj, Yafa Cafe and Ramallah Cafe were
+added as unverified `2026-01-01` entries, each with no address because the post
+names only the street each one is on.
+
+**Part 2, new post.** `blog-classic-albums-live-van-halen-winnipeg.html`,
+"Classic Albums Live Winnipeg 2027: Van Halen 1984, Feb 22", the first entry of
+the Events queue, taken as written. No rollover was due and the Refresh queue is
+empty, so the every-third-run refresh rule was skipped. Form is **walk**, the
+last three posts having been host's notes, comparison and question and answer.
+
+The page answers the search in its first sentence (Centennial Concert Hall, 555
+Main Street, Monday February 22, 2027, 7:30 p.m.) and then spends itself on the
+thing a listing cannot give a visitor: the approach on foot. The route runs
+Portage and Main to the Royal Albert Arms at 48 Albert Street, north to Old
+Market Square, east to the Manitoba Museum and up to the hall doors, with the
+distance and walking time on every leg. Those figures are routed on OpenStreetMap
+pedestrian data, not estimated: 820 m and ten minutes for the direct walk up
+Main, 1.24 km and about fifteen minutes for the long way. Three planning facts
+carry the post. February 22 is the Monday after Festival du Voyageur closes on
+the 21st, which is when visitors have a spare day and nothing booked. The
+Manitoba Museum next door runs a Tuesday-to-Sunday winter schedule, so an early
+arrival finds it shut, and a lot of the Exchange District's kitchens do not open
+on Mondays in winter either. And the Burton Cummings Theatre has WAR on the
+Catwalk the same night at 8 p.m., which gives the evening an alternative. The
+hall's parkade, box-office collection rules and transit routes are linked to
+`blog-simon-garfunkel-story-winnipeg.html` rather than repeated.
+
+No price is quoted anywhere on the page, because the hall publishes none for this
+show and the only figures in circulation are resale listings that disagree by an
+order of magnitude. Hero photo: `images/classic-albums-live-guitar-amp-stage.jpg`,
+a new download, a guitar against an amplifier on an empty stage, not shared with
+any other post.
+
+**centennialconcerthall.com is behind a Cloudflare bot check today**, returning
+403 with a "Just a moment..." interstitial to both WebFetch and a browser-UA
+curl. This is the host's own blocking, not the routine's network allowlist, and
+no owner action is needed; the hall loaded normally on 2026-12-16. Nothing on the
+page rests on a source that could not be read: the date and venue were confirmed
+afresh on classicalbumslive.com's own tour-date list, which carries Winnipeg on
+February 22, 2027 inside a western run that continues to Regina on the 24th and
+Calgary on the 26th. manitobamuseum.ca, safeway.ca, 7-eleven.ca and
+theforks.com's river-trail page were also unreadable; each is noted above or
+below with what was used instead.
+
+**Part 2b, events calendar.** 131 entries, 109 upcoming, 22 stale.
+
+- **Added:** "Classic Albums Live: Van Halen 1984", February 22, 2027, 7:30 p.m.,
+  Centennial Concert Hall, `confirmed`, pointing at the new post.
+- **Stale entries: none removed, none refreshed.** All 22 are one-off dated
+  performances and games, and the oldest (Candlelight on November 28) is 22 days
+  past, inside the 30-day window the playbook says to leave alone so the calendar
+  still shows them when a visitor browses back. The next run should find the
+  November 28 Candlelight entry due for removal.
+- **Typical entries inside 60 days, all three checked, all three stay typical.**
+  The Nestaweya River Trail has no announced 2027 opening; The Forks' own trail
+  page 404s and the reporting is explicit that the date depends on ice, with
+  recent seasons opening anywhere from December 31 to January 25. A Maze in
+  Corn's own site says the 2027 snow maze opens "mid January 2027" and gives no
+  day, which is exactly the usual window the entry already holds. Warming Huts
+  V.2027 has a published competition timeline (teams notified October 12, 2026,
+  build to January 26, 2027, teams in Winnipeg January 27 to 30) but no announced
+  date for the huts going out on the trail, and a launch weekend is not the
+  display window, so it was not switched to confirmed.
+- **Events queue refilled with two**, both read on the Burton Cummings Theatre's
+  own calendar today during the Part 1 check: `war-on-the-catwalk-winnipeg`
+  (February 22, 2027, 8 p.m.) and `gerry-dee-winnipeg` (February 27, 2027,
+  8 p.m.). The first is deliberately the same night as today's post, and the
+  queue note tells whoever writes it to link the two rooms rather than describe
+  the evening twice.
+
+**Owner action, small and not blocking.** `blog-exchange-district.html` says the
+Royal Albert Arms "now houses restaurants and offices". Doors Open Winnipeg's
+2026 listing describes it as a hotel, restaurant and music venue, so that
+sentence is out of date. It was left alone because that page was not in this
+run's scope; a later run should correct it. Today's post describes the building
+from the 2026 listing.
+
+---
+
 ## 2026-12-19
 
 **Part 1, businesses verified (6, the stalest batch: the three `2026-01-01`
