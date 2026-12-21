@@ -7,6 +7,124 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-21
+
+**Part 1, businesses verified (6, the stalest batch: the four `2026-01-01`
+backfill entries yesterday's Middle Eastern sweep added, plus the two oldest
+`2026-11-18` ones).** All six trading, all six stamped 2026-12-21, four blank
+addresses filled. No page needed correcting for this batch. A separate, larger
+correction came out of Part 2b and is recorded below.
+
+- **The Falafel Place, 1101 Corydon Ave: open.** Current directory listings
+  carry weekday hours of 7 a.m. to 2 p.m. and weekend hours to 2:30 p.m., and a
+  delivery storefront is live. One older page still shows 6:30 a.m. to 9 p.m.,
+  which does not match anything recent and was ignored.
+  `blog-winnipeg-middle-eastern-food-guide.html` quotes no hours, so nothing
+  changed; the address went into the ledger.
+- **Les Saj, 1038 St James St: open.** Listed as trading at the St James Street
+  address with weekday hours of 11 a.m. to 9 p.m.; a university profile says a
+  second downtown location exists but is undated, so it was not acted on. The
+  page says only "St James Street near Polo Park", which stands.
+- **Yafa Cafe, 1785 Portage Ave: open.** OpenTable carries the Portage Avenue
+  address and a takeout line; two listings agree on an 11 a.m. opening. The page
+  names no hours.
+- **Ramallah Cafe, 325 Pembina Hwy: open.** Carried at the Pembina Highway
+  address with a live delivery storefront and late hours, under the name
+  Ramallah Cafe After Hours on one listing. A MapQuest row placing it on Monroe
+  Street conflicts with everything else and was treated as stale. The page's
+  claim that it has added locations elsewhere was not re-verified and makes no
+  factual promise, so it was left.
+- **Graffiti Gallery, 109 Higgins Ave: open.** graffitigallery.ca loads and its
+  own banner carries a current exhibition, "Mending with Tradition", September 4
+  to January 22. The contact page 404s, so no hours were read; the post says
+  visits are generally by appointment and tells the reader to confirm, which is
+  still right.
+- **Fair Havens Pharmacy, 894 Corydon Ave: open.** Its own site gives Monday to
+  Friday 9 a.m. to 5 p.m., closed weekends, at the Corydon Medical Clinic, with
+  the line 204-477-5823. `blog-grocery-runs-near-corydon-airbnb.html` says it
+  runs on clinic hours rather than evening or weekend ones and to phone ahead,
+  which matches; nothing changed.
+
+**Casino strike: three businesses temporarily closed, and one page corrected.**
+Reading the operator's own entertainment listing for the events-queue refill
+turned up a line saying the Event Centre stays open "even though the casinos are
+closed". Manitoba Liquor & Lotteries closed **Club Regent Casino, McPhillips
+Station Casino and the Shark Club Gaming Centre on December 17, 2026** during a
+strike by more than 750 Unifor Local 144 members, with no reopening date; it said
+at the same time that the **Club Regent Event Centre keeps running concerts and
+private events**, and the operator's own calendar still lists every booked show
+through January 30. **Page correction:**
+`blog-club-regent-toque-winnipeg.html` told a reader planning the January 2 show
+to eat inside the building at Toukies Restaurant & Bar. A paragraph was added
+stating the closure, its date and cause, that the concert half of the evening is
+the safer half, and pointing at casinosofwinnipeg.com; `article:modified_time`,
+`dateModified` and the sitemap `<lastmod>` bumped. Ledger: Club Regent Casino,
+McPhillips Station Casino and Toukies Restaurant & Bar set to
+`temporarily_closed` with a dated note and a re-check instruction; Club Regent
+Event Centre left `open` with a note saying why. **For the next run:** the three
+other Club Regent posts (JD Fortune January 15, The Incredibly Hip January 16,
+Kim Mitchell January 23) mention casino box offices and casino-entrance rules
+rather than meals inside, so they were left alone to keep churn small. If the
+strike is still on in early January, they want the same paragraph.
+
+**Part 2, new post.** `blog-wso-barbie-in-concert-winnipeg.html`, "Barbie In
+Concert Winnipeg 2027: Feb 12 and 13 Tickets". First entry of the Events queue,
+taken in order; no rollover was due and the Refresh queue is empty, so the
+every-third-run refresh rule was skipped. Form: **explainer**, by the rotation
+rule, the last three being comparison (12-18), host's notes (12-19) and walk
+(12-20). Dates, times, venue, conductor and series read on the orchestra's own
+event page at wso.ca on 2026-12-21; it prints no face-value price, so the post
+quotes none and sends the reader to wso.ca. Hall capacity of 2,305 from the
+Canadian Encyclopedia and Wikipedia, which agree. The Concert Hall box-office
+hours, the parkade rates, the Main Street walk and the transit routes are linked
+to `blog-simon-garfunkel-story-winnipeg.html` and
+`blog-classic-albums-live-van-halen-winnipeg.html`, which sourced them, rather
+than restated. centennialconcerthall.com answered 403 again today, as it did
+yesterday, which is the host's own bot check and needs no owner action. Hero
+photo: `images/wso-barbie-in-concert-string-section.jpg`, a new download of a
+string section on a dark stage, not shared with any other post; unsplash.com
+answered 401 to both WebFetch and a browser-UA curl, so it came from the Pexels
+CDN instead. Registered in `articles-data.js`, `articles_data.json`, the
+`blog.html` grid and `blogPost` JSON-LD, `sitemap.xml` and `llms.txt`;
+`check-blog-listing.py` prints OK at 221 posts.
+
+**Ledger additions from the new post: none.** It names the orchestra, the hall,
+the festival and the arena, all institutions. Backfill sweep:
+`blog-winnipeg-murals.html` read and moved to "Swept"; it names no commercial
+business at all, so nothing was added.
+
+**Part 2b, events calendar.** Two entries added, both `confirmed`: Barbie The
+Movie: In Concert on February 12 and on February 13, 2027, 7:30 p.m., Centennial
+Concert Hall, pointing at the new post. The three `typical` entries starting
+within 60 days were each checked once and all three stay typical: the Nestaweya
+River Trail has no announced 2027 opening (The Forks still says sections open as
+the ice allows), the snow maze at A Maze in Corn says mid-January 2027 on its own
+site with no day named, and Warming Huts v.2027 has a competition schedule but no
+published display dates. Twenty-four stale entries remain, the oldest 23 days
+past, so none has reached the 30-day removal line yet. `update-events.py` run,
+`events.html` regenerated at 109 upcoming events, and the `events.html`
+`<lastmod>` bumped.
+
+**Events queue refilled, two entries**, both read on the operator's own
+entertainment listing at casinosofwinnipeg.com on 2026-12-21:
+**Streetheart at the Club Regent Event Centre on December 31, 2026**, 8 p.m. with
+doors at 7, put at the **top** of the queue because it is the nearest event in it
+and is only worth writing on a run before December 30; and **Men Without Hats
+with Spoons on January 30, 2027**, 7 p.m. with doors at 6, added at the end.
+Neither had a calendar entry or a post. Both entries carry the casino-strike
+caveat for whoever writes them.
+
+**For the owner, two small things.** First,
+`blog-winnipeg-thrift-vintage-shopping.html` already exists, but
+`winnipeg-thrift-vintage-shopping` is still sitting in the general Queue in
+`post-ideas.md` as though it were unwritten; it should be deleted or re-scoped
+before the Events queue empties. Second, `blog-spacedoxa.html` carries a
+guest-facing "Hero image source: ..." line in its body, which is the sort of note
+the 2026-09-27 rule moved off the pages and into `post-sources.md`. Neither was
+touched this run, to keep the diff to one post plus one correction.
+
+---
+
 ## 2026-12-20
 
 **Part 1, businesses verified (6, the stalest batch: the three `2026-01-01`

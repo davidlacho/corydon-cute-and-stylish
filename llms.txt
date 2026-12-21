@@ -14,14 +14,15 @@ Owner: Stay Winnipeg
 - [Booking Redirect](https://staywinnipeg.ca/book-now.html)
 
 # Content Overview
-Total Blog Posts: 220
-- Winnipeg Attractions & Activities: 202 guides
+Total Blog Posts: 221
+- Winnipeg Attractions & Activities: 203 guides
 - Hosting & Airbnb Philosophy: 13 posts
 - Travel Experiences & Stories: 5 posts
 
 # Content Pages by Category
 
-## Winnipeg Attractions & Activities (202 guides)
+## Winnipeg Attractions & Activities (203 guides)
+- [Barbie In Concert Winnipeg 2027: Feb 12 and 13 Tickets](https://staywinnipeg.ca/blog-wso-barbie-in-concert-winnipeg.html)
 - [Classic Albums Live Winnipeg 2027: Van Halen 1984, Feb 22](https://staywinnipeg.ca/blog-classic-albums-live-van-halen-winnipeg.html)
 - [Phoebe Bridgers Winnipeg 2027: Feb 23, Phones in Pouches](https://staywinnipeg.ca/blog-phoebe-bridgers-winnipeg.html)
 - [Guns N' Hoses Winnipeg 2027: February 12 Face-Off](https://staywinnipeg.ca/blog-guns-n-hoses-winnipeg.html)
@@ -271,10 +272,10 @@ Secondary: mid-century modern Winnipeg, Winnipeg accommodation, things to do Win
 
 # Site Structure
 - Main homepage showcasing boutique accommodation with booking information, guest review highlights, a two-column property overview with image carousel, and a centred booking CTA
-- Blog index page listing all 220 blog posts by category
+- Blog index page listing all 221 blog posts by category
 - Winnipeg Events Calendar page (events.html) with day, week and month views of festivals, games, markets, parades and shows; every calendar event links to the blog post that covers it, and the data lives in events-data.js
 - Accessibility statement page outlining WCAG goals, testing tools, and pre-deployment safeguards
-- 220 individual blog post pages covering local guides, hosting insights, and travel stories
+- 221 individual blog post pages covering local guides, hosting insights, and travel stories
 - Image gallery with 70+ property and local attraction photos
 - Sitemap.xml for search engine indexing
 - Robots.txt for search engine crawling guidelines
@@ -349,5 +350,5 @@ Booking: Available through Airbnb at https://www.airbnb.ca/rooms/716340250371431
 Host: Stay Winnipeg (Superhost, 15+ years hosting experience)
 
 # Last Updated
-December 20, 2026
+December 21, 2026
 

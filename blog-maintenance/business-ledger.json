@@ -521,7 +521,7 @@
         "blog-spacedoxa.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-12-21"
     },
     {
       "name": "Granite Curling Club",
@@ -1562,7 +1562,7 @@
         "blog-grocery-runs-near-corydon-airbnb.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-12-21"
     },
     {
       "name": "H. P. Tergesen & Sons",
@@ -1968,8 +1968,9 @@
         "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
         "blog-club-regent-kim-mitchell-winnipeg.html"
       ],
-      "status": "open",
-      "last_verified": "2026-12-12"
+      "status": "temporarily_closed",
+      "last_verified": "2026-12-21",
+      "note": "Closed since 2026-12-17 by the Unifor Local 144 strike against Manitoba Liquor & Lotteries; no reopening date announced. The Club Regent Event Centre stays open for concerts and private events. Re-check casinosofwinnipeg.com and set back to open when the strike ends."
     },
     {
       "name": "Kildonan Place",
@@ -2826,7 +2827,8 @@
         "blog-club-regent-kim-mitchell-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-12-12"
+      "last_verified": "2026-12-21",
+      "note": "Open through the December 2026 casino strike: Manitoba Liquor & Lotteries said the Event Centre keeps running concerts and private events while the casinos are closed."
     },
     {
       "name": "Toukies Restaurant & Bar",
@@ -2834,8 +2836,9 @@
       "pages": [
         "blog-club-regent-toque-winnipeg.html"
       ],
-      "status": "open",
-      "last_verified": "2026-12-12"
+      "status": "temporarily_closed",
+      "last_verified": "2026-12-21",
+      "note": "Closed since 2026-12-17 by the Unifor Local 144 strike against Manitoba Liquor & Lotteries; no reopening date announced. The Club Regent Event Centre stays open for concerts and private events. Re-check casinosofwinnipeg.com and set back to open when the strike ends."
     },
     {
       "name": "Coors Centre Bar",
@@ -2863,8 +2866,9 @@
         "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
         "blog-club-regent-kim-mitchell-winnipeg.html"
       ],
-      "status": "open",
-      "last_verified": "2026-12-13"
+      "status": "temporarily_closed",
+      "last_verified": "2026-12-21",
+      "note": "Closed since 2026-12-17 by the Unifor Local 144 strike against Manitoba Liquor & Lotteries; no reopening date announced. The Club Regent Event Centre stays open for concerts and private events. Re-check casinosofwinnipeg.com and set back to open when the strike ends."
     },
     {
       "name": "Keystone Rainbow Curling League",
@@ -3033,39 +3037,39 @@
     },
     {
       "name": "The Falafel Place",
-      "address": "",
+      "address": "1101 Corydon Ave",
       "pages": [
         "blog-winnipeg-middle-eastern-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-21"
     },
     {
       "name": "Les Saj",
-      "address": "",
+      "address": "1038 St James St",
       "pages": [
         "blog-winnipeg-middle-eastern-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-21"
     },
     {
       "name": "Yafa Cafe",
-      "address": "",
+      "address": "1785 Portage Ave",
       "pages": [
         "blog-winnipeg-middle-eastern-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-21"
     },
     {
       "name": "Ramallah Cafe",
-      "address": "",
+      "address": "325 Pembina Hwy",
       "pages": [
         "blog-winnipeg-middle-eastern-food-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-01-01"
+      "last_verified": "2026-12-21"
     },
     {
       "name": "Royal Albert Arms Hotel",

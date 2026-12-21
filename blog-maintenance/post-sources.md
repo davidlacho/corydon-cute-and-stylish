@@ -16,6 +16,60 @@ Newest first.
 
 ---
 
+## blog-wso-barbie-in-concert-winnipeg.html, published 2026-12-21
+
+**The concert.** The Winnipeg Symphony Orchestra's own event page,
+wso.ca/whats-on/mo4-barbie-the-movie-in-concert/, read 2026-12-21: "Barbie The
+Movie: In Concert", Friday February 12 and Saturday February 13, 2027, both at
+7:30 p.m., Centennial Concert Hall, Monica Chen conducting, in the Leon and
+Cecilia Asper Night at the Movies series, produced and licensed by Overture
+Global Entertainment on behalf of Mattel and Warner Bros. Pictures, described as
+a night for fans of all ages. The page prints **no face-value price**, only a
+"Book tickets" link and the box office number 204-949-3999, which is why the post
+quotes no price and sends the reader to wso.ca. The production description used
+on that page and on the orchestra's season listing has the orchestra playing the
+score **and** the songs, which is the one claim the post leans on about format.
+Third-party listings (todocanada, resale sites) carry price ranges; they were
+read and deliberately not used.
+
+**The hall.** Seating of 2,305 at 555 Main Street comes from the Canadian
+Encyclopedia's Manitoba Centennial Concert Hall article and the venue's
+Wikipedia entry, which agree. The box-office hours, the phone line, the parkade
+rates and the rest of the practical detail are **not restated**: they were
+sourced on 2026-12-16 for `blog-simon-garfunkel-story-winnipeg.html` and the post
+links there instead. centennialconcerthall.com answered 403 to this environment
+again on 2026-12-21, as it did on 2026-12-20, so nothing new was read from it.
+
+**Transit and the walk.** The Concert Hall and City Hall stops and routes FX2,
+FX3, F8, D16 and 43, and the 820 m, ten-minute walk north on Main Street from
+Portage and Main, are the figures sourced for
+`blog-classic-albums-live-van-halen-winnipeg.html` on 2026-12-20 and are linked
+rather than re-derived.
+
+**Daylight.** The 5:42 p.m. sunset on February 12 is the figure already sourced
+on `blog-festival-du-voyageur.html` (5:42 p.m. on the 12th, 5:57 p.m. by the
+21st) and used again on `blog-guns-n-hoses-winnipeg.html`.
+
+**The same-night conflicts.** Festival du Voyageur, February 12 to 21, 2027 at
+Whittier Park, and the Guns N' Hoses face-off at 6:30 p.m. on February 12 at
+Canada Life Centre, both from the site's existing pages for those events.
+
+**Distance.** The 10-minute, 4.3 km drive from the house to the Concert Hall is
+the verified table in `AGENT-INSTRUCTIONS.md`, not a fresh check.
+
+**Film runtime.** The 1 h 54 m runtime of the 2023 film is the widely published
+theatrical runtime, not a figure from the orchestra's page.
+
+**Hero image.** images/wso-barbie-in-concert-string-section.jpg, a string
+section on a dark stage, downloaded from the Pexels CDN on 2026-12-21
+(photo 7095718, 1200x800) after unsplash.com answered 401 to both WebFetch and a
+browser-UA curl. Not shared with any other post.
+
+**Ledger.** The post names no commercial business in the ledger's scope: the
+orchestra, the hall, the festival and the arena are institutions.
+
+---
+
 ## blog-classic-albums-live-van-halen-winnipeg.html, published 2026-12-20
 
 **The show.** classicalbumslive.com's own tour-date list, read 2026-12-20, carries
