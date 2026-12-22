@@ -16,6 +16,63 @@ Newest first.
 
 ---
 
+
+## blog-streetheart-new-years-eve-winnipeg.html (published 2026-12-22)
+
+- **Date, times, price, on-sale, age rule and band copy.** casinosofwinnipeg.com,
+  the operator's own entertainment listing and the Streetheart event page, both
+  read 2026-12-22: Thursday December 31, 2026, 7:00 p.m. doors, 8:00 p.m. event,
+  all ages, "Tickets Starting at $44.00" with the footnote "Plus taxes and fees",
+  public on-sale "Thu. Sep 17, 2026", sold through Ticketmaster, and the venue's
+  statement that it accepts no liability for secondary-market tickets. The band
+  copy on the same page names founding members Daryl Gutheil and Ken "Spider"
+  Sinnaeve, long-time alumnus Jeff Neill and Paul McNair on lead vocals, dates the
+  band's inception to 1977, and leads with "Action", "Hollywood" and "Look In Your
+  Eyes". Nothing about Streetheart's city of origin is stated on the page, because
+  the venue's copy does not give one.
+- **Casino closure.** The same operator page, read 2026-12-22, carries "Club Regent
+  Casino, McPhillips Station Casino, and Shark Club Gaming Centre are closed
+  starting Thursday, December 17, 2026" and "until further notice", together with
+  "Club Regent Event Centre remains open for concerts and private events". The
+  Unifor Local 144 strike attribution is carried over from the 2026-12-21 run's
+  reading, recorded in CHANGELOG.md. The page tells readers to eat before they
+  travel rather than to count on Toukies Restaurant & Bar.
+- **Door rules not repeated on the page.** The 14 by 14 by 6 inch bag cap, the
+  absence of lockers, the coat check that will not hold a bag and the
+  original-photo-identification rule are all on the same operator pages, and are
+  linked to blog-club-regent-jd-fortune-inxs-winnipeg.html rather than restated.
+- **The Forks half.** Taken from our own blog-new-years-eve-the-forks.html
+  (fireworks at 8 p.m. in past years, free entry, the CN Stage countdown, the
+  38 Salter, the Esplanade Riel walk), not re-sourced.
+- **Free New Year's Eve transit.** Written as "in recent years" only. The most
+  recent City of Winnipeg release on file is winnipeg.ca's 2025-12-22 notice for
+  the previous New Year's Eve: all Regular and Transit Plus service free from
+  7 p.m. to the end of service, On-Request to roughly 2 a.m. in ten zones, with
+  Manitoba Public Insurance sponsoring the programme since 2011. **No 2026 release
+  had been published when this post was written**, so no hours are stated as this
+  year's, and the reader is sent to winnipegtransit.com.
+- **Transit to the venue.** FX3 Regent-Grant, stop 40174, westbound Regent at Club
+  Regent with a heated shelter, and the 70-stall city park-and-ride posted 6 a.m.
+  to 6 p.m., Monday to Friday, at the building's southwest corner: carried over
+  from blog-club-regent-toque-winnipeg.html, which sourced them from Winnipeg
+  Transit and the City of Winnipeg park-and-ride page. December 31, 2026 is a
+  Thursday, so the posted window applies that evening.
+- **Daylight.** api.sunrise-sunset.org for 49.8951, -97.1384 on 2026-12-31, read
+  from the UTC fields and converted to CST per the daylight-saving correction
+  recorded in this file: sunrise 8:26 a.m., sunset 4:36:53 p.m. (stated as
+  4:37 p.m., matching blog-new-years-eve-the-forks.html), civil twilight ending
+  5:14 p.m. (stated as "about a quarter past five"), day length 8 hours 10 minutes.
+- **Distance from the house.** 3.9 km and 10 minutes to The Forks, from the
+  verified distance table in AGENT-INSTRUCTIONS.md. **No drive or walk time to Club
+  Regent is stated anywhere on the page**, because that venue is not in the table.
+- **Image.** Unsplash photo-1600779547877-be592ef5aad3 by Magnus Lunay, described
+  by Unsplash as "Musical instruments and microphones on a stage with blue
+  spotlights and thick haze". Downloaded 2026-12-22, centre-cropped to 3:2 and
+  saved at 1200x800 as images/streetheart-stage-lights.jpg. Checked unused across
+  articles-data.js, articles_data.json and blog.html before use, and viewed.
+
+---
+
 ## blog-wso-barbie-in-concert-winnipeg.html, published 2026-12-21
 
 **The concert.** The Winnipeg Symphony Orchestra's own event page,

@@ -655,7 +655,7 @@
         "blog-winnipeg-chinatown-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-22"
     },
     {
       "name": "La Brasserie Nonsuch Brewing Co.",
@@ -710,7 +710,7 @@
         "blog-best-places-nearby-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-22"
     },
     {
       "name": "MAKE Coffee + Stuff",
@@ -719,7 +719,7 @@
         "blog-best-places-nearby-winnipeg.html"
       ],
       "status": "closed",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-22"
     },
     {
       "name": "Manoomin Restaurant",
@@ -728,7 +728,7 @@
         "blog-indigenous-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-22"
     },
     {
       "name": "Marion Street Eatery",
@@ -776,7 +776,8 @@
       "name": "Park Café (Qualico Family Centre, Assiniboine Park)",
       "address": "330 Assiniboine Park Dr",
       "pages": [
-        "blog-group-dining.html"
+        "blog-group-dining.html",
+        "blog-winnipeg-must-sees.html"
       ],
       "status": "open",
       "last_verified": "2026-12-01"
@@ -1571,7 +1572,7 @@
         "blog-icelandic-festival-gimli.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-12-22"
     },
     {
       "name": "Ship & Plough",
@@ -1580,7 +1581,7 @@
         "blog-icelandic-festival-gimli.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-18"
+      "last_verified": "2026-12-22"
     },
     {
       "name": "Le Patio 340",
@@ -1966,7 +1967,8 @@
         "blog-club-regent-toque-winnipeg.html",
         "blog-club-regent-jd-fortune-inxs-winnipeg.html",
         "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
-        "blog-club-regent-kim-mitchell-winnipeg.html"
+        "blog-club-regent-kim-mitchell-winnipeg.html",
+        "blog-streetheart-new-years-eve-winnipeg.html"
       ],
       "status": "temporarily_closed",
       "last_verified": "2026-12-21",
@@ -2551,7 +2553,8 @@
       "name": "Gather Craft Kitchen & Bar",
       "address": "145 The Leaf Way, Assiniboine Park",
       "pages": [
-        "blog-leaf-after-dark-winnipeg.html"
+        "blog-leaf-after-dark-winnipeg.html",
+        "blog-winnipeg-must-sees.html"
       ],
       "status": "open",
       "last_verified": "2026-12-05"
@@ -2824,7 +2827,8 @@
         "blog-club-regent-toque-winnipeg.html",
         "blog-club-regent-jd-fortune-inxs-winnipeg.html",
         "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
-        "blog-club-regent-kim-mitchell-winnipeg.html"
+        "blog-club-regent-kim-mitchell-winnipeg.html",
+        "blog-streetheart-new-years-eve-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-21",
@@ -2834,7 +2838,8 @@
       "name": "Toukies Restaurant & Bar",
       "address": "1425 Regent Ave W",
       "pages": [
-        "blog-club-regent-toque-winnipeg.html"
+        "blog-club-regent-toque-winnipeg.html",
+        "blog-streetheart-new-years-eve-winnipeg.html"
       ],
       "status": "temporarily_closed",
       "last_verified": "2026-12-21",
@@ -2864,7 +2869,8 @@
       "pages": [
         "blog-club-regent-jd-fortune-inxs-winnipeg.html",
         "blog-club-regent-incredibly-hip-stoneheads-winnipeg.html",
-        "blog-club-regent-kim-mitchell-winnipeg.html"
+        "blog-club-regent-kim-mitchell-winnipeg.html",
+        "blog-streetheart-new-years-eve-winnipeg.html"
       ],
       "status": "temporarily_closed",
       "last_verified": "2026-12-21",
@@ -3079,6 +3085,33 @@
       ],
       "status": "open",
       "last_verified": "2026-12-20"
+    },
+    {
+      "name": "Thermea Spa Village Winnipeg",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-must-sees.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Restö (Thermea Spa Village)",
+      "address": "",
+      "pages": [
+        "blog-winnipeg-must-sees.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Shark Club Gaming Centre",
+      "address": "",
+      "pages": [
+        "blog-streetheart-new-years-eve-winnipeg.html"
+      ],
+      "status": "temporarily_closed",
+      "last_verified": "2026-12-22"
     }
   ]
 }

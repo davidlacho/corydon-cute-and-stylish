@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-must-sees.html
 - blog-winnipeg-north-end-history-food.html
 - blog-winnipeg-perogies-ukrainian-food.html
 - blog-winnipeg-pride.html
@@ -64,6 +63,8 @@ last because they are partly covered.
 - blog-winnipeg-vietnamese-pho-guide.html
 
 ## Swept
+
+- blog-winnipeg-must-sees.html (2026-12-22)
 
 - blog-winnipeg-murals.html (2026-12-21, names no commercial business; nothing added)
 - blog-winnipeg-middle-eastern-food-guide.html (2026-12-20; four restaurants added as unverified 2026-01-01 entries, all with no address because the post names only the street each is on: The Falafel Place on Corydon Avenue, Les Saj on St James Street, Yafa Cafe on Portage Avenue in St. James and Ramallah Cafe on Pembina Highway.)

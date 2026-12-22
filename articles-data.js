@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-streetheart-new-years-eve-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-22",
+    "title": "Streetheart Winnipeg New Year's Eve 2026: Dec 31 Tickets",
+    "image": "images/streetheart-stage-lights.jpg",
+    "imageAlt": "Microphone stands, drums and keyboards on an empty stage under blue light and haze before a rock show",
+    "description": "Streetheart plays Club Regent Event Centre on Thursday, December 31, 2026. Doors 7 p.m., show 8 p.m., tickets from $44, and how it weighs against The Forks.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>December 22, 2026</span>"
+  },
+  {
     "url": "/blog-wso-barbie-in-concert-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-21",

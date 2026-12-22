@@ -7,6 +7,117 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-22
+
+**Part 1, businesses verified (6, the stalest batch: the two `2026-11-18`
+entries and the four oldest `2026-11-19` ones).** Five trading, one still
+closed. All six stamped 2026-12-22. No page needed correcting for this batch.
+
+- **H. P. Tergesen & Sons, 82 First Avenue, Gimli: open.** A CP24 feature on
+  Manitoba general stores dated September 12, 2026 has the store trading at the
+  corner of 1st Avenue and Centre Street under Stefan Tergesen, the
+  fourth-generation owner, with his mother still running the bookstore section.
+  He is thinking about retirement but is not selling.
+  `blog-icelandic-festival-gimli.html` quotes no hours and says only that the
+  store has traded since January 1, 1899, which the article confirms.
+- **Ship & Plough, 42 Centre St, Gimli: open.** Its Tripadvisor page is current
+  for 2026 with posted hours and no permanently-closed flag, and a reviewer
+  visiting in late September noted that the pub stayed open while the rest of
+  Gimli closed for the winter. Songkick lists 36 past concerts at the venue, the
+  most recent on October 25, 2026. Listings disagree on hours, so none were
+  taken; the page already tells readers to phone ahead, which stands.
+- **Kum Koon Garden, 257 King St: open.** kumkoongarden.com loads and gives the
+  King Street address, the line 204-943-4655 and hours of Tuesday to Sunday,
+  11 a.m. to 10 p.m. The site carries a 2017 copyright notice, so the hours were
+  not copied onto any page. Neither `blog-restaurants.html` nor
+  `blog-winnipeg-chinatown-guide.html` quotes hours; both stand.
+- **Luda's Deli, 410 Aberdeen Ave: open.** Carried at the Aberdeen Avenue address
+  across current listings with no closure flag. A 2024 write-up describes it as a
+  cash-only breakfast and lunch diner, open Monday to Saturday in winter; that
+  was not added to the page, since the source is two years old.
+  `blog-best-places-nearby-winnipeg.html` names no hours.
+- **MAKE Coffee + Stuff, 751 Corydon Ave: still closed.** Nothing published since
+  the closure was recorded suggests it has reopened; the only listings that show
+  it trading are undated directory pages. Status left as `closed`. The business
+  was already removed from `blog-best-places-nearby-winnipeg.html`, so no page
+  change was needed.
+- **Manoomin Restaurant, 460 Madison St: open.** Travel Manitoba's April 2026
+  piece on Indigenous dining has it trading inside the Wyndham Garden on Long
+  Plain First Nation land, with Chef Jennifer Ballantyne still leading the
+  kitchen. Listings disagree on hours, so none were taken;
+  `blog-indigenous-winnipeg.html` quotes none.
+
+**Ledger backfill sweep: `blog-winnipeg-must-sees.html`.** Two businesses added
+(Thermea Spa Village Winnipeg and its restaurant Restö, both unverified at
+`2026-01-01` as the sweep rule requires), and the post's filename appended to
+Gather Craft Kitchen & Bar and the Park Café. Moved to "Swept". The ledger now
+holds 328 businesses.
+
+**Part 2, new post: `blog-streetheart-new-years-eve-winnipeg.html`,
+"Streetheart Winnipeg New Year's Eve 2026: Dec 31 Tickets".** First entry of the
+Events queue, taken as written and inside its own "worth writing only on a run
+before December 30" window. No rollover was due and the Refresh queue is empty,
+so the every-third-run refresh rule was skipped. Form: **comparison**, the
+December 31 show set against New Year's Eve at The Forks, which the queue entry
+itself asked for; the last three posts were host's notes, walk and explainer, so
+comparison was free. The deciding fact is that both start at 8 p.m. at opposite
+ends of the city.
+
+Everything on the page comes from the operator's own entertainment and event
+pages at casinosofwinnipeg.com, read today: Thursday December 31, 2026, doors
+7 p.m., show 8 p.m., all ages, tickets starting at $44.00 plus taxes and fees,
+on sale since September 17, 2026 through Ticketmaster. **The strike caveat the
+queue entry required was re-read today** and has not moved: the casinos are
+closed from December 17 "until further notice" while the Event Centre keeps
+running concerts, so the post tells readers to eat before they travel instead of
+counting on a table inside the building. Door rules are linked to the JD Fortune
+post rather than repeated. Free New Year's Eve transit is written as "in recent
+years" only, because the City of Winnipeg has not yet published a 2026 release;
+the most recent on file is the December 22, 2025 one. No drive or walk time from
+the house to Club Regent appears anywhere on the page, since that venue is not in
+the verified distance table. Sources in `post-sources.md`.
+
+Registered through the full checklist: `articles-data.js`, `articles_data.json`,
+the `blog.html` `blogPost` JSON-LD, `sitemap.xml`, `apply-chrome.py`,
+`build-blog-index.py` (222 guides) and `update-llms.py` (222 posts).
+`check-blog-listing.py` prints OK. Ledger: Shark Club Gaming Centre added; Club
+Regent Event Centre, Club Regent Casino, McPhillips Station Casino and Toukies
+Restaurant & Bar gained the new filename.
+
+**Part 2b, events calendar.** One confirmed entry added, Streetheart at Club
+Regent on December 31. One ordering fault fixed: the Candlelight Vivaldi and
+Valentine's entry for February 12, 2027 sat after a February 13 entry, which
+`update-events.py --check` had been warning about; the whole array was re-sorted
+by `start`. 134 entries, 110 upcoming, 89 confirmed in the JSON-LD.
+
+- **Stale entries (24).** All of them ended within the last 24 days, so none has
+  passed the 30-day removal threshold yet. The oldest, Candlelight: Hans Zimmer,
+  ended November 28 and falls due on the next run or the one after. Nothing
+  removed this run.
+- **Typical entries starting within 60 days (4), all checked.** A Maze in Corn's
+  own site now says the snow maze "Opens: mid January 2027" and The Den opens in
+  February, which is still a window rather than a date, so that entry stays
+  `typical` at January 15. theforks.com says nothing yet about the Arctic Glacier
+  Winter Park season, the Nestaweya River Trail opening or the warming huts, and
+  its calendar currently runs only to January 2, so those three stay `typical`
+  too. Nothing was confirmed on a guess.
+- **Queue refill: nothing new added.** Canada Life Centre and Burton Cummings
+  Theatre were both read for January 5 to February 20, 2027, and every event
+  listed already has a post and a calendar entry (Hilary Duff, Simple Plan,
+  Nurse John, Dexter and the Moonrocks, Dropkick Murphys, the Ram Motorsports
+  Spectacular, Guns N' Hoses, Phoebe Bridgers, Air Supply). centennialconcerthall.com
+  answered 403 again. The Forks' calendar runs only to January 2 and its one
+  January item, a matcha pop-up, is the kind of small recurring thing the
+  playbook says to skip.
+- **The `new-years-day-at-the-forks` queue entry is unblocked after six skips.**
+  theforks.com loaded normally today and its January 1, 2027 listing now gives a
+  start time, an end time and an admission rule: Friday January 1, 11 a.m. to
+  10 p.m., The Forks Market, free and family-friendly. That is what the six
+  earlier attempts were missing, so the post can be written on a coming run. The
+  queue entry has been annotated with today's reading.
+
+---
+
 ## 2026-12-21
 
 **Part 1, businesses verified (6, the stalest batch: the four `2026-01-01`

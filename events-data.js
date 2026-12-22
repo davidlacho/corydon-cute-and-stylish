@@ -328,6 +328,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Streetheart at Club Regent",
+      "url": "/blog-streetheart-new-years-eve-winnipeg.html",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time": "8 p.m., doors 7 p.m.",
+      "venue": "Club Regent Event Centre, 1425 Regent Ave W",
+      "status": "confirmed"
+    },
+    {
       "title": "New Year's Eve at The Forks",
       "url": "/blog-new-years-eve-the-forks.html",
       "start": "2026-12-31",
@@ -478,14 +487,6 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Snow maze at A Maze in Corn",
-      "url": "/blog-snow-maze-st-adolphe.html",
-      "start": "2027-01-15",
-      "end": "2027-03-14",
-      "venue": "St. Adolphe",
-      "status": "typical"
-    },
-    {
       "title": "JD Fortune Rocks INXS",
       "url": "/blog-club-regent-jd-fortune-inxs-winnipeg.html",
       "start": "2027-01-15",
@@ -493,6 +494,14 @@ const EVENTS_DATA = [
       "time": "8 p.m., doors 7 p.m.",
       "venue": "Club Regent Event Centre, 1425 Regent Ave W",
       "status": "confirmed"
+    },
+    {
+      "title": "Snow maze at A Maze in Corn",
+      "url": "/blog-snow-maze-st-adolphe.html",
+      "start": "2027-01-15",
+      "end": "2027-03-14",
+      "venue": "St. Adolphe",
+      "status": "typical"
     },
     {
       "title": "The Incredibly Hip and The Stoneheads",
@@ -725,12 +734,12 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Barbie The Movie: In Concert",
-      "url": "/blog-wso-barbie-in-concert-winnipeg.html",
-      "start": "2027-02-13",
-      "end": "2027-02-13",
-      "time": "7:30 p.m.",
-      "venue": "Centennial Concert Hall, 555 Main St",
+      "title": "Guns N' Hoses Charity Hockey Challenge",
+      "url": "/blog-guns-n-hoses-winnipeg.html",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "time": "6:30 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
       "status": "confirmed"
     },
     {
@@ -743,20 +752,20 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Guns N' Hoses Charity Hockey Challenge",
-      "url": "/blog-guns-n-hoses-winnipeg.html",
-      "start": "2027-02-12",
-      "end": "2027-02-12",
-      "time": "6:30 p.m.",
-      "venue": "Canada Life Centre, 300 Portage Ave",
-      "status": "confirmed"
-    },
-    {
       "title": "Festival du Voyageur",
       "url": "/blog-festival-du-voyageur.html",
       "start": "2027-02-12",
       "end": "2027-02-21",
       "venue": "Whittier Park, St. Boniface",
+      "status": "confirmed"
+    },
+    {
+      "title": "Barbie The Movie: In Concert",
+      "url": "/blog-wso-barbie-in-concert-winnipeg.html",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "time": "7:30 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
       "status": "confirmed"
     },
     {

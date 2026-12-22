@@ -10,6 +10,12 @@
         <priority>1.0</priority>
     </url>
     <url>
+        <loc>https://staywinnipeg.ca/blog-streetheart-new-years-eve-winnipeg.html</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://staywinnipeg.ca/blog-wso-barbie-in-concert-winnipeg.html</loc>
         <lastmod>2026-12-21</lastmod>
         <changefreq>monthly</changefreq>
@@ -737,7 +743,7 @@
     </url>
     <url>
         <loc>https://staywinnipeg.ca/events.html</loc>
-        <lastmod>2026-12-21</lastmod>
+        <lastmod>2026-12-22</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
     </url>
