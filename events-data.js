@@ -776,6 +776,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Video Game Music + Speedrun Live",
+      "url": "/blog-wso-symphonic-speedrun-winnipeg.html",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "time": "7:30 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
       "title": "Classic Albums Live: Van Halen 1984",
       "url": "/blog-classic-albums-live-van-halen-winnipeg.html",
       "start": "2027-02-22",

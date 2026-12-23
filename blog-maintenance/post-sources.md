@@ -17,6 +17,52 @@ Newest first.
 ---
 
 
+## blog-wso-symphonic-speedrun-winnipeg.html (published 2026-12-23)
+
+- **Concert facts.** The Winnipeg Symphony Orchestra's own event page,
+  wso.ca/whats-on/sp5-symphonic-speedrun/, read 2026-12-23: the show is titled
+  "Video Game Music + Speedrun Live", "Wed Feb 17 2027, 7:30 pm", venue
+  "Centennial Concert Hall", series "Specials", Evan Mitchell conducting and
+  yujene credited as speedrunner. The page names music from Undertale, Final
+  Fantasy and Mega Man and "a live orchestral speedrun of the indie hit Celeste",
+  and describes the format as "part concert, part live esports match" with the
+  gameplay projected above the orchestra and the musicians performing "in sync
+  with the action on screen". **No face-value price is printed anywhere on that
+  page**, only a "Book tickets" link, so none is quoted on ours; the box office
+  number 204-949-3999 in the page footer is given instead. The hall address, 555
+  Main Street, is not on the WSO page (it links to a directions page) and is
+  taken from the site's existing Concert Hall posts.
+
+- **Sunset.** 5:50 p.m. CST on 2027-02-17 at 49.8951 N, 97.1384 W, from the
+  sunrise-sunset.org API, queried 2026-12-23. Sunrise the same day is 7:34 a.m.
+  The post states the sunset only, as "about 5:50 p.m.".
+
+- **Carried over from existing pages, not re-sourced today.** The 2,305-seat
+  capacity of the Centennial Concert Hall, the transit routes at the Concert Hall
+  and City Hall stops (FX2, FX3, F8, D16, 43), the closed Rupert Avenue approach
+  and the Lily Avenue parkade entrance all come from
+  blog-simon-garfunkel-story-winnipeg.html and
+  blog-wso-barbie-in-concert-winnipeg.html, which sourced them when they were
+  written. Parkade rates, clearance and box-office hours are deliberately not
+  repeated on the new page; it links to the Simon and Garfunkel page for them.
+
+- **Dates of the surrounding events** are the site's own existing pages:
+  Festival du Voyageur February 12 to 21, 2027 (blog-festival-du-voyageur.html)
+  and the Winnipeg Real to Reel Film Festival February 16 to 21, 2027 on Gateway
+  Road (blog-winnipeg-real-to-reel-film-festival.html). Symphonic Floyd on
+  February 19 and 20, 2027 was confirmed on wso.ca by the 2026-12-15 run.
+
+- **Image.** Unsplash photo-1705910308295-439693a18f50 by Rohan Krishnan,
+  published 2024-01-22, described by Unsplash as "a close up of a video game
+  controller" (a PS5 DualSense). Downloaded 2026-12-23, centre-cropped to 3:2 and
+  saved at 1200x800 as images/wso-symphonic-speedrun-game-controller.jpg. Checked
+  unused across articles-data.js, articles_data.json and blog.html before use,
+  and viewed. unsplash.com itself still refuses curl; the photo page was read
+  through WebFetch and images.unsplash.com served the file at 200.
+
+---
+
+
 ## blog-streetheart-new-years-eve-winnipeg.html (published 2026-12-22)
 
 - **Date, times, price, on-sale, age rule and band copy.** casinosofwinnipeg.com,

@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-wso-symphonic-speedrun-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-23",
+    "title": "WSO Video Game Music Winnipeg 2027: Feb 17 Speedrun Live",
+    "image": "images/wso-symphonic-speedrun-game-controller.jpg",
+    "imageAlt": "Close-up of a white game controller, its thumbstick and face buttons in focus against a blurred wooden stand",
+    "description": "Video Game Music + Speedrun Live plays the Centennial Concert Hall on Wednesday February 17, 2027 at 7:30 p.m., with a live orchestral speedrun of Celeste.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 23, 2026</span>"
+  },
+  {
     "url": "/blog-streetheart-new-years-eve-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-22",

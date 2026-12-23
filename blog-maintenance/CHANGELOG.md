@@ -7,6 +7,106 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-23
+
+**Part 1, businesses verified (6, the stalest batch: the two `2026-01-01`
+backfill entries from the 2026-12-22 Thermea sweep, plus the four oldest
+`2026-11-19` ones).** Five trading, one still closed. All six stamped
+2026-12-23, two blank addresses filled, and one rename corrected on the page
+that carried it.
+
+- **Thermea Spa Village Winnipeg, 775 Crescent Dr: open.** thermea.com's own
+  Winnipeg pages load and take bookings, carry a "Give More, Get More" offer
+  running through December 25 and blog posts dated December 2026, and show no
+  closure notice. The contact page gives the Crescent Drive address and daily
+  hours of 8:30 a.m. to 10 p.m.; those hours were not put on any page, because
+  they sit three days before a public holiday and nothing states holiday
+  opening. Address added to the ledger.
+- **Le Resto (Thermea Spa Village), 775 Crescent Dr: open, and renamed.** The
+  spa's own Winnipeg restaurants page lists exactly two rooms, **Le Resto**
+  (described as field-to-table local gastronomy) and the **Biergarden**. The
+  name "Restö" appears only in a 2016 listing. `blog-winnipeg-must-sees.html`
+  still said "you can eat in your robe at Restö"; it now reads "at Le Resto,
+  the spa's own restaurant". Ledger entry renamed and the address filled. This
+  is the only page correction the batch produced.
+- **Marion Street Eatery, 393 Marion St: still closed.** CTV Winnipeg's report
+  of the closure stands and a directory listing carries a permanently-closed
+  flag. Both pages that name it, `blog-restaurants.html` and
+  `blog-winnipeg-brunch-breakfast.html`, already name it only as the room
+  Roasted Nomad took over "until it closed", which is correct and was left
+  alone.
+- **Old Gold Vintage Vinyl, 187 Osborne St: open.** Carried at the Osborne
+  Street address with a live phone number, and a 2026 ranking of Winnipeg
+  record shops lists it with 82 Google reviews. No closure flag anywhere.
+  `blog-winnipeg-osborne-village-guide.html` quotes no hours; nothing changed.
+- **Patent 5 Distillery, 108 Alexander Ave: open.** Trading at the Dominion
+  Express building: the Exchange District BIZ carries an October 2025 feature
+  on it and Eventbrite lists future ticketed events at the distillery (a whisky
+  cocktail class and a First Fridays night). Listings disagree on hours, so none
+  were taken; none of the three pages that name it quotes any.
+- **Pauline Bistro (Norwood Hotel), 112 Marion St: open.** Its OpenTable page is
+  current at the Marion Street address with 173 reviews and daily brunch service
+  from 8 a.m. to 2 p.m., and notes free parking in the Norwood Hotel lot. The
+  page already says only that the hotel publishes its hours online, which
+  stands.
+
+**Ledger backfill sweep: `blog-winnipeg-north-end-history-food.html`.** The post
+names one business in ledger scope, Gunn's Bakery at 247 Selkirk Avenue, which
+was already listed; the filename was appended to its `pages`. The Ross House
+Museum is an institution and stays out. Nothing new added, so the ledger still
+holds 328 businesses. Moved to "Swept".
+
+**Part 2, new post: `blog-wso-symphonic-speedrun-winnipeg.html`, "WSO Video
+Game Music Winnipeg 2027: Feb 17 Speedrun Live".** First entry of the Events
+queue, taken as written. No rollover was due and the Refresh queue is empty, so
+the every-third-run refresh rule was skipped. Form: **one-day plan**; the last
+three posts were walk, explainer and comparison, so it was free.
+
+Everything on the page comes from the orchestra's own event page at
+wso.ca/whats-on/sp5-symphonic-speedrun/, read today: Wednesday February 17,
+2027 at 7:30 p.m., Centennial Concert Hall, the Specials series, Evan Mitchell
+conducting, the speedrunner yujene, music from Undertale, Final Fantasy and Mega
+Man, and a live orchestral speedrun of Celeste projected above the orchestra.
+**No face-value price is published** on that listing, only a Book tickets link,
+so none is quoted and the box office line 204-949-3999 is given instead. The one
+figure sourced fresh today is the February 17 sunset, 5:50 p.m., which the plan
+is built around. Parkade rates, clearance and box-office hours are linked to
+`blog-simon-garfunkel-story-winnipeg.html` rather than repeated, and the
+Festival du Voyageur and Real to Reel overlaps are linked to their own pages.
+The post names no commercial business, so the ledger gained nothing from it.
+Sources in `post-sources.md`.
+
+Registered through the full checklist: `articles-data.js`, `articles_data.json`,
+the `blog.html` `blogPost` JSON-LD, `sitemap.xml`, `apply-chrome.py`,
+`build-blog-index.py` (223 guides) and `update-llms.py` (223 posts).
+`check-blog-listing.py` prints OK.
+
+**Part 2b, events calendar.** One confirmed entry added, Video Game Music +
+Speedrun Live at the Centennial Concert Hall on February 17. 135 entries, 111
+upcoming, 90 confirmed in the JSON-LD. No validation problems.
+
+- **Stale entries (24).** The oldest, Candlelight: Hans Zimmer, ended November
+  28, which is 25 days ago, so nothing has passed the 30-day removal threshold
+  yet. It falls due around December 28. Nothing removed this run.
+- **Typical entries starting within 60 days (3), all checked.** cornmaze.ca
+  still gives only "Opens: mid January 2027" for the snow maze and "Opens
+  February 2027" for The Den, so that entry stays `typical` at January 15.
+  theforks.com/events loaded normally but still publishes no opening date for
+  the Nestaweya River Trail skating season or the Warming Huts, and does not
+  mention the Arctic Glacier Winter Park at all, so both stay `typical`.
+  Nothing was confirmed on a guess.
+- **Queue refill: nothing new added.** wso.ca's own season listing was read for
+  every event between January 6 and February 17, 2027 and each one already has
+  a post (M is for Music, From the Inside Out, Beethoven and Sibelius, Barbie In
+  Concert, this speedrun night); the orchestra's next uncovered dates are
+  February 25 and later, which the queue already reaches. A general search for
+  January 2027 turned up only Candlelight nights at the Crescent Arts Centre,
+  which `blog-candlelight-concerts-winnipeg.html` already covers, and a Japanese
+  New Year open house that no organiser has announced for 2027, so it was not
+  added. centennialconcerthall.com answered 403 again.
+
+---
+
 ## 2026-12-22
 
 **Part 1, businesses verified (6, the stalest batch: the two `2026-11-18`
