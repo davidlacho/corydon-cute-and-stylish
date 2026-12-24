@@ -708,7 +708,8 @@
       "name": "Luda's Deli",
       "address": "410 Aberdeen Ave",
       "pages": [
-        "blog-best-places-nearby-winnipeg.html"
+        "blog-best-places-nearby-winnipeg.html",
+        "blog-winnipeg-perogies-ukrainian-food.html"
       ],
       "status": "open",
       "last_verified": "2026-12-22"
@@ -833,7 +834,7 @@
         "blog-winnipeg-tours.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-24"
     },
     {
       "name": "Pho Hoang",
@@ -871,7 +872,7 @@
         "blog-winnipeg-pizza-guide.html"
       ],
       "status": "closed",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-24"
     },
     {
       "name": "Red River Co-op Food Store",
@@ -1284,7 +1285,7 @@
         "blog-bali-nyaman.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-24"
     },
     {
       "name": "Milu by Nook (Canggu)",
@@ -1293,7 +1294,7 @@
         "blog-bali-nyaman.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-24"
     },
     {
       "name": "Cafe Cinta (Canggu)",
@@ -1338,7 +1339,7 @@
         "blog-budapest-caving.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-24"
     },
     {
       "name": "Winnipeg Christmas Market (Signatures Shows)",
@@ -1347,7 +1348,7 @@
         "blog-winnipeg-holiday-markets.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-19"
+      "last_verified": "2026-12-24"
     },
     {
       "name": "Third + Bird",
@@ -3082,7 +3083,8 @@
       "name": "Royal Albert Arms Hotel",
       "address": "48 Albert St",
       "pages": [
-        "blog-classic-albums-live-van-halen-winnipeg.html"
+        "blog-classic-albums-live-van-halen-winnipeg.html",
+        "blog-winnipeg-perogies-ukrainian-food.html"
       ],
       "status": "open",
       "last_verified": "2026-12-20"
@@ -3113,6 +3115,15 @@
       ],
       "status": "temporarily_closed",
       "last_verified": "2026-12-22"
+    },
+    {
+      "name": "Alycia's",
+      "address": "48 Albert St (Royal Albert Arms)",
+      "pages": [
+        "blog-winnipeg-perogies-ukrainian-food.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
     }
   ]
 }

@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-perogies-ukrainian-food.html
 - blog-winnipeg-pride.html
 - blog-winnipeg-seasons-guide.html
 - blog-winnipeg-shopping-districts.html
@@ -63,6 +62,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-perogies-ukrainian-food.html (2026-12-24)
 - blog-winnipeg-north-end-history-food.html (2026-12-23)
 
 - blog-winnipeg-must-sees.html (2026-12-22)

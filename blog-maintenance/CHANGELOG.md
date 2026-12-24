@@ -7,6 +7,96 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-24
+
+**Part 1, businesses verified (6, the stalest batch, all dated 2026-11-19).**
+All six confirmed, no page corrections needed, and all six stamped 2026-12-24.
+
+- **Pedal Pub Winnipeg: open.** pedalpub.com/winnipeg is live with its Winnipeg
+  routes (the Exchange District tour), a how-it-works page, a gift-card page and
+  a booking line, 204-995-5777. Listings disagree on seat prices, so none was
+  taken; `blog-winnipeg-tours.html` quotes no price or hours and was left alone.
+  Address left blank: the published meeting point is a parking lot near
+  Waterfront Drive and Lombard Avenue, which is not the operator's address.
+- **Rebel Pizza, 110-245 Vermillion Rd: still closed.** Nothing has reopened it.
+  A directory listing for the McPhillips Street location carries a user
+  "report as closed" prompt and a "RIP REBEL PIZZA" review, and the Vermillion
+  Road listing was last updated in 2022. `blog-winnipeg-pizza-guide.html` no
+  longer names it at all, so there was nothing to correct.
+- **Milk & Madu (Canggu), Jl. Pantai Berawa No. 52: open.** Carried on Chope at
+  the Berawa address with daily hours (listings give 7 a.m. and 7.30 a.m. opens,
+  so none was taken) and named in a 2026 Bali restaurant guide.
+  `blog-bali-nyaman.html` names it in passing and quotes nothing.
+- **Milu by Nook (Canggu), Jl. Pantai Berawa: open.** Listed daily 8 a.m. to
+  11 p.m. at Jl Pantai Berawa No 99X by The Honeycombers; the ledger address
+  (No. 90 XO) and the listings disagree, so the ledger was left as it stands
+  rather than overwritten on a directory's word.
+- **Adventure Caving Bt. (Budapest): open.** Still named as the host operator on
+  the Pálvölgyi cave tours, with reviews as recent as May 2026 and live booking
+  on several platforms. Prices differ by reseller, so none was taken;
+  `blog-budapest-caving.html` quotes none.
+- **Winnipeg Christmas Market (Signatures Shows), 375 York Ave: open.** The
+  2026 edition ran November 26 to 29 at the RBC Convention Centre, which is
+  exactly what `blog-winnipeg-holiday-markets.html` says, and the organiser's
+  merchant application for the same four days is live. Nothing changed.
+
+**Ledger backfill sweep: `blog-winnipeg-perogies-ukrainian-food.html`.** Three
+businesses in scope. Luda's Deli (410 Aberdeen Ave) and the Royal Albert Arms
+Hotel (48 Albert St) were already listed and gained this filename;
+**Alycia's**, now operating out of the Royal Albert Arms, was missing and was
+added at `last_verified: 2026-01-01` since this run did not verify it. Oseredok
+and the Ukrainian Labour Temple are institutions and stay out. The ledger now
+holds 329 businesses. Moved to "Swept".
+
+**Part 2, new post: `blog-wso-symphonic-floyd-winnipeg.html`, "Symphonic Floyd
+Winnipeg 2027: Feb 19 and 20 Tickets".** First entry of the Events queue, taken
+as written; no rollover was due and the Refresh queue is still empty, so the
+every-third-run refresh rule was skipped. Form is a **ranked short list**, six
+entries ordered by how much each decides the evening, which the rotation rule
+allowed (the last three were one-day plan, comparison and explainer). Every
+fact on the page comes off the orchestra's own event page at
+wso.ca/whats-on/p3-symphonic-floyd/, read today: Friday February 19 and
+Saturday February 20, 2027, both 7:30 p.m., Centennial Concert Hall, Bradley
+Thachuk conducting, Gravel Museum Music as the band, music from *The Wall* and
+other Pink Floyd songs for full orchestra and full band, in the MB Liquor Mart
+Live at the WSO series. **No face value is printed there, so none is quoted.**
+Sunset times (5:53 p.m. on the 19th, 5:55 p.m. on the 20th) came from
+api.sunrise-sunset.org; two sunset websites rendered an hour off and were
+discarded, which is noted in `post-sources.md`. Hero is an Unsplash close-up of
+a brass trumpet bell against black, saved as
+`images/wso-symphonic-floyd-brass.jpg`, checked unused across the site.
+**One error caught in the editing pass:** a draft sentence put Classic Albums
+Live's February 22 *1984* show at the Burton Cummings Theatre; it is at the
+Centennial Concert Hall, and the sentence was corrected before committing.
+No ledger entries were added, since the post names only the hall and the
+orchestra, both institutions.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no structural
+problems: 135 entries, 111 upcoming, 24 stale, and none of the stale ones is
+yet more than 30 days past, so none was removed. Three `typical` entries start
+within 60 days and all three were checked: cornmaze.ca says the snow maze opens
+"mid-January 2027" with no exact date, so its entry stays `typical` at
+2027-01-15, and theforks.com returned a bot-verification page rather than the
+Nestaweya River Trail content, so the river trail and warming-hut entries stay
+`typical` as well. Two entries added for the new post, February 19 and 20,
+both `confirmed`. **Nothing added to the events queue this run:** the Canada
+Life Centre calendar for January 7 to February 18 lists Hilary Duff, Simple
+Plan, the Ram Motorsports Spectacular and Guns N' Hoses, all of which already
+have posts or calendar entries, and the Burton Cummings Theatre calendar for
+the same window lists Nurse John, Dexter and the Moonrocks and Dropkick
+Murphys, which have a post or a queue entry each. centennialconcerthall.com
+answers 403 to `WebFetch`, which is worth knowing for later runs but did not
+block this one, since the orchestra publishes its own dates.
+
+**Files changed:** `blog-wso-symphonic-floyd-winnipeg.html` (new),
+`images/wso-symphonic-floyd-brass.jpg` (new), `articles-data.js`,
+`articles_data.json`, `blog.html`, `index.html` (guide count), `sitemap.xml`,
+`events-data.js`, `events.html`, `llms.txt`, `blog-maintenance/business-ledger.json`,
+`blog-maintenance/ledger-sweep.md`, `blog-maintenance/post-ideas.md`,
+`blog-maintenance/post-sources.md`, `blog-maintenance/CHANGELOG.md`.
+
+---
+
 ## 2026-12-23
 
 **Part 1, businesses verified (6, the stalest batch: the two `2026-01-01`

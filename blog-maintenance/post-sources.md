@@ -17,6 +17,39 @@ Newest first.
 ---
 
 
+## blog-wso-symphonic-floyd-winnipeg.html (published 2026-12-24)
+
+- **Dates, time, venue, conductor, band and series:** the Winnipeg Symphony
+  Orchestra's own event page, wso.ca/whats-on/p3-symphonic-floyd/, read
+  2026-12-24. Friday February 19 and Saturday February 20, 2027, both 7:30 p.m.,
+  Centennial Concert Hall; Bradley Thachuk conducting; Gravel Museum Music as the
+  band; music from *The Wall* and other Pink Floyd songs for full orchestra and
+  full band; filed in the MB Liquor Mart Live at the WSO series.
+- **Price: none quoted, deliberately.** The orchestra's page prints no face value,
+  only a Book tickets link, so the post says the number comes off the booking page.
+- **Box office line 204-949-3999, the 2,305-seat capacity, the Concert Hall and
+  City Hall stops, routes FX2, FX3, F8, D16 and 43, and the 820 m / ten-minute
+  walk north on Main Street from Portage and Main** are carried over from
+  `blog-wso-barbie-in-concert-winnipeg.html` (2026-12-21), which sourced them;
+  nothing about them was restated beyond what that page already establishes. The
+  hall's parkade rates and box-office hours are linked to
+  `blog-simon-garfunkel-story-winnipeg.html` rather than repeated.
+- **Festival du Voyageur, February 12 to 21, 2027** is the confirmed entry already
+  in `events-data.js` and on `blog-festival-du-voyageur.html`.
+- **Daylight:** api.sunrise-sunset.org for 49.8951, -97.1384, read 2026-12-24.
+  Sunset 23:53:41 UTC on 2027-02-19 and 23:55:23 UTC on 2027-02-20, which is
+  5:53 p.m. and 5:55 p.m. CST. Worth recording: the sunrise-sunset.org and
+  timeanddate.com pages both rendered 6:53 p.m. for February 19 when fetched,
+  an hour off, so the API figure was used instead.
+- **Venue correction caught before publishing:** a draft sentence placed Classic
+  Albums Live's February 22 *1984* show at the Burton Cummings Theatre. The post
+  `blog-classic-albums-live-van-halen-winnipeg.html` and `events-data.js` both put
+  it at the Centennial Concert Hall, 555 Main St. Corrected.
+- **No ledger entries added.** The post names the Centennial Concert Hall and the
+  orchestra, both institutions, and no business in ledger scope.
+
+---
+
 ## blog-wso-symphonic-speedrun-winnipeg.html (published 2026-12-23)
 
 - **Concert facts.** The Winnipeg Symphony Orchestra's own event page,

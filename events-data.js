@@ -785,6 +785,24 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Symphonic Floyd",
+      "url": "/blog-wso-symphonic-floyd-winnipeg.html",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "time": "7:30 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
+      "title": "Symphonic Floyd",
+      "url": "/blog-wso-symphonic-floyd-winnipeg.html",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "time": "7:30 p.m.",
+      "venue": "Centennial Concert Hall, 555 Main St",
+      "status": "confirmed"
+    },
+    {
       "title": "Classic Albums Live: Van Halen 1984",
       "url": "/blog-classic-albums-live-van-halen-winnipeg.html",
       "start": "2027-02-22",
