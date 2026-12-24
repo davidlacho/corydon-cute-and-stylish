@@ -88,6 +88,19 @@ Murphys, which have a post or a queue entry each. centennialconcerthall.com
 answers 403 to `WebFetch`, which is worth knowing for later runs but did not
 block this one, since the orchestra publishes its own dates.
 
+**Pa11y and deploy.** Pushed to `main` as 45c6c67; the GitHub Pages
+build-and-deployment run for that commit finished successfully and all four
+changed pages return 200 live, with the new post's card on `blog.html`, its
+title serving correctly, the February 19 and 20 entries on `events.html` and the
+homepage guide count at 224. `pa11y --standard WCAG2AA` run after the deploy on
+`blog-wso-symphonic-floyd-winnipeg.html`, `blog.html`, `events.html` and the
+homepage: four pages checked, four passed, no issues found, no retests needed.
+Pa11y again needed `--config` with `chromeLaunchConfig` carrying `--no-sandbox`
+and the sandbox's Chromium at `/opt/pw-browsers/chromium`. The sandbox started
+this run on a session branch, `claude/dazzling-mayer-qoor9e`, which held nothing
+`main` lacked; the work was committed on `main` and the branch deleted locally.
+`origin/main` is the only remote branch.
+
 **Files changed:** `blog-wso-symphonic-floyd-winnipeg.html` (new),
 `images/wso-symphonic-floyd-brass.jpg` (new), `articles-data.js`,
 `articles_data.json`, `blog.html`, `index.html` (guide count), `sitemap.xml`,
