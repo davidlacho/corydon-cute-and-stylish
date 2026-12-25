@@ -16,6 +16,48 @@ Newest first.
 
 ---
 
+## blog-new-years-eve-the-forks.html (refreshed 2026-12-25)
+
+Refresh added the January 1, 2027 hours and retitled the page. Sources read
+2026-12-25:
+
+- **January 1, 2027 at The Forks: Friday January 1, 11 a.m. to 10 p.m., venue
+  The Forks Market, free, described as free family-friendly programming, with no
+  named activities and no programme published.** theforks.com/events, the site's
+  own events calendar. Six earlier runs (2026-12-06 to 2026-12-11) found the same
+  listing with no start time and no admission rule; both appeared by 2026-12-22
+  and were still there today. The detail page under /events/ and the winter
+  activities page both returned the site's bot-check interstitial today, so only
+  the calendar listing could be read.
+- **The Forks Market building hours, 7 a.m. to 10 p.m. daily, with December 31
+  and January 1 listed as regular hours.** Same calendar page.
+- **January 1, 2027 daylight in Winnipeg: sunrise 8:26 a.m., sunset 4:37 p.m.,
+  day length 8 h 11 min.** api.sunrise-sunset.org for 49.8951, -97.1384, returned
+  in UTC and converted to CST. The same API was used for the 2026-12-24 post after
+  two sunset websites rendered an hour off.
+- Everything already on the page about December 31, 2026 (the 8 p.m. fireworks,
+  the Arctic Glacier Winter Park rinks and rental prices, the free-transit
+  window, the 38 Salter and the D19) is unchanged from the 2026-12-06 refresh and
+  was not re-sourced today.
+
+Not carried onto the page: a Maro Matcha pop-up in Unit 133 of the market,
+December 29 to January 2, 10 a.m. to 8 p.m., on the same calendar. Left out
+because a pop-up that ends January 2 would need a permanent ledger entry and
+would be wrong on the page three days later.
+
+## blog-winnipeg-holiday-markets.html (corrected 2026-12-25)
+
+Part 1 page correction, not a refresh. The Christkindlmarkt entry said
+"November 28 and 29" and "Two days only". The German Canadian Congress's own
+page, gccmb.ca/christmas-market, gives three days for 2026: Friday November 27
+noon to 8 p.m., Saturday November 28 10 a.m. to 7 p.m., Sunday November 29
+10 a.m. to 4 p.m., at the Mall of Fort Garry Place, "no cover charge, however we
+do ask for a small donation of $2 / visitor". The heading, the hours and the
+donation line on the page now match that. todocanada.ca lists the same
+November 27 to 29 window independently. No 2027 dates are published yet.
+
+---
+
 
 ## blog-wso-symphonic-floyd-winnipeg.html (published 2026-12-24)
 

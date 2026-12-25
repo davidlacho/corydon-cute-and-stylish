@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-pride.html
 - blog-winnipeg-seasons-guide.html
 - blog-winnipeg-shopping-districts.html
 - blog-winnipeg-short-term-rental-compliance.html
@@ -62,6 +61,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-pride.html (2026-12-25). No ledger entries needed: the post names only Pride Winnipeg, the Legislative Building, Blue Cross Park, The Forks and the Rainbow Resource Centre, all institutions or non-profits.
 - blog-winnipeg-perogies-ukrainian-food.html (2026-12-24)
 - blog-winnipeg-north-end-history-food.html (2026-12-23)
 

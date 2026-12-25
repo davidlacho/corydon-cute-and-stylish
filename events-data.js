@@ -345,6 +345,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "New Year's Day at The Forks",
+      "url": "/blog-new-years-eve-the-forks.html",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "11 a.m. to 10 p.m.",
+      "venue": "The Forks Market",
+      "status": "confirmed"
+    },
+    {
       "title": "Manitoba Moose vs Calgary",
       "url": "/blog-manitoba-moose-hockey.html",
       "start": "2027-01-01",

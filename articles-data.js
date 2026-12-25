@@ -736,10 +736,10 @@ const ARTICLES_DATA = [
     "url": "/blog-new-years-eve-the-forks.html",
     "category": "winnipeg",
     "date": "2026-10-01",
-    "title": "New Year's Eve at The Forks 2026: Fireworks and Skating",
+    "title": "New Year's Eve at The Forks 2026: Fireworks and Jan 1 Hours",
     "image": "https://images.unsplash.com/photo-1624705655260-b10fe13fc72f?q=80&w=1200&auto=format&fit=crop",
     "imageAlt": "Fireworks bursting over snow-covered houses at night",
-    "description": "New Year's Eve at The Forks on December 31, 2026: when the fireworks go up, where to skate first, what the buses do after midnight, and how to plan the evening.",
+    "description": "New Year's Eve at The Forks on December 31, 2026: fireworks at 8 p.m., skate rentals, free transit home, then free family programming on January 1 from 11 a.m.",
     "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>October 1, 2026</span>"
   },
   {

@@ -7,6 +7,122 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-25
+
+**Part 1, businesses verified (6, the stalest batch: the `2026-01-01` backfill
+entry from yesterday's perogies sweep plus the five oldest `2026-11-19` ones).**
+Five confirmed trading, one not determinable. All six stamped 2026-12-25, and
+one page corrected.
+
+- **Third + Bird, 3977 Portage Ave: open.** The Red River Ex's own event pages
+  carry its markets and name Third + Bird as the organiser and operator, with
+  the April 17 to 19, 2026 spring market at Exhibition Place, free parking
+  through Gate 2 off Race Track Road and under-12s free.
+  `blog-winnipeg-holiday-markets.html` ranks it second and quotes hours for the
+  November Christmas market, which nothing contradicted. No change.
+- **Scattered Seeds Craft Market, 3977 Portage Ave: open.** Live on the Red
+  River Ex event calendar and on the organiser's own Ticket Tailor pages, with
+  the October 16 to 25, 2026 two-weekend edition and a May 9 to 10 Mother's Day
+  edition. The page's "October 16 to 18 and 23 to 25" matches. Listings disagree
+  on admission ($10 to $12), so no price was taken; the page quotes none.
+- **Christkindlmarkt, 85 Garry St: open, and the page was wrong.** The German
+  Canadian Congress's own page, gccmb.ca/christmas-market, gives **three** days
+  for 2026, not two: Friday November 27 noon to 8 p.m., Saturday November 28
+  10 a.m. to 7 p.m., Sunday November 29 10 a.m. to 4 p.m., at the Mall of Fort
+  Garry Place, with no cover charge and a $2 per visitor donation requested.
+  `blog-winnipeg-holiday-markets.html` said "November 28 and 29" and "Two days
+  only". **Corrected:** the heading now reads November 27 to 29, the Friday
+  evening and its hours are in the paragraph, and the donation rule is stated
+  with the Congress named. `article:modified_time`, `dateModified` and the
+  sitemap `<lastmod>` moved to today.
+- **Roasted Nomad, 393 Marion St: open.** Its own site, theroastednomad.com, is
+  live and states 393 Marion Street, Tuesday to Sunday 8 a.m. to 2:30 p.m., no
+  reservations, with no closure or holiday notice. Tourism Winnipeg still lists
+  it. Nothing on the three pages that name it quotes hours, so no change.
+- **Le Patio 340, 340 Provencher Blvd: open, seasonal.** The CCFM's own page
+  says in as many words that "Patio 340 is currently closed for the 2026 season.
+  See you soon in June 2027!", with Thursday to Saturday 5 p.m. to 1 a.m. and
+  Sunday 3 p.m. to 10 p.m. when running. That is a summer patio shut for winter,
+  not a closure, and the one page that names it
+  (`blog-winnipeg-summer-food-festivals.html`) describes it only as the beer
+  festival's August venue at the Centre culturel franco-manitobain, which is
+  still accurate. No change. Several third-party listings show August 2026
+  events there that the CCFM's own notice contradicts; none was used.
+- **Alycia's, 48 Albert St: UNVERIFIED, status left as it stands.** The evidence
+  conflicts and none of it is current or primary. OpenTable's 2026 page lists a
+  Wednesday-to-Sunday schedule at the Royal Albert Arms and Foursquare lists the
+  same hours, but OpenTable's own wording is "open again soon", which reads as
+  stale; Tripadvisor's Albert Street listing is flagged CLOSED and its newest
+  review is from 2019; the only news coverage is 2018, about the soft opening.
+  No 2026 news, no live site, no recent review. Treated as unchanged and noted
+  unverified per Part 1, step 3. `blog-winnipeg-perogies-ukrainian-food.html`
+  states that the name is back at the Royal Albert Arms and tells the reader to
+  check current hours, and quotes none, so nothing was corrected on a guess.
+  **Owner action worth taking:** a phone call to 204-942-0460 would settle this
+  in a minute and no amount of searching will.
+
+**Ledger backfill sweep: `blog-winnipeg-pride.html`.** No ledger entries needed.
+The post names Pride Winnipeg, the Manitoba Legislative Building, Memorial Park,
+Blue Cross Park, The Forks and the Rainbow Resource Centre at 545 Broadway, all
+institutions or non-profits, and no restaurant, cafe, bar or shop. Moved to
+"Swept". The ledger still holds 329 businesses.
+
+**Part 2, refresh: `blog-new-years-eve-the-forks.html`, retitled "New Year's Eve
+at The Forks 2026: Fireworks and Jan 1 Hours".** The first entry of the Events
+queue was `new-years-day-at-the-forks`, carried since 2026-12-05 and skipped six
+times between 12-06 and 12-11 because The Forks published no start time and no
+admission rule for January 1. Both appeared by 2026-12-22, and the entry's own
+note said the week-before run, today, should settle it one way or the other.
+**Settled as a refresh, not a new post.** theforks.com/events was read today and
+its January 1, 2027 listing gives Friday January 1, 11 a.m. to 10 p.m., venue
+The Forks Market, free, "fun, free, family-friendly programming", and still
+names no single activity. A standalone page resting on four facts would have
+split one search cluster with the existing page, which rule 1 under "Search
+demand" forbids, and the queue entry itself flagged
+`blog-new-years-eve-the-forks.html` as "the better page to extend". So the
+confirmed hours went into that page and the queue entry is deleted.
+
+What changed on it: the title and description now lead with New Year's Eve and
+add the January 1 hours (the December 31 edition is six days away, its busiest
+search week, so **nothing was rolled over to a later year**); the lede states
+both days; the vague "the site has run free family programming on January 1 ...
+in recent years" paragraph was replaced by a `New Year's Day, 11 a.m. to
+10 p.m.` section carrying the confirmed hours, the market building's 7 a.m. to
+10 p.m. on both December 31 and January 1, and January 1 daylight (sunrise
+8:26 a.m., sunset 4:37 p.m., 8 hours 11 minutes) from api.sunrise-sunset.org;
+and the "Before you go" box now covers the January 1 programme too. Slug,
+hero photo and form (one-day plan) unchanged; 1,297 words, still a 6 min read.
+No new post means no form rotation this run. A Maro Matcha pop-up in market
+Unit 133, December 29 to January 2, was on the same calendar and deliberately
+left off the page: it would need a permanent ledger entry and would be wrong
+three days later. No businesses were added to the ledger.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no structural
+problems: 137 entries before the edit, 24 stale, and the oldest stale entry
+(Candlelight: Hans Zimmer, ended 2026-11-28) is 27 days past, so still none is
+over the 30-day removal line. One entry added for the refreshed post, **New
+Year's Day at The Forks, January 1, 2027, 11 a.m. to 10 p.m., The Forks Market,
+`confirmed`**, giving 138 entries and 114 upcoming. The three `typical` entries
+starting within 60 days are the same three as yesterday (Nestaweya River Trail
+2027-01-09, snow maze 2027-01-15, warming huts 2027-01-18) and all three stay
+typical: theforks.com answered its bot-check interstitial on the winter
+activities page today, so neither the river trail nor the huts could be
+re-checked, and cornmaze.ca said "mid-January 2027" with no exact date when read
+yesterday. **Nothing added to the events queue:** January 2027 at Canada Life
+Centre turns up only Hilary Duff on January 30, already covered, the Burton
+Cummings Theatre lists nothing at all in January, and the next new Burton show
+found (Wheeler Walker Jr., April 5, 2027) is far outside the two-to-eight-week
+window.
+
+**Files changed:** `blog-new-years-eve-the-forks.html`,
+`blog-winnipeg-holiday-markets.html`, `articles-data.js`, `articles_data.json`,
+`blog.html`, `sitemap.xml`, `events-data.js`, `events.html`, `llms.txt`,
+`blog-maintenance/business-ledger.json`, `blog-maintenance/ledger-sweep.md`,
+`blog-maintenance/post-ideas.md`, `blog-maintenance/post-sources.md`,
+`blog-maintenance/CHANGELOG.md`.
+
+---
+
 ## 2026-12-24
 
 **Part 1, businesses verified (6, the stalest batch, all dated 2026-11-19).**
