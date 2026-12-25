@@ -114,6 +114,21 @@ Cummings Theatre lists nothing at all in January, and the next new Burton show
 found (Wheeler Walker Jr., April 5, 2027) is far outside the two-to-eight-week
 window.
 
+**Pa11y and deploy.** Pushed to `main` as f3ff326; the GitHub Pages
+build-and-deployment run for that commit finished successfully and all four
+changed pages return 200 live, with the new title serving on
+`blog-new-years-eve-the-forks.html`, its `New Year's Day, 11 a.m. to 10 p.m.`
+section in place, the corrected "November 27 to 29" Christkindlmarkt heading on
+the holiday-markets page, the New Year's Day entry on `events.html` and the
+retitled card on `blog.html`. `pa11y --standard WCAG2AA` run after the deploy on
+all four: four pages checked, four passed, no issues found, no retests needed.
+Pa11y again needed `--config` with `chromeLaunchConfig` carrying `--no-sandbox`
+and the sandbox's Chromium at `/opt/pw-browsers/chromium`. The sandbox started
+this run on a session branch, `claude/dazzling-mayer-gscoba`, which held nothing
+`main` lacked; the work was committed on `main`, the remote copy of the branch
+was already gone and the local one was deleted. `origin/main` is the only
+remote branch.
+
 **Files changed:** `blog-new-years-eve-the-forks.html`,
 `blog-winnipeg-holiday-markets.html`, `articles-data.js`, `articles_data.json`,
 `blog.html`, `sitemap.xml`, `events-data.js`, `events.html`, `llms.txt`,
