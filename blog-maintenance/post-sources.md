@@ -16,6 +16,55 @@ Newest first.
 
 ---
 
+## blog-dexter-and-the-moonrocks-winnipeg.html, published 2026-12-26
+
+- **Date, time, venue.** burtoncummingstheatre.ca/events, read 2026-12-26.
+  Dexter and the Moonrocks, Saturday, February 13, 2027, 8:00 p.m., Burton
+  Cummings Theatre, 364 Smith St. **No face value is printed on that calendar**,
+  only a booking link, so the page quotes no price and says so. The same
+  calendar lists nothing in that room between Nurse John (January 24, 7:00 and
+  9:30 p.m.) and Dropkick Murphys (February 18 and 19), which is the basis for
+  the sentence about the theatre's February gap. The theatre's own copy
+  describes the band as West Texas country, western, grunge and alternative
+  rock; the post does not repeat the genre list.
+- **Not used.** Resale and aggregator listings (Tixel, SeatGeek, Bandsintown,
+  EventWorld) carry a February 2027 Canadian prairie routing for this band. None
+  is a primary source and they disagree, so no other tour date appears on the
+  page.
+- **The night's clashes.** All four come from our own events-data.js, each
+  already a `confirmed` entry sourced on an earlier run: Festival du Voyageur
+  February 12 to 21 at Whittier Park; Barbie The Movie: In Concert at the
+  Centennial Concert Hall, 555 Main St, 7:30 p.m. on February 13 (the second of
+  two nights); Misery at Royal MTC's Tom Hendry Warehouse, 140 Rupert Ave,
+  closing February 13; Thomas Dambo's TROLLS at the Assiniboine Park Zoo, last
+  day February 13. Each is linked to its own post rather than re-described.
+- **Daylight.** api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-02-13, read
+  from the UTC fields and converted to CST: sunrise 7:42 a.m., sunset 5:43:26
+  p.m. (stated as 5:43 p.m.), civil twilight ending 6:16:48 p.m. (stated as
+  "about a quarter past six"), day length 10 hours 1 minute. Cross-checked
+  against an independent NOAA-algorithm calculation, which agreed to the minute
+  and also reproduced the 5:41 p.m. figure for February 12 used by
+  blog-guns-n-hoses-winnipeg.html.
+- **Venue detail not repeated.** Seat count, balcony stairs, Loge wheelchair
+  seating by phone, coat check and bag cap are in
+  blog-trooper-burton-cummings-winnipeg.html and blog-nurse-john-winnipeg.html
+  and are linked, as the queue entry asked.
+- **Transit.** D19 Corydon east into downtown, ending on Kennedy Street just
+  south of Portage Avenue, and F5, F8, D12 and D13 to the venue, carried over
+  from blog-trooper-burton-cummings-winnipeg.html.
+- **Distance from the house.** Only the verified table in AGENT-INSTRUCTIONS.md:
+  Canada Life Centre 3.9 km and about ten minutes by car, and the Corydon Avenue
+  stop about a ten-minute walk. **No drive or walk time to Whittier Park, to the
+  Centennial Concert Hall or to the Burt itself is stated**, because none is in
+  the table.
+- **Image.** Unsplash photo-1588032786045-59cefda005c0 by Aliane Schwartzhaupt,
+  described by Unsplash as "man playing drum set on stage". Downloaded
+  2026-12-26, centre-cropped to 3:2 and saved at 1200x800 as
+  images/dexter-and-the-moonrocks-drum-kit-stage.jpg. Checked unused across
+  articles-data.js, articles_data.json and blog.html before use, and viewed.
+
+---
+
 ## blog-new-years-eve-the-forks.html (refreshed 2026-12-25)
 
 Refresh added the January 1, 2027 hours and retitled the page. Sources read

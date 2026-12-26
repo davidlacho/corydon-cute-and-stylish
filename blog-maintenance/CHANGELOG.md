@@ -7,6 +7,125 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-26
+
+**Part 1, businesses verified (6, the stalest batch: one `2026-11-19` entry and
+the five oldest `2026-11-20` ones).** All six confirmed trading. No page needed
+a correction this run; every claim checked matched its source. All six stamped
+2026-12-26.
+
+- **Heartland Travel: open, and the page is exactly right.** heartlandtravel.ca
+  /winnipeg-tours was read today. Its 2026 Christmas lights listings give two
+  public nights, Wednesday December 16 and Friday December 18, both sold out,
+  6:30 p.m. to 9 p.m., $33 + GST adults and $20 + GST for children 12 and under,
+  and three private charter dates, December 3, 9 and 14, all sold out at $1,599
+  + GST. `blog-winnipeg-christmas-lights-tour.html` states the same two public
+  nights and the same three sold-out private dates, so nothing changed. The
+  Hermetic Code tour no longer appears on that page;
+  `blog-manitoba-legislative-building-tour.html` already tells the reader to
+  check with Heartland rather than assume it is running, which is still the
+  right wording, so it was left alone.
+- **Red River Co-op Food Store, 1120 Grant Ave: open.** A current Grocery Clerk
+  posting for "Red River Co-op at Grant Park Food Store" plus two independent
+  directory listings put the store trading at that address. Directories disagree
+  on hours (one gives 8 a.m. to 9 p.m. Monday to Saturday, another repeats the
+  shopping centre's hours), so **no hours were taken**;
+  `blog-best-places-nearby-winnipeg.html` quotes none and was not touched.
+  redriver.coop still does not resolve from this sandbox, as noted on 2026-11-20.
+- **River Heights Farmers' Market, 1370 Grosvenor Ave: open.** The Corydon
+  Community Centre's own page gives the 2026 season as Fridays, July 3 to
+  September 25, noon to 5 p.m., in the parking lot at 1370 Grosvenor Ave.
+  `blog-farmers-market-near-corydon-airbnb.html` states exactly that, including
+  the organiser. No change.
+- **Roughage Eatery: still `moved`, unverified in detail.** Independent listings
+  agree the kitchen now runs as a pop-up and catering operation rather than a
+  dining room, which is what
+  `blog-winnipeg-vegan-restaurants.html` says. **Nothing found today confirms or
+  contradicts the Club 200 pickup at 190 Garry St**, so that line was left as
+  written; the page already tells the reader to check roughageeatery.ca or call
+  before travelling. Status left at `moved`.
+- **A Maze in Corn, St. Adolphe: open.** cornmaze.ca read today: "Opens: mid
+  January 2027" for the snow maze, sleigh rides Saturday and Sunday 12:30 to
+  4:30 p.m. during snow maze season, no admission price published. No day is
+  named, so the calendar entry stays `typical`.
+- **Kannuk Outfitters: open.** Travel Manitoba's directory and a Guidefitter
+  listing both describe a licensed Lake Winnipeg guide service running guided
+  ice fishing January to April with a starting price of $450, which is what
+  `blog-snow-maze-st-adolphe.html` states. Metis-owned, based in Matlock. No
+  change.
+
+**Ledger backfill sweep.** `blog-winnipeg-seasons-guide.html` swept. It names no
+commercial business at all, only Environment Canada, The Forks, Corydon Avenue
+and three sibling guides, so no entry was added. Moved to "Swept".
+
+**Part 2, new post.** Events queue, first entry, taken as written:
+**`blog-dexter-and-the-moonrocks-winnipeg.html`, "Dexter and the Moonrocks
+Winnipeg 2027: Feb 13 at the Burt"**. Form: **question and answer**, seven
+questions with no other headings, chosen by the rotation rule (the last three
+runs were one-day plan, ranked short list and a refresh).
+
+- burtoncummingstheatre.ca/events was read today and confirms **Saturday,
+  February 13, 2027 at 8 p.m., Burton Cummings Theatre, 364 Smith St**. **No
+  face value is printed on that calendar**, only a booking link, so the post
+  quotes no price and says plainly that the theatre publishes none. The same
+  calendar shows nothing in that room between Nurse John on January 24 and
+  Dropkick Murphys on February 18.
+- The night's four clashes all come from our own `events-data.js`, each already
+  a confirmed entry: Festival du Voyageur, the second Barbie In Concert night,
+  closing night of Misery at the Tom Hendry Warehouse and the last day of
+  Thomas Dambo's Trolls at the zoo. Each is linked to its own post rather than
+  re-described, as is the venue detail (stairs, Loges, coat check, bag cap),
+  which the queue entry asked be linked to the Trooper and Nurse John pages.
+- Daylight from api.sunrise-sunset.org for 49.8951, -97.1384 on 2027-02-13:
+  sunset 5:43 p.m. CST, civil twilight ending 6:17 p.m. Cross-checked against an
+  independent calculation, which agreed to the minute.
+- Only verified-table distances are stated. **No drive or walk time to Whittier
+  Park, the Concert Hall or the Burt appears anywhere on the page**, because
+  none is in the table.
+- Hero image: `images/dexter-and-the-moonrocks-drum-kit-stage.jpg`, a new
+  Unsplash download (photo-1588032786045-59cefda005c0, Aliane Schwartzhaupt),
+  cropped to 1200x800 and checked unused first.
+- Registered through the full checklist: `articles-data.js`,
+  `articles_data.json`, the `blog.html` `blogPost` JSON-LD, `sitemap.xml`,
+  `apply-chrome.py`, `build-blog-index.py` (225 guides) and `update-llms.py`.
+  `check-blog-listing.py` prints OK. The Burton Cummings Theatre ledger entry
+  gained this filename in its `pages`.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no structural
+problems: 138 entries before the edit, 24 stale. One entry added for the new
+post, **Dexter and the Moonrocks, February 13, 2027, 8 p.m., Burton Cummings
+Theatre, `confirmed`**, giving 139 entries and 115 upcoming (94 confirmed in the
+JSON-LD).
+
+- **Stale entries (24).** The oldest, Candlelight: Hans Zimmer, ended November
+  28, which is 28 days ago, so still nothing has passed the 30-day removal line.
+  It falls due on the next run or the one after. Nothing removed.
+- **Typical entries starting within 60 days (4), all checked, all left typical.**
+  cornmaze.ca gives only "Opens: mid January 2027" for the snow maze.
+  theforks.com/events loaded cleanly today and publishes **no** opening date for
+  the Nestaweya River Trail, no mention of the Warming Huts and no mention of
+  the Arctic Glacier Winter Park; its calendar runs only to January 2 and shows
+  nothing at all between January 9 and February 20. Nothing was confirmed on a
+  guess.
+- **Queue refill: nothing added.** canadalifecentre.ca/events for January 9 to
+  February 20, 2027 lists Hilary Duff (Jan 30), Simple Plan (Feb 2), the Ram
+  Motorsports Spectacular (Feb 6 and 7) and Guns N' Hoses (Feb 12), and all four
+  are already calendar entries with posts. The Burton Cummings Theatre calendar
+  for the same window holds only Nurse John, today's post and Dropkick Murphys,
+  which has a queue entry. The next genuinely new shows there (Gob and Less Than
+  Jake March 9, The Man In Black March 11, Charley Crockett March 12, April Wine
+  March 13) are all about eleven weeks out, outside the two-to-eight-week
+  window, so none was added.
+
+**Noted for the owner, no action taken.** The general "Queue" still holds
+`winnipeg-thrift-vintage-shopping`, but `blog-winnipeg-thrift-vintage-shopping.html`
+already exists and is sitting in the ledger sweep's "Not yet swept" list. That
+queue line would duplicate a published page if a later run reached it. It was
+left in place rather than deleted, since removing a queue entry is the owner's
+call.
+
+---
+
 ## 2026-12-25
 
 **Part 1, businesses verified (6, the stalest batch: the `2026-01-01` backfill

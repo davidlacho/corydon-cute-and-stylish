@@ -778,6 +778,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Dexter and the Moonrocks",
+      "url": "/blog-dexter-and-the-moonrocks-winnipeg.html",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "time": "8 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Real to Reel Film Festival",
       "url": "/blog-winnipeg-real-to-reel-film-festival.html",
       "start": "2027-02-16",

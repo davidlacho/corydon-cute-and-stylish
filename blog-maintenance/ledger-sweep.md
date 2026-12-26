@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-seasons-guide.html
 - blog-winnipeg-shopping-districts.html
 - blog-winnipeg-short-term-rental-compliance.html
 - blog-winnipeg-snow-clearing-map.html
@@ -61,6 +60,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-seasons-guide.html (2026-12-26). No ledger entries needed: the post names no commercial business, only Environment Canada, The Forks, Corydon Avenue and three sibling guides.
 - blog-winnipeg-pride.html (2026-12-25). No ledger entries needed: the post names only Pride Winnipeg, the Legislative Building, Blue Cross Park, The Forks and the Rainbow Resource Centre, all institutions or non-profits.
 - blog-winnipeg-perogies-ukrainian-food.html (2026-12-24)
 - blog-winnipeg-north-end-history-food.html (2026-12-23)
