@@ -117,6 +117,28 @@ JSON-LD).
   March 13) are all about eleven weeks out, outside the two-to-eight-week
   window, so none was added.
 
+**Deploy and pa11y, recorded after the push.** Commit `9fc0700` pushed to
+`main` at 11:18 UTC; the repository's only workflow is GitHub Pages'
+`pages-build-deployment`, which fires automatically on a push to `main` and
+cannot be dispatched by hand, and it completed with conclusion `success`.
+Verified live: the new post returns 200 with the right `<title>`, its hero image
+returns 200, the card is on `blog.html`, and the February 13 entry is on
+`events.html`.
+
+`pa11y --standard WCAG2AA` run on the four pages this run changed, all after the
+deploy. **4 pages checked, 4 pass, 0 errors in total, no failing URLs and so no
+re-test needed:**
+
+- https://staywinnipeg.ca/blog-dexter-and-the-moonrocks-winnipeg.html (new): 0 errors
+- https://staywinnipeg.ca/blog.html (card grid and `blogPost` JSON-LD): 0 errors
+- https://staywinnipeg.ca/events.html (regenerated list and Event JSON-LD): 0 errors
+- https://staywinnipeg.ca/ (guide count): 0 errors
+
+**Branch hygiene.** `git fetch --prune origin` leaves `origin/main` as the only
+remote branch, so nothing needed deleting on the remote. The sandbox's local
+session branch `claude/dazzling-mayer-7rr5fp` was never pushed and held no work
+`main` lacks; it was deleted locally.
+
 **Noted for the owner, no action taken.** The general "Queue" still holds
 `winnipeg-thrift-vintage-shopping`, but `blog-winnipeg-thrift-vintage-shopping.html`
 already exists and is sitting in the ledger sweep's "Not yet swept" list. That
