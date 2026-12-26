@@ -5849,3 +5849,17 @@ Ex, Jazz Festival, Icelandic Festival, StrEAT Feast, Tacos and Tequila, Winnipeg
 Beer Festival (2027 location also unannounced), The Weekender, Reel Pride,
 Culture Days, Manito Ahbee, Scattered Seeds (both weekends), Crafted (wag.ca
 returned 403), Third + Bird, Rise Above, Winnipeg Christmas Market.
+
+### blog-who-shovels-snow-winnipeg.html (2026-12-26)
+
+- City of Winnipeg, checked 2026-12-26: winnipeg.ca road and boulevard maintenance
+  FAQ; legacy.winnipeg.ca/publicworks/snow (snow-faq, street-priority,
+  winter-parking-bans, winter-parking-ban-tickets). The two FAQs give different
+  winter route ban dates (December 1 to March 1, or any time from November 1 to
+  the end of April), so the post states only the hours.
+- ohnosnow.com, checked 2026-12-26: not open for bookings; Winnipeg is not on its
+  list of planned cities, but its sign-up accepts Winnipeg.
+- The owner has a connection to Oh No Snow. Keep the disclosure box and
+  rel="sponsored" on the link whenever this post mentions it.
+- Hero photo: Filip Mroz, Unsplash (Unsplash License).
+- Form: question and answer.

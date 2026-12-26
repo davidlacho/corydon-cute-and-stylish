@@ -3125,6 +3125,16 @@
       ],
       "status": "open",
       "last_verified": "2026-12-25"
+    },
+    {
+      "name": "Oh No Snow",
+      "address": "",
+      "pages": [
+        "blog-who-shovels-snow-winnipeg.html"
+      ],
+      "status": "pre_launch",
+      "last_verified": "2026-12-26",
+      "note": "App in development; no bookings, and Winnipeg is not on its list of first cities. Check ohnosnow.com and update the page when either changes. Keep the disclosure box and rel=sponsored."
     }
   ]
 }

@@ -7,6 +7,14 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-26 (owner request, outside the daily run)
+
+**New post: `blog-who-shovels-snow-winnipeg.html`.** Who clears sidewalks, back
+lanes, boulevard paths and plow ridges, from the City's own pages (see
+`post-sources.md`). It mentions Oh No Snow, which has a connection to the owner,
+so it carries a disclosure box and a `rel="sponsored"` link. Do not remove either
+in a refresh.
+
 ## 2026-12-26
 
 **Part 1, businesses verified (6, the stalest batch: one `2026-11-19` entry and
