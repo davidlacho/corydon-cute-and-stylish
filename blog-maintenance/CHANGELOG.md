@@ -160,8 +160,30 @@ no existing entry was reordered, per the "do not skip ahead or reorder" rule.
 `blog-maintenance/ledger-sweep.md`, `blog-maintenance/post-ideas.md`,
 `blog-maintenance/post-sources.md`.
 `check-blog-listing.py` prints OK at 227 posts and `apply-chrome.py --check`
-prints OK. Pa11y results and deploy verification are recorded below after the
-push.
+prints OK.
+
+**Deploy and pa11y, recorded after the push.** Commit `6bfb050` pushed to `main`
+at 11:22 UTC. The repository's only workflow is GitHub Pages'
+`pages-build-deployment`, which fires automatically on a push to `main` and
+cannot be dispatched by hand (there is no `.github/workflows` directory and the
+API lists no other workflow); it completed with conclusion `success`. Verified
+live: the new post returns 200 with the right `<title>`, its hero image returns
+200, the card is on `blog.html`, the February 22 entry is on `events.html`, and
+both Activate corrections ("more than sixty locations around the world" and
+"3338 Portage Avenue, in the west end") are serving.
+
+`pa11y --standard WCAG2AA` run on the five pages this run changed, all after the
+deploy. **5 pages checked, 5 pass, 0 errors in total, no failing URLs and so no
+re-test needed:**
+
+- https://staywinnipeg.ca/blog-war-on-the-catwalk-winnipeg.html (new): 0 errors
+- https://staywinnipeg.ca/blog-winnipeg-with-kids-indoor.html (two corrections): 0 errors
+- https://staywinnipeg.ca/blog.html (card grid and `blogPost` JSON-LD): 0 errors
+- https://staywinnipeg.ca/events.html (regenerated list and Event JSON-LD): 0 errors
+- https://staywinnipeg.ca/ (guide count): 0 errors
+
+Pa11y again needed `--config` with a `chromeLaunchConfig` carrying `--no-sandbox`
+and the sandbox's Chromium at `/opt/pw-browsers/chromium`.
 
 ## 2026-12-26 (owner request, outside the daily run)
 
