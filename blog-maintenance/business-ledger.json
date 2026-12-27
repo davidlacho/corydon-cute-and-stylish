@@ -271,7 +271,7 @@
         "blog-queer-owned-businesses-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "Brazen Brewing Co.",
@@ -1394,7 +1394,8 @@
         "blog-things-to-do.html",
         "blog-transportation.html",
         "blog-winnipeg-48-hour-itinerary.html",
-        "blog-winnipeg-free-things-to-do.html"
+        "blog-winnipeg-free-things-to-do.html",
+        "blog-winnipeg-shopping-districts.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1446,7 +1447,8 @@
       "name": "St. Vital Centre",
       "address": "1225 St. Mary's Rd",
       "pages": [
-        "blog-classic107-spring-break-winnipeg.html"
+        "blog-classic107-spring-break-winnipeg.html",
+        "blog-winnipeg-shopping-districts.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -1611,7 +1613,7 @@
         "blog-winnipeg-with-kids-indoor.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "IKEA Winnipeg",
@@ -1950,7 +1952,7 @@
         "blog-the-forks.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-20"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "Portage Place",
@@ -1959,7 +1961,7 @@
         "blog-munschbusters-prairie-theatre-exchange.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-20"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "Club Regent Casino",
@@ -1980,7 +1982,8 @@
       "name": "Kildonan Place",
       "address": "1555 Regent Ave W",
       "pages": [
-        "blog-transportation.html"
+        "blog-transportation.html",
+        "blog-winnipeg-shopping-districts.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -2037,7 +2040,7 @@
         "blog-queer-owned-businesses-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "Boomerang 360",
@@ -2046,7 +2049,7 @@
         "blog-queer-owned-businesses-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "Club 200",
@@ -2483,7 +2486,8 @@
       "name": "Polo Park shopping centre",
       "address": "",
       "pages": [
-        "blog-winnipeg-blue-bombers.html"
+        "blog-winnipeg-blue-bombers.html",
+        "blog-winnipeg-shopping-districts.html"
       ],
       "status": "open",
       "last_verified": "2026-12-03"
@@ -3003,10 +3007,11 @@
       "pages": [
         "blog-winnipeg-live-music-venues.html",
         "blog-classic-albums-live-van-halen-winnipeg.html",
-        "blog-dexter-and-the-moonrocks-winnipeg.html"
+        "blog-dexter-and-the-moonrocks-winnipeg.html",
+        "blog-war-on-the-catwalk-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-12-26"
+      "last_verified": "2026-12-27"
     },
     {
       "name": "Times Change(d) High & Lonesome Club",

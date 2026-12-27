@@ -16,6 +16,55 @@ Newest first.
 
 ---
 
+## blog-war-on-the-catwalk-winnipeg.html, published 2026-12-27
+
+**The show itself** comes entirely from the venue's own event page,
+`burtoncummingstheatre.ca/event/war-on-the-catwalk-2/`, read 2026-12-27:
+Monday, February 22, 2027 at the Burton Cummings Theatre, 364 Smith St; show
+starts 8 p.m.; Meet & Greet 6 p.m. to 7 p.m.; a $99 plus fees add-on ticket that
+meets all the queens before the show and includes an official tour poster, a
+commemorative clack fan and an exclusive laminate with a lanyard; merchandise
+bought at the venue can be autographed during the meet and greet; guests should
+arrive by 6 p.m. and the meet and greet ends when the line finishes; a 20-minute
+intermission. Host Alyssa Edwards, with Myki Meeks, Jane Don't, Darlene
+Mitchell, Juicy Love Dion, Silky Ganache, Discord Addams and Aurora Matrix.
+The venue's events index, `burtoncummingstheatre.ca/events/`, gave the same date
+and time independently.
+
+**Trap for a later run.** There are two WAR on the Catwalk pages on that site.
+`/event/war-on-the-catwalk` (no suffix) is the **2026** tour and still reads
+"POSTPONED TO MARCH18" with a Wednesday Mar 18 date and a different cast
+(Jewels Sparkles, Lexi, Lydia B. Kollins, Bosco, Suzie Toot, Daya Betty). The
+2027 show is `/event/war-on-the-catwalk-2/`. A web search for this show returns
+mostly 2026-tour coverage and one aggregator that denies a Winnipeg 2027 date
+altogether; the venue's own calendar is the only source that was trusted here.
+
+**No admission price is published** for either this show or the Classic Albums
+Live night, so none is quoted on the page. The $99 add-on is the only figure the
+theatre prints for February 22.
+
+**Facts carried over from sibling posts rather than re-sourced** (each is linked
+on the page rather than restated in full): the 16 by 16 by 8 inch bag cap, the
+basement coat check at $5 a coat with cash wanted for an oversized bag, cashless
+concessions and the lobby fountain come from
+`blog-nurse-john-winnipeg.html`; the 1907 building, roughly 1,600 seats across a
+floor and two balconies, main floor accessible with balconies by stairs and no
+lift, wheelchair seating in Loges 1 and 2 arranged by calling Ticketmaster, and
+children two and older needing a ticket come from
+`blog-trooper-burton-cummings-winnipeg.html`, as do the D19 Corydon routing to
+Kennedy Street and the F5, F8, D12 and D13 services. The Classic Albums Live
+start time of 7:30 p.m. at the Centennial Concert Hall, 555 Main St, the late
+February sunset window of about a quarter to six to ten past six, the thin
+Monday opening in the Exchange District, and Festival du Voyageur running
+February 12 to 21, 2027 at Whittier Park all come from
+`blog-classic-albums-live-van-halen-winnipeg.html`.
+
+**Distance deliberately left vague.** 364 Smith St to 555 Main St is not in the
+verified distance table in `AGENT-INSTRUCTIONS.md`, and this sandbox cannot
+check a walking route, so the page says only "a short walk away", matching the
+wording already used on the Van Halen page. The 3.9 km / 10 minutes to Canada
+Life Centre at 300 Portage Ave is from the verified table.
+
 ## blog-dexter-and-the-moonrocks-winnipeg.html, published 2026-12-26
 
 - **Date, time, venue.** burtoncummingstheatre.ca/events, read 2026-12-26.

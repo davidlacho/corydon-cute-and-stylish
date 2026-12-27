@@ -7,6 +7,162 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-27
+
+**Part 1, businesses verified (6, the stalest batch: the two oldest `2026-11-20`
+entries and the four oldest `2026-11-21` ones).** All six confirmed trading.
+**One page needed a correction**, and it was a real error rather than drift. All
+six stamped 2026-12-27.
+
+- **Johnston Terminal, 25 Forks Market Rd: open.** The building's property
+  manager publishes its tenant list, which currently gives The Old Spaghetti
+  Factory, Harrison's Coffee Roaster and Houses, and Milksmith Ice Cream, plus
+  building hours that run separately from The Forks Market's.
+  `blog-the-forks.html` says the terminal holds "specialty boutiques, offices, a
+  café and The Old Spaghetti Factory" and warns that its hours and its tenants'
+  hours vary from the market's, which is exactly right. No change. `theforks.com`
+  itself answers WebFetch with a bot-verification page, so the manager's site was
+  used instead.
+- **Portage Place, 393 Portage Ave: open, with the centre block trading through
+  the redevelopment.** Prairie Theatre Exchange's own site gives its address as
+  3rd Floor, Portage Place, Unit Y300-393 Portage Avenue and lists Munschbusters
+  for Dec 18/26 to Jan 3/27, matching
+  `blog-munschbusters-prairie-theatre-exchange.html` word for word. PTE's parking
+  page also still states the detail that post leans on: enter off Vaughan Street
+  because the Carlton entrance is closed for construction, park at the blue
+  pillars near Elevator 6 or the yellow pillars near Elevators 4 and 5, and pay
+  before coming upstairs. No change. PTE has since added a note that construction
+  changed the route to the third floor and that there is now additional elevator
+  access; the post does not contradict it, so nothing was rewritten.
+- **Activate Games, 1150 Nairn Ave: open, and `blog-winnipeg-with-kids-indoor.html`
+  was corrected twice.** The company's own site now says "60+ Locations
+  worldwide"; the post claimed "more than seventy locations around the world",
+  which overstated it, and that is now "more than sixty". The same paragraph said
+  the second Winnipeg site is "in Transcona". It is not: Activate's own locations
+  page lists Winnipeg (East) and Winnipeg (West), and Travel Manitoba's directory
+  gives Winnipeg West as **3338 Portage Avenue**, which is the west end. The post
+  now names that address. Activate's locations page tags nothing in Winnipeg as
+  "Coming Soon", which is the only status label it uses, so both sites read as
+  trading.
+- **Black Market Provisions, 550 Osborne St: open.** The shop's own site is live
+  and describes the business in the present tense, including a returns window and
+  the parking lot beside its building. A current directory listing gives 550
+  Osborne Street and a working phone number.
+  `blog-queer-owned-businesses-winnipeg.html` calls it an LGBTQ+-owned specialty
+  food and gift shop at that address, which matches. **No hours were taken**: the
+  shop publishes none and the directories disagree, and the post quotes none.
+- **Boomerang 360, 166 Hargrave St: open.** A current listing gives the address
+  and weekday-only hours with Saturday and Sunday closed, which is precisely what
+  the post says ("It keeps weekday hours only, so it does not fit a weekend
+  plan"). No change. Worth noting for a later run: nothing found places the shop
+  *inside* the Hargrave St. Market food hall, and the post does not claim it does.
+- **Capital Grill & Bar (Broadway), 275 Broadway: open.** Several current
+  directory listings carry the address with an active phone number, the chef
+  Wayne Martin attribution and the street-side patio, and none carries a
+  permanently-closed flag. That matches the post. The restaurant has no reachable
+  website of its own (`capitalgrill.ca` does not resolve), so the listings are all
+  there is; status left `open` on that basis.
+
+**Ledger backfill sweep.** `blog-winnipeg-shopping-districts.html` swept. The
+four commercial businesses it names are shopping centres already in the ledger
+(Polo Park shopping centre, St. Vital Centre, Kildonan Place, The Forks Market);
+this filename was appended to each of their `pages` arrays. Everything else the
+post names is a district, not a business. Moved to "Swept".
+
+**Part 2, new post.** Events queue, first entry, taken as written:
+**`blog-war-on-the-catwalk-winnipeg.html`, "WAR on the Catwalk Winnipeg 2027:
+Feb 22 Tickets and Lineup"**, in the **comparison** form (the last three posts
+were a ranked short list and two question-and-answer posts). No rollover was due
+and the Refresh queue is empty, so the every-third-run refresh rule was skipped.
+
+Everything about the show comes from the venue's own event page: Monday,
+February 22, 2027 at the Burton Cummings Theatre, 364 Smith St, show at 8 p.m.,
+Meet & Greet 6 to 7 p.m. on a $99-plus-fees add-on that includes an official tour
+poster, a commemorative clack fan and a laminate on a lanyard, a 20-minute
+intermission, Alyssa Edwards hosting with Myki Meeks, Jane Don't, Darlene
+Mitchell, Juicy Love Dion, Silky Ganache, Discord Addams and Aurora Matrix. No
+face-value admission price is published for either this show or the Concert Hall
+night, so the post quotes none.
+
+**One trap is worth flagging for whoever touches this page next.** The theatre
+hosts two WAR on the Catwalk pages. `/event/war-on-the-catwalk` (no suffix) is
+the **2026** tour and still reads "POSTPONED TO MARCH18", with a Wednesday March
+18 date and a completely different cast. The 2027 show is
+`/event/war-on-the-catwalk-2/`. A general web search for this event is actively
+misleading: it returns mostly 2026-tour coverage, and one aggregator asserts
+there is no Winnipeg 2027 date at all. The venue's own calendar was the only
+source trusted, and it gave the same date and time twice, on the index and on the
+event page. Full provenance in `post-sources.md`.
+
+The post is built as the planning choice between two downtown rooms on the same
+Monday, because Classic Albums Live plays Van Halen's *1984* at the Centennial
+Concert Hall at 7:30 the same evening, which
+`blog-classic-albums-live-van-halen-winnipeg.html` already covers and which this
+page links rather than repeats. The same applies to the Burt's door rules (bag
+cap, basement coat check, cashless concessions) and its 1907 seating and access,
+which are linked out to `blog-nurse-john-winnipeg.html` and
+`blog-trooper-burton-cummings-winnipeg.html`. The distance between 364 Smith and
+555 Main is deliberately left as "a short walk": it is not in the verified
+distance table and this sandbox cannot check a walking route.
+
+Hero image: `images/war-on-the-catwalk-stage-lights-haze.jpg`, a downloaded
+Unsplash close-up of amber and blue spotlights on side booms cutting through
+haze across a dark stage. Checked against `articles-data.js` first; the photo id
+is used by no other post, and the five stage photos already in `images/` are each
+taken by another post.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no structural
+problems, only staleness. **Nothing was removed**: all 24 stale entries are
+`confirmed` and the oldest (Candlelight: Hans Zimmer, ended 2026-11-28) is 29
+days past, inside the 30-day window. The next run should expect it to fall due.
+No stale entry is `typical`, so there were no cheap window moves to make.
+
+Three `typical` entries start within 60 days and were looked at: the Nestaweya
+River Trail skating season (2027-01-09), the snow maze at A Maze in Corn
+(2027-01-15) and the Warming Huts (2027-01-18). **All three stay `typical`.** No
+2027 opening date has been published for the river trail, and its opening is
+ice-dependent rather than scheduled (it has opened as early as December 21 and as
+late as January 25 in past seasons), and the Warming Huts follow the trail. The
+snow maze was verified on 2026-12-26 from cornmaze.ca, which says only "Opens:
+mid January 2027" and names no day. `theforks.com` and `warminghuts.com` both
+answer WebFetch with a bot-verification page, so neither could be read directly.
+
+Added: **WAR on the Catwalk**, 2027-02-22, 8 p.m., Burton Cummings Theatre,
+364 Smith St, `confirmed`, pointing at the new post. The calendar now holds 140
+entries, 116 upcoming.
+
+**Events queue refilled (2 added, both confirmed from the organiser's own site).**
+Canada Life Centre's January and February 2027 listings were read in full and
+every one of them is already covered by a post and a calendar entry
+(Globetrotters, Hilary Duff, Simple Plan, Ram Motorsports, Guns N' Hoses, Phoebe
+Bridgers, Air Supply), as is the Burton Cummings Theatre's run, so that sweep
+yielded nothing new. The two new entries come from the RBC Convention Centre:
+
+- **Winnipeg Renovation Show**, January 15 to 17, 2027, placed at the **top** of
+  the queue as the nearest event in it. `winnipegrenovationshow.com` states
+  "January 15-17, 2027" at the RBC Convention Centre and nothing about hours or
+  admission.
+- **Wonderful Wedding Show**, February 20 and 21, 2027, appended at the end so it
+  does not jump ahead of the Club Regent entry on January 30.
+  `wonderfulweddingshow.com` states "February 20 & 21, 2027" at the RBC
+  Convention Centre Winnipeg. It prints pass prices ($30 weekend, $25 a day, $42
+  and $52 with "I Do" pricing) but does not tie them to the 2027 edition on that
+  page, which the queue entry flags so nobody quotes them unchecked.
+
+The queue was already not in strict chronological order when this run found it;
+no existing entry was reordered, per the "do not skip ahead or reorder" rule.
+
+**Files changed:** `blog-war-on-the-catwalk-winnipeg.html` (new),
+`images/war-on-the-catwalk-stage-lights-haze.jpg` (new),
+`blog-winnipeg-with-kids-indoor.html` (two corrections), `articles-data.js`,
+`articles_data.json`, `blog.html`, `events-data.js`, `events.html`, `index.html`,
+`llms.txt`, `sitemap.xml`, `blog-maintenance/business-ledger.json`,
+`blog-maintenance/ledger-sweep.md`, `blog-maintenance/post-ideas.md`,
+`blog-maintenance/post-sources.md`.
+`check-blog-listing.py` prints OK at 227 posts and `apply-chrome.py --check`
+prints OK. Pa11y results and deploy verification are recorded below after the
+push.
+
 ## 2026-12-26 (owner request, outside the daily run)
 
 **New post: `blog-who-shovels-snow-winnipeg.html`.** Who clears sidewalks, back

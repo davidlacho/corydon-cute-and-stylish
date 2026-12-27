@@ -830,6 +830,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "WAR on the Catwalk",
+      "url": "/blog-war-on-the-catwalk-winnipeg.html",
+      "start": "2027-02-22",
+      "end": "2027-02-22",
+      "time": "8 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
       "title": "Phoebe Bridgers: The Lost Tour",
       "url": "/blog-phoebe-bridgers-winnipeg.html",
       "start": "2027-02-23",

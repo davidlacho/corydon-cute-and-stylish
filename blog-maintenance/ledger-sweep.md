@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-shopping-districts.html
 - blog-winnipeg-short-term-rental-compliance.html
 - blog-winnipeg-snow-clearing-map.html
 - blog-winnipeg-spring-river-thaw.html
@@ -60,6 +59,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-shopping-districts.html (2026-12-27). Names four commercial shopping centres, all already in the ledger: Polo Park shopping centre, St. Vital Centre, Kildonan Place and The Forks Market. This filename was appended to each of their `pages` arrays. Everything else it names is a district (Exchange, Osborne Village, Academy Road, Corydon Avenue), not a business.
 - blog-winnipeg-seasons-guide.html (2026-12-26). No ledger entries needed: the post names no commercial business, only Environment Canada, The Forks, Corydon Avenue and three sibling guides.
 - blog-winnipeg-pride.html (2026-12-25). No ledger entries needed: the post names only Pride Winnipeg, the Legislative Building, Blue Cross Park, The Forks and the Rainbow Resource Centre, all institutions or non-profits.
 - blog-winnipeg-perogies-ukrainian-food.html (2026-12-24)
