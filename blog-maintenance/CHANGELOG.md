@@ -136,6 +136,23 @@ entries and 116 upcoming (95 confirmed in the JSON-LD).
 (228 posts: 210 winnipeg, 13 hosting, 5 travel). Sitemap `<lastmod>` set to today
 for the new post and for `events.html`.
 
+**pa11y, WCAG2AA, four pages checked, all passing with zero issues.** The new post,
+`blog.html`, `events.html` and the homepage were checked against a local server
+before the push, and the new post and `events.html` were re-checked against the
+live site after it. No failures, so there was nothing to re-test after a fix.
+`apply-chrome.py --check` initially reported `events.html` out of date, because
+`update-events.py` rewrites that page after the chrome is stamped; re-running
+`apply-chrome.py` fixed it, and the order to use is apply-chrome, then
+update-events, then apply-chrome again.
+
+**Deploy verified.** Commit `29c5512` pushed to `main`, the
+`pages-build-deployment` run for that SHA completed successfully, and
+`blog-winnipeg-renovation-show.html`, its hero image, `blog.html` and
+`events.html` all return 200 on staywinnipeg.ca, with the new card present in the
+live blog index. `git fetch --prune` left `origin/main` as the only remote branch;
+the sandbox's session branch `claude/dazzling-mayer-9qtf2o` was already gone from
+the remote and its local copy was deleted.
+
 ---
 
 ## 2026-12-27
