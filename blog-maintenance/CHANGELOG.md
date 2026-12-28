@@ -7,6 +7,137 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-28
+
+**Part 1, businesses verified (6, the stalest batch: the six oldest `2026-11-21`
+entries).** All six confirmed trading, and every page claim matched its source, so
+**no page needed a correction this run**. All six stamped 2026-12-28.
+
+- **Shelly's Indigenous Bistro, 1364 Main St: open.** Indigenous Tourism Manitoba
+  and the Indigenous Chamber of Manitoba both carry the business at that address
+  with a working phone number, and the restaurant was advertising cooks and
+  front-of-house staff through an active jobs portal, which is the strongest
+  single signal a kitchen is running. Sources name Vince Bignell of Mathias Colomb
+  First Nation as owner and operator, which is exactly what
+  `blog-indigenous-winnipeg.html` says. No hours were taken: nothing current
+  publishes any, and the post quotes none. Worth noting for a later run that the
+  name appears as both "Shelly's" and "Shelley's" across directories.
+- **Shorty's Pizza, 53 Maryland St: open.** A current venue listing gives the
+  address with Wednesday to Saturday hours of 11:30 a.m. to 10 p.m., and a second
+  listing shows it opening at 11:30 a.m. `blog-best-places-nearby-winnipeg.html`
+  carries only the name, a photo and a map link, with no hours to go stale. No
+  change.
+- **Splash Dash Boat Tours, 1700 Pembina Hwy: open, seasonal and currently
+  closed.** `splashdash.ca` is live and says "Splash Dash is now Closed for the
+  season" and "See you in May 2027!", with tours leaving from the docks behind the
+  Pony Corral at 1700 Pembina Highway and free on-site parking.
+  `blog-winnipeg-tours.html` already says the boats run in the warm months only,
+  leave from Pembina Highway rather than The Forks, and that "the 2026 season has
+  closed and the boats return in May". That is now confirmed by the operator's own
+  words, so nothing was rewritten.
+- **Rae & Jerry's, 1405 Portage Ave: open.** `raeandjerrys.com` is live, carries a
+  2026 copyright, the 1405 Portage Ave address and 204-783-6155, and invites
+  booking and ordering. It publishes no hours, and the post quotes none, so
+  nothing moved. `blog-winnipeg-steakhouses-bbq.html` says the room has been on
+  Portage Avenue since 1957 and is worth booking ahead; the 2024 change of
+  ownership is on the record and does not contradict either claim.
+- **Peking Chinese Food, 840 Corydon Ave: open.** Several current ordering and
+  directory listings carry the address with evening service, and one describes a
+  restaurant that has traded for over fifty years. `blog-budget-day-corydon-airbnb.html`
+  names it only as a cheaper counter-service option on the strip and explicitly
+  tells readers to check current pricing, so there is nothing date-bound to fix.
+- **Oh Doughnuts, 326 Broadway: open.** The shop's own site lists both locations,
+  gives Broadway as Monday to Saturday 8 a.m. to 4 p.m. and Sunday 9 a.m. to 4
+  p.m. or until sold out, and posts holiday closures through January 2, 2027.
+  `blog-queer-owned-businesses-winnipeg.html` quotes no hours; it says Amanda
+  Kinden started the shop in 2014, that it is Safe Space Alliance registered, and
+  that small batches mean the case thins through the day, which the shop's own
+  "or sold out" wording supports. No change.
+
+**Ledger backfill sweep.** `blog-winnipeg-short-term-rental-compliance.html` swept.
+It names **no commercial business at all**: its only named parties are the City of
+Winnipeg, its bylaw enforcement team and Airbnb. Nothing added. Moved to "Swept".
+One business added to the ledger for today's post: **RBC Convention Centre
+Winnipeg, 375 York Ave**, verified today from the venue's own site.
+
+**Part 2, new post.** Events queue, first entry, taken as written:
+**`blog-winnipeg-renovation-show.html`, "Winnipeg Renovation Show 2027: Jan 15 to
+17 Tickets and Hours"**, in the **explainer** form (the last three posts were two
+question-and-answer pieces and a comparison). No rollover was due and the Refresh
+queue is empty, so the every-third-run refresh rule was skipped.
+
+Everything on dates, hours and money comes from the show's own site, read today
+and re-checked against the raw HTML: January 15 to 17, 2027 at the RBC Convention
+Centre, 375 York Avenue; Friday noon to 8 p.m., Saturday 10 a.m. to 8 p.m., Sunday
+10 a.m. to 6 p.m.; adults 13+ $13, online advance $11 through January 14, seniors
+60+ $11 and $9 online, a half-day ticket after 4 p.m. at $6.50, under-13s free, one
+ticket good for any day, and no two promotions combined. The show's FAQ supplies
+the stage access, the second-floor ATM, the on-site food, the step-free access and
+the help desk at booth 726.
+
+Two deliberate restraints. **Bryan Baeumler is named as appearing Friday and
+Saturday but no time is given**, because the show publishes none; the post sends
+readers to the help desk instead. And the "200+ exhibitors" and "15,000 attendees"
+figures are attributed to the show rather than stated flatly, with a paragraph
+saying plainly that a visitor who does not own a Winnipeg house gets value from the
+stages and the two consultation desks and not from the aisles. That is an honest
+limit on a page about a sales floor.
+
+Parking comes from the venue's own page: 729 stalls across two climate-controlled
+underground parkades, the North entered from Carlton Street with its lower level
+exiting to Edmonton and its upper level by Carlton until 3 p.m., the South open
+only Monday to Friday 6 a.m. to 4 p.m. plus an hour before South Building events
+(so not a weekend entrance during this show), a 6 foot 5 inch height cap, $4 for
+the first hour, $19 and $23 for the 12 and 24-hour maximums, $12 evening maximum
+from 5 p.m. to 5 a.m., and $23/$27/$12 on special event rates. **No walk time from
+any transit stop to the building is stated**, because none was routed; the D19's
+Kennedy Street terminal is described by direction only. Daylight for January 16,
+2027 (sunset 4:56 p.m., full dark about 5:33 p.m., 8 hours 37 minutes of light) was
+computed from the solar API's UTC fields. The 7-minute, 3.0 km drive from the house
+is the verified table's figure. The Jets against Anaheim at 7 p.m. on January 16,
+the WSO's closing night and the snow maze's usual mid-January opening are our own
+calendar entries, linked rather than re-described.
+
+Image: Unsplash photo-1581079289196-67865ea83118 by Mika Baumeister, a paint colour
+fan deck opened across a table, downloaded to
+`images/winnipeg-renovation-show-colour-swatch-fan.jpg` at 1200x800, checked unused
+across `articles-data.js`, `articles_data.json` and `blog.html`, and viewed before
+use. Sources in `post-sources.md`.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no structural
+problems: 140 entries before the edit, 25 stale. One entry added for the new post,
+**Winnipeg Renovation Show, January 15 to 17, 2027, RBC Convention Centre, 375 York
+Ave, `confirmed`**, with the three days' hours in the `time` field, giving 141
+entries and 116 upcoming (95 confirmed in the JSON-LD).
+
+- **Stale entries (25). Nothing removed.** The oldest, Candlelight: Hans Zimmer,
+  ended 2026-11-28, which is exactly 30 days ago and so is not yet *more* than 30
+  days past. It falls due on the next run. No stale entry is `typical`, so there
+  were no cheap window moves.
+- **Typical entries starting within 60 days (3), all checked, all left typical.**
+  `cornmaze.ca` still gives only "Opens: mid January 2027" for the snow maze. No
+  2027 opening date is published anywhere for the Nestaweya River Trail, whose
+  opening is ice-dependent rather than scheduled, and the Warming Huts follow the
+  trail. The Forks' winter activities URL now 404s, which is worth knowing for the
+  next run.
+- **One event added to the events queue**, not two. The Burton Cummings Theatre's
+  own calendar shows nothing between January 11 and February 22, 2027 that is not
+  already covered or queued, and Canada Life Centre publishes nothing but hockey in
+  that window. The RBC Convention Centre's own events page carries no public
+  listing at all. From a directory sweep, the **Mid Canada RV & Marine Sale** was
+  queued as a *typical* early-February window with an explicit warning: the
+  organiser's own site publishes no dates, venue, hours or admission whatsoever,
+  and the February 4 to 7, 2027 dates exist only on third-party directories, so
+  they must not be written down until the organiser prints them. The **Winnipeg
+  Wellness Expo** was looked at and deliberately left out, because its 33rd edition
+  is listed with dates TBD and the organiser has published no 2027 weekend.
+
+**Part 3.** `check-blog-listing.py` prints OK at 228 posts. `llms.txt` regenerated
+(228 posts: 210 winnipeg, 13 hosting, 5 travel). Sitemap `<lastmod>` set to today
+for the new post and for `events.html`.
+
+---
+
 ## 2026-12-27
 
 **Part 1, businesses verified (6, the stalest batch: the two oldest `2026-11-20`

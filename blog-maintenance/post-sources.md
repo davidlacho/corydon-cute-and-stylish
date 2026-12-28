@@ -16,6 +16,66 @@ Newest first.
 
 ---
 
+## blog-winnipeg-renovation-show.html, published 2026-12-28
+
+**The show itself** comes from the organiser's own site. `winnipegrenovationshow.com`
+(home page) read 2026-12-28 gives January 15-17, 2027 at the RBC Convention Centre,
+"200+ exhibitors", "15,000 attendees and 200+ exhibitors do business at the RBC Centre
+each year", Bryan Baeumler "live on stage Friday & Saturday" with no hours given,
+and the features Ask a Renovator ("bring your demo plans or blueprints" for a free
+consultation with local home improvement experts), Ask a Landscaper, The Lifestyle
+Stage, Visit Stamp & Win, Sweepstakes, Show Specials and New Products.
+
+`winnipegrenovationshow.com/attendee-info/show-hours`, read the same day and also
+pulled as raw HTML to check the figures, is the source for all dates, hours and
+prices: Friday January 15 noon to 8 pm, Saturday January 16 10 am to 8 pm, Sunday
+January 17 10 am to 6 pm; RBC Convention Centre, 375 York Avenue, Winnipeg, MB R3C
+3J3; "All tickets are good for any day of the show and includes access to watch all
+stage presenters"; Adults (13+) $13, Online Advance Adults (online only until January
+14) $11, Seniors (60+) $11, Online Advance Seniors $9, Half Day Ticket (entry after
+4pm) $6.50, Children 12 & Under FREE; "No Two Promotions can be combined (this
+includes a 2-for-1 offer with seniors' pricing, as seniors' pricing is its own
+promotion)"; online advance rate runs through 1/14/2027 and rises to box-office
+pricing on opening day.
+
+`winnipegrenovationshow.com/attendee-info/faqs`, same day: the ticket covers all
+stage presentations, an ATM on the 2nd floor of the RBC Convention Centre, food and
+beverages on site, "the convention centre is fully wheelchair accessible", and a help
+desk at booth #726.
+
+**Parking and the building** come from the venue's own page, `wcc.mb.ca/parking/`,
+read 2026-12-28: two climate-controlled underground parkades (North and South) with
+729 stalls, accessible stalls adjacent to each elevator, EV charging in the south
+parkade, height restriction 6 feet 5 inches with taller vehicles sent to surface lots
+or street parking; North Parkade entrance from Carlton Street (East), lower level
+exits onto Edmonton Street (West), upper level exits via Carlton to 3pm or via
+Edmonton, cash/credit/debit at exit, exit open 24 hours; South Parkade entrance and
+exit from the back alley off Carlton (East) or Edmonton (West), entrance open Monday
+to Friday 6 am - 4 pm and 1 hour prior to South Building events; REGULAR RATES first
+hour $4, 12 Hour Maximum $19, 24 Hour Maximum $23, Evening Maximum (5 pm-5 am) $12;
+SPECIAL EVENT RATES 12 Hour $23, 24 Hour $27, Pre-Collect $12. The show's own site
+says "up to 700 vehicles"; the venue's 729 is the figure used.
+
+**Daylight** for January 16, 2027 at 49.8951, -97.1384 from `api.sunrise-sunset.org`,
+read from the UTC fields per the daylight-saving correction noted elsewhere in this
+file: sunset 22:56:58 UTC = 4:56 p.m. CST, civil twilight end 23:33:30 UTC = 5:33
+p.m. CST, day length 31039 seconds = 8 hours 37 minutes.
+
+**The clashes that weekend** are our own confirmed calendar entries in
+`events-data.js`, not re-sourced: Winnipeg Jets vs Anaheim, January 16, 7 p.m.,
+Canada Life Centre; WSO From the Inside Out closing January 16 at 7:30 p.m.,
+Centennial Concert Hall; snow maze at A Maze in Corn opening mid-January (typical).
+
+**The distance** house to RBC Convention Centre, 7 minutes / 3.0 km, is the verified
+table in `AGENT-INSTRUCTIONS.md`. **No walk time** from the D19's Kennedy Street
+terminal to 375 York was stated, because none was routed.
+
+**Image:** Unsplash photo-1581079289196-67865ea83118 by Mika Baumeister, a paint
+colour fan deck. Downloaded at 1200x800 to
+`images/winnipeg-renovation-show-colour-swatch-fan.jpg`.
+
+---
+
 ## blog-war-on-the-catwalk-winnipeg.html, published 2026-12-27
 
 **The show itself** comes entirely from the venue's own event page,

@@ -496,6 +496,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Winnipeg Renovation Show",
+      "url": "/blog-winnipeg-renovation-show.html",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "time": "Fri noon to 8 p.m., Sat 10 a.m. to 8 p.m., Sun 10 a.m. to 6 p.m.",
+      "venue": "RBC Convention Centre, 375 York Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "JD Fortune Rocks INXS",
       "url": "/blog-club-regent-jd-fortune-inxs-winnipeg.html",
       "start": "2027-01-15",

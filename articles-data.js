@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-winnipeg-renovation-show.html",
+    "category": "winnipeg",
+    "date": "2026-12-28",
+    "title": "Winnipeg Renovation Show 2027: Jan 15 to 17 Tickets and Hours",
+    "image": "images/winnipeg-renovation-show-colour-swatch-fan.jpg",
+    "imageAlt": "A paint colour fan deck opened across a table, swatches running from yellow through green and blue to red",
+    "description": "The Winnipeg Renovation Show runs January 15 to 17, 2027 at the RBC Convention Centre, 375 York Ave. Adult admission is $13, or $11 online until January 14.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 28, 2026</span>"
+  },
+  {
     "url": "/blog-war-on-the-catwalk-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-27",

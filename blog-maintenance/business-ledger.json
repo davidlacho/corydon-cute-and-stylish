@@ -927,7 +927,7 @@
         "blog-indigenous-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-28"
     },
     {
       "name": "Sho Coffee and Bar",
@@ -945,7 +945,7 @@
         "blog-best-places-nearby-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-28"
     },
     {
       "name": "Sookram's Brewing Company",
@@ -964,7 +964,7 @@
         "blog-winnipeg-tours.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-28"
     },
     {
       "name": "SquarePeg Tours",
@@ -1231,7 +1231,7 @@
         "blog-winnipeg-steakhouses-bbq.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-28"
     },
     {
       "name": "Chop Steakhouse & Bar",
@@ -1420,7 +1420,7 @@
         "blog-budget-day-corydon-airbnb.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-28"
     },
     {
       "name": "Roasted Nomad",
@@ -2031,7 +2031,7 @@
         "blog-queer-owned-businesses-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-21"
+      "last_verified": "2026-12-28"
     },
     {
       "name": "Capital Grill & Bar (Broadway)",
@@ -3140,6 +3140,15 @@
       "status": "pre_launch",
       "last_verified": "2026-12-26",
       "note": "App in development; no bookings, and Winnipeg is not on its list of first cities. Check ohnosnow.com and update the page when either changes. Keep the disclosure box and rel=sponsored."
+    },
+    {
+      "name": "RBC Convention Centre Winnipeg",
+      "address": "375 York Ave",
+      "pages": [
+        "blog-winnipeg-renovation-show.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-28"
     }
   ]
 }
