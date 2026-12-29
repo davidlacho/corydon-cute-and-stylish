@@ -47,15 +47,6 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
-      "title": "Candlelight: Hans Zimmer, then Queen and the Beatles",
-      "url": "/blog-candlelight-concerts-winnipeg.html",
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "time": "6:30 p.m. and 8:45 p.m.",
-      "venue": "Crescent Arts Centre, 525 Wardlaw Ave",
-      "status": "confirmed"
-    },
-    {
       "title": "WSO: Handel's Messiah",
       "url": "/blog-wso-christmas-concerts-winnipeg.html",
       "start": "2026-12-03",
@@ -695,6 +686,15 @@ const EVENTS_DATA = [
       "end": "2027-02-02",
       "time": "7 p.m.",
       "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
+      "title": "Mid Canada RV and Marine Sale",
+      "url": "/blog-mid-canada-rv-marine-sale-winnipeg.html",
+      "start": "2027-02-04",
+      "end": "2027-02-07",
+      "time": "3 p.m. Thursday and Friday, 10 a.m. Saturday and Sunday",
+      "venue": "RBC Convention Centre, 375 York Ave",
       "status": "confirmed"
     },
     {

@@ -16,6 +16,53 @@ Newest first.
 
 ---
 
+## blog-mid-canada-rv-marine-sale-winnipeg.html, published 2026-12-29
+
+**The dates, hours, venue and price** come from the show's own ticketing page.
+`midcanadarvandmarinesale.ca` read 2026-12-29 still publishes no dates, hours, venue
+or admission anywhere on the site: the home page carries only a "Buy Tickets Now"
+button, a nav "Tickets" link, and a show office at 503-386 Broadway Avenue with
+204-975-8215 and kfm@strauss.ca. The Buy Tickets Now button resolves to
+`tix123.com/tickets/?code=MDBS27`, which sells "Manitoba RV & Boat Sale 2027" and
+prints "Thursday, February 4; 3pm - 9pm", "Friday, February 5; 3pm - 9pm",
+"Saturday, February 6; 10am - 7pm", "Sunday, February 7; 10am - 4pm", the venue as
+"RBC Convention Centre Winnipeg 375 York Avenue Winnipeg, MB R3C 3J3", and one
+ticket type, "The Adventure Awaits (ages 18+)" at "$15.00", "Valid for one day
+admission", with "Free admission for children ages 17 and younger". No multi-day or
+family rate is offered on that page. The nav's other ticket link,
+`midcanadarvandboatsale.tix123.com`, returned an empty page.
+
+**The two names** are both the operator's own: the site is titled "Mid Canada RV &
+Marine Sale" and its ticket page sells the "Manitoba RV & Boat Sale 2027". Trade-show
+directories read the same day give February 4 to 7, 2027 at the RBC Convention Centre
+under the name "Mid Canada RV & Boat Sale", and Go RVing Canada's listing (HTTP 403 to
+WebFetch, seen only through search extracts) describes one floor with all dealers and
+exhibitors. **The "whole third floor" claim is still third-party only and was kept off
+the page.**
+
+**The All-Star break** is the Jets' own: nhl.com/jets' 2026-27 schedule release says
+"Winnipeg's nine-day break for the 2027 NHL All-Star Game runs from Feb. 4 - 12" and
+that the team plays "six straight road games between Jan. 28 and Feb. 15". The
+canadalifecentre.ca events calendar read 2026-12-29 lists no hockey that weekend and
+gives "The Ram Motorsports Spectacular" at "Feb 6, 2027 2:00pm" and "Feb 7, 2027
+2:00pm", which is what the post warns about instead. The Banff Centre Mountain Film
+Festival World Tour date and the Festival du Voyageur opening are our own calendar
+entries (`events-data.js`), both already sourced on their posts.
+
+**The parkade facts** (the 6 foot 5 height cap, the North Parkade entrance on Carlton
+Street) were not re-sourced this run: they were read off `wcc.mb.ca` on 2026-12-28 for
+`blog-winnipeg-renovation-show.html`, and this post links there rather than repeating
+the rates.
+
+**February daylight.** Sunrise and sunset tables for Winnipeg put sunset in the first
+week of February at about 5:30 p.m. The post says "by about half past five" rather than
+a minute, because no 2027-specific table was read.
+
+**Not sourced, so not written:** exhibitor counts, floor area, the floor the show
+occupies, parking prices for the show weekend, and anything about what is on display.
+
+---
+
 ## blog-winnipeg-renovation-show.html, published 2026-12-28
 
 **The show itself** comes from the organiser's own site. `winnipegrenovationshow.com`

@@ -7,6 +7,100 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-29
+
+**Part 1, businesses verified (6, the stalest batch: the six oldest `2026-11-21`
+entries, all of them named on `blog-queer-owned-businesses-winnipeg.html`).** All six
+confirmed trading, and **no page needed a correction this run**. That post quotes no
+hours or prices for any of them and already carries a "Before you go" box telling
+readers to check with the business, so there was nothing date-bound to go stale. All
+six stamped 2026-12-29.
+
+- **Club 200, 190 Garry St: open.** Current venue and nightlife listings carry the
+  address with evening service and the phone number 204-943-6045; one gives a kitchen
+  open daily from 4 p.m. Listings disagree on the closing hour, which is why none is
+  on the page. The post's claims (trading since 1988, drag shows, karaoke, a dance
+  floor and an attached restaurant) are unchanged.
+- **Club Happenings, 114b Osborne St: open.** Listed as an Indigenous-owned queer
+  nightclub in the basement unit of the former Cavern, with ticketed club nights
+  through the 2026-27 season. The post says it is queer-owned and operated and carries
+  on a line of Winnipeg queer clubs going back decades, which the listings support
+  (they name the Happenings Social Club, 1974 to 2002, as the predecessor).
+- **Eadha Bakery Worker Co-op, 577 Ellice Ave: open.** Carried at that address by the
+  West End BIZ and by several current listings, all agreeing it is closed Sunday and
+  Monday. Weekday hours differ between listings, so none was added; the post quotes
+  none. Worker-ownership confirmed. Formerly Eadha Bread.
+- **Good Fortune Barbershop, 555 Osborne St: open.** Live online booking with a current
+  service list, the address, and 204-453-8321. The shop's own Square profile describes
+  it as LGBTQ+ owned and operated. The post's claim that it prices by hair length rather
+  than by a gendered label was not re-sourced this run and was left as written.
+- **Joe Black Coffee & Bar, 2037 Portage Ave: open.** `joeblackcoffee.ca` is live, gives
+  the Portage Avenue address and describes the business as privately owned and operated;
+  it publishes no hours and carries an "under construction" banner pointing to a phone
+  number for menus. Directory listings agree on the address. Some reviews mention a
+  change of owner, which does not contradict anything the post says.
+- **Vantage Vintage Boutique, 70 Albert St, Unit 210: open.** Carried at that address by
+  current listings with Instagram @vantagevintagebtq and 204-801-5681, still run by
+  Michael Duchon and Joshua Alderson, still a curated rack sourced from the late 1800s
+  to the 1980s. Exactly what the post says. One listing differs on the unit number.
+
+**Ledger backfill sweep.** `blog-winnipeg-snow-clearing-map.html` swept. It names **no
+commercial business**: everything in it is a City of Winnipeg service or channel (the
+snow clearing map, the Know Your Zone app, 311, email notifications, the City's social
+accounts). Nothing added. Moved to "Swept". For today's post, the one business it names
+that the ledger tracks is **RBC Convention Centre Winnipeg**, already an entry from
+yesterday's run; this filename was appended to its `pages`.
+
+**Part 2, new post.** `blog-mid-canada-rv-marine-sale-winnipeg.html`, "Winnipeg RV and
+Boat Show 2027: Feb 4 to 7 Tickets". Events queue, first entry, taken in order. Form:
+**host's notes** (the last three were question and answer, comparison and explainer).
+
+The queue entry was written on 2026-12-28 with the warning that the organiser publishes
+no dates and that the third-party February 4 to 7 dates must not be used. **That is now
+resolved in the organiser's favour.** `midcanadarvandmarinesale.ca` still publishes
+nothing, but its own "Buy Tickets Now" button leads to the show's ticket page, which
+sells the **Manitoba RV & Boat Sale 2027** for Thursday February 4 (3 to 9 p.m.), Friday
+February 5 (3 to 9 p.m.), Saturday February 6 (10 a.m. to 7 p.m.) and Sunday February 7
+(10 a.m. to 4 p.m.) at the RBC Convention Centre, 375 York Ave, at **$15 for a one-day
+adult ticket, ages 17 and under free**, with no multi-day or family rate offered. The
+post carries both of the show's names, because a reader searching for tickets meets
+both. The "fills the whole third floor" claim is still third-party only and was kept
+off the page. Full provenance in `post-sources.md`.
+
+One thing worth flagging for a later run: the post originally said the weekend was the
+quiet one downtown because the Jets are away (their nine-day All-Star break runs
+February 4 to 12, which the team's own schedule release confirms). Our own calendar then
+showed the **Ram Motorsports Spectacular at 2 p.m. in Canada Life Centre on both the
+Saturday and the Sunday**, plus the Banff Mountain Film Festival at the Concert Hall on
+the Saturday evening, so that paragraph was rewritten before publishing to say the
+opposite: go Saturday morning, not Saturday afternoon. Checking `events-data.js` against
+a claim about how busy downtown is should be a standing habit.
+
+**Part 2b, events calendar.**
+- Added: **Mid Canada RV and Marine Sale**, February 4 to 7, 2027, RBC Convention Centre,
+  375 York Ave, `confirmed` (organiser's own ticket page), pointing at today's post.
+- Removed: **Candlelight: Hans Zimmer, then Queen and the Beatles** (ended 2026-11-28,
+  31 days past, a one-off programme).
+- Typical entries starting within 60 days, all three left `typical`: the Nestaweya River
+  Trail season and the Warming Huts (theforks.com and warminghuts.com both answer
+  WebFetch with a bot-check interstitial rather than a page, so nothing could be read),
+  and the snow maze at A Maze in Corn, where `cornmaze.ca` says only "Opens: mid January
+  2027" with no firm date, which is what our entry already assumes.
+- Events queue refill: **nothing added.** The canadalifecentre.ca and
+  burtoncummingstheatre.ca calendars were read for January 10 to February 28, 2027 and
+  every event on both already has either a calendar entry or a queue entry (Air Supply,
+  Dropkick Murphys and Gerry Dee are all queued). The calendar now holds 141 entries, 116
+  upcoming, 25 stale; the stale ones are all under 30 days past and were left in place.
+- `events.html` regenerated; `sitemap.xml` `<lastmod>` set to 2026-12-29 for the new post,
+  `events.html`, `blog.html` and the homepage.
+
+**Owner note, carried forward.** `tourismwinnipeg.com` still answers 403 to WebFetch, and
+`gorving.ca` now does too. `theforks.com` and `warminghuts.com` return a bot-check page
+rather than content. These look like the hosts rather than the allowlist; organiser sites
+otherwise load normally.
+
+---
+
 ## 2026-12-28
 
 **Part 1, businesses verified (6, the stalest batch: the six oldest `2026-11-21`

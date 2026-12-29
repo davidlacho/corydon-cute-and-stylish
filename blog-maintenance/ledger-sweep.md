@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-snow-clearing-map.html
 - blog-winnipeg-spring-river-thaw.html
 - blog-winnipeg-st-vital-guide.html
 - blog-winnipeg-three-city-halls.html
@@ -58,6 +57,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-snow-clearing-map.html (2026-12-29). No ledger entries needed: the post names no commercial business. Everything it names is a City of Winnipeg service or channel (the snow clearing map, the Know Your Zone app, 311, the City's email notifications and social accounts), none of which the ledger tracks.
 - blog-winnipeg-short-term-rental-compliance.html (2026-12-28). No ledger entries needed: the post names no commercial business at all. Its only named parties are the City of Winnipeg, its bylaw enforcement team and Airbnb, which are not businesses the ledger tracks.
 - blog-winnipeg-shopping-districts.html (2026-12-27). Names four commercial shopping centres, all already in the ledger: Polo Park shopping centre, St. Vital Centre, Kildonan Place and The Forks Market. This filename was appended to each of their `pages` arrays. Everything else it names is a district (Exchange, Osborne Village, Academy Road, Corydon Avenue), not a business.
 - blog-winnipeg-seasons-guide.html (2026-12-26). No ledger entries needed: the post names no commercial business, only Environment Canada, The Forks, Corydon Avenue and three sibling guides.
