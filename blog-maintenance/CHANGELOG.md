@@ -99,6 +99,15 @@ a claim about how busy downtown is should be a standing habit.
 rather than content. These look like the hosts rather than the allowlist; organiser sites
 otherwise load normally.
 
+**Part 3, accessibility and deploy.** pa11y (WCAG2AA) run on the four changed pages served
+locally: `blog-mid-canada-rv-marine-sale-winnipeg.html`, `blog.html`, `events.html` and
+the homepage. **4 pages checked, 4 passed, 0 errors.** The new post was re-checked on the
+live URL after deploy and also passed with no issues. Pushed to `main` as 7d88d1e; the
+GitHub Pages build for that commit completed successfully and
+`https://staywinnipeg.ca/blog-mid-canada-rv-marine-sale-winnipeg.html` returns 200 with
+the right title, with the card on `blog.html` and the February 4 to 7 entry on
+`events.html` both live. No stale remote branches: `origin/main` is the only one.
+
 ---
 
 ## 2026-12-28
