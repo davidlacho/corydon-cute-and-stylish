@@ -120,6 +120,18 @@ wristbands. `blog-festival-du-voyageur.html` has not been checked against that a
 may describe wristbands; it is worth a refresh run with the festival's own site as
 the source.
 
+**Pa11y, WCAG2AA, run against the live site after the deploy.** Five pages checked,
+five passed, zero errors: `blog-gerry-dee-winnipeg.html`,
+`blog-winterruption-winnipeg.html`, `/` (index), `blog.html` and `events.html`. No
+failures, so no re-test was needed.
+
+**Deploy verified.** Pushed to `main` as `2853d43`; the `pages-build-deployment` run
+for that commit completed successfully. `blog-gerry-dee-winnipeg.html`, `/blog`,
+`blog.html`, `events.html` and `blog-winterruption-winnipeg.html` all return 200 on
+the live site, the new post's card is on the live guide index, the live `<title>`
+is "Gerry Dee Winnipeg 2027: Feb 27 at the Burt, 8 p.m.", and the corrected Park
+Alleys sentence is live on the Winterruption page.
+
 **Pages changed:** `blog-gerry-dee-winnipeg.html` (new),
 `blog-winterruption-winnipeg.html`, `blog.html`, `index.html`, `events.html`,
 `articles-data.js`, `articles_data.json`, `events-data.js`, `sitemap.xml`,
