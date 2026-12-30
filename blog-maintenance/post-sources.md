@@ -16,6 +16,67 @@ Newest first.
 
 ---
 
+## blog-gerry-dee-winnipeg.html, published 2026-12-30
+
+**The show itself** comes from the Burton Cummings Theatre's own listing at
+`burtoncummingstheatre.ca/event/gerry-dee-2/`, read 2026-12-30: "Sat, Feb 27 @
+8:00 pm", Date "Sat, Feb 27, 2027", Start Time "8:00 pm", Event Category
+"Comedy", venue "Burton Cummings Theatre, 364 Smith St, Winnipeg, Manitoba",
+"Tickets go on sale Friday, October 9th at 10am", and the biography the post
+paraphrases (co-creator and star of CBC's Mr. D for eight seasons, host of
+Family Feud Canada, Templeton Dudge on Fox's Animal Control, two books, the
+first a national bestseller about teaching). **Watch the URL**: the older page
+at `/event/gerry-dee/` (no `-2`) is the January 23, 2025 "Funny You Should Say
+That" date and still reads as current. The 2027 show is the `-2` URL and carries
+no tour name, no support act, no doors time, no age rule and **no face value**,
+so none of those is stated on the page. The theatre's February calendar lists
+Dexter and the Moonrocks (13th), Dropkick Murphys (18th and 19th), WAR on the
+Catwalk (22nd) and Gerry Dee (27th), and nothing else.
+
+**The matinee** is carried over from our own `blog-rainbow-stage.html`, which
+sourced it from rainbowstage.ca: Broadway Sings with Rainbow Stage, Saturday
+February 27, 2 p.m., Centennial Concert Hall, 555 Main Street, singers from the
+company with the full Winnipeg Symphony Orchestra, Juliane Gallant conducting,
+ages five and up, sold by the orchestra at wso.ca rather than by the Rainbow
+Stage box office, $27 to $97 with children at $15.71. It was already a confirmed
+entry on our own `events-data.js` calendar.
+
+**The Concert Hall box-office counter hours** (Wednesday to Saturday, 11 a.m. to
+4 p.m.) and the parkade, the shut Rupert Avenue entrance and the clearance are
+linked to `blog-simon-garfunkel-story-winnipeg.html` rather than restated, which
+is where they were sourced. **The Burt's own entry rules** (bag cap, basement
+coat check and its charge, stair counts to each balcony, wheelchair seating by
+phone, box office opening one hour before the start, and the main-floor-over-
+balcony judgement for stand-up) are linked to `blog-nurse-john-winnipeg.html`
+for the same reason.
+
+**Hargrave St. Market**: 242 Hargrave Street, eight counters over two levels of
+True North Square, Saturday 9 a.m. to 11 p.m. and closed Sunday, read on
+`hargravestmarket.com` 2026-12-30. The Saturday hours are new to our notes; the
+figure already on file (Monday to Friday 7:30 a.m. to 10 p.m.) does not cover a
+Saturday and was not reused.
+
+**Distance between the two rooms**: 958 m by the street network between 364
+Smith St and 555 Main St, routed on OSRM's public server from Nominatim
+geocodes. The public server answers every profile with the driving one, so no
+pedestrian duration was taken from it and **no walk time in minutes appears on
+the page**; the post states the distance and the direction only.
+
+**Daylight on 2027-02-27** from `api.sunrise-sunset.org` for 49.8951, -97.1384,
+read from the UTC fields per the daylight-saving correction noted elsewhere in
+this file: sunset 2027-02-28T00:07:08Z, which is 6:07 p.m. CST on the 27th;
+civil twilight ends 00:39:29Z, 6:39 p.m. CST; day length 39,110 seconds, 10
+hours 52 minutes. Manitoba is on CST on that date (DST begins March 14, 2027).
+
+**Home-to-venue figure**: only the verified distance table's own entry is used,
+Centennial Concert Hall 4.3 km and about ten minutes by car. The Burton Cummings
+Theatre is not in that table, so no drive or walk time to it is stated, only
+that it is on the same downtown blocks.
+
+**The warming-huts closing date** (February 28) is our own `events-data.js`
+entry for the Warming Huts on the river trail, status `typical`, and is written
+on the page as the season's end rather than as an organiser announcement.
+
 ## blog-mid-canada-rv-marine-sale-winnipeg.html, published 2026-12-29
 
 **The dates, hours, venue and price** come from the show's own ticketing page.

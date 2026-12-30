@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-gerry-dee-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-30",
+    "title": "Gerry Dee Winnipeg 2027: Feb 27 at the Burt, 8 p.m.",
+    "image": "images/gerry-dee-microphone-stage.jpg",
+    "imageAlt": "A single microphone on a stand lit against a dark red stage backdrop",
+    "description": "Gerry Dee plays the Burton Cummings Theatre, 364 Smith Street, on Saturday, February 27, 2027 at 8 p.m. An hour-by-hour Saturday around it, matinee included.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 30, 2026</span>"
+  },
+  {
     "url": "/blog-mid-canada-rv-marine-sale-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-29",

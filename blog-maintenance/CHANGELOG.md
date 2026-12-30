@@ -7,6 +7,127 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-30
+
+**Part 1, businesses verified (6, the stalest batch: the six `2026-11-22` entries,
+all of them venues named on `blog-winterruption-winnipeg.html`).** All six confirmed
+trading, and the festival's own 2027 schedule at `winterruptionwpg.ca/schedule`,
+read today, lists every one of them by name with the address the ledger already
+holds. All six stamped 2026-12-30.
+
+- **The Handsome Daughter, 61 Sherbrook St: open.** On the festival schedule for
+  three nights, with an early show and a late show on both the Friday and the
+  Saturday. Current venue and ticketing listings carry the address; they disagree
+  on its ordinary hours, so none is on the page and none was added.
+- **Sidestage, 700 Osborne St: open.** The only room on the schedule every one of
+  the five nights. Manitoba Music's venue profile and the ticketing sites carry
+  current bookings at the address.
+- **Park Alleys, 730 Osborne St: open.** `parkalleys.com` is live at the address
+  with hours of Tuesday to Thursday and Sunday noon to midnight, Friday and
+  Saturday noon to 1 a.m., Monday closed, and no closure notice. A CTV headline
+  about a Winnipeg bowling alley "saved after closure" was checked and is a
+  different, unnamed alley in Windsor Park, from December 2024.
+- **The Park Theatre, 698 Osborne St: open.** On the schedule three nights, and
+  selling dated shows into 2027 at the address.
+- **Public Domain, 633 Portage Ave: open.** On the schedule for the Friday and the
+  Saturday; Songkick and Showpass carry current bookings and the Winnipeg Public
+  Library runs programming in the room.
+- **Cornerstone, 300 Hugo St N: open.** The hardest of the six to source, because
+  general search returns nothing for a venue at that address. The festival's own
+  schedule settles it: Cornerstone, 300 Hugo St N, doors 7 p.m. on Wednesday
+  January 20, pure pulp at 8 and Chad VanGaalen at 9. That matches what the post
+  already says.
+
+**Three corrections on `blog-winterruption-winnipeg.html`.** Reading the organiser's
+schedule to verify the venues turned up three claims on the page that the schedule
+contradicts, all now fixed, with `article:modified_time`, `dateModified` and the
+sitemap `<lastmod>` moved to today:
+
+- The page said the Park Theatre, Sidestage and Park Alleys "all three run at once"
+  on the Thursday, the Friday **and the Saturday**. Park Alleys is booked for the
+  Thursday and the Friday only; the Saturday block runs on two rooms. Corrected.
+- It said Cloud Rat and Blue Hawaii land on the Saturday "an hour apart". They are
+  half an hour apart and they overlap: Cloud Rat at the Handsome Daughter at 11
+  p.m., Blue Hawaii at the Park Theatre at 11:30. Corrected, with both rooms named.
+- It said "doors run from about 6:15 p.m." and that "every set of the festival is
+  played after dark". The West End Cultural Centre opens at 1 p.m. on the Sunday
+  for an afternoon set before its own evening bill. Corrected to evening doors from
+  about 6 p.m., with the afternoon show named as the exception.
+
+The page's "all ages except Public Domain, 18+ on the Friday and the Saturday" claim
+was **not** re-sourced: the schedule page carries no age flags, and the claim was
+left exactly as written rather than guessed at either way.
+
+**Part 1, backfill sweep.** `blog-winnipeg-spring-river-thaw.html` swept and moved to
+"Swept". No ledger entries needed: it names no commercial business at all, only the
+two rivers, Manitoba's Hydrologic Forecast Centre, the Red River Floodway, the City
+of Winnipeg's seasonal patio program and The Forks riverwalk. Its patio and
+restaurant references are generic, with no establishment named.
+
+**Part 2, new post: `blog-gerry-dee-winnipeg.html`,** "Gerry Dee Winnipeg 2027: Feb 27
+at the Burt, 8 p.m." First entry of the Events queue, taken as written. No rollover
+was due and the Refresh queue is empty, so the every-third-run refresh rule was
+skipped. Form is **one-day plan**, chosen by the rotation rule: the last three posts
+were comparison (12-27), explainer (12-28) and host's notes (12-29).
+
+- **The queue entry's URL warning applied in reverse, and it matters.**
+  `burtoncummingstheatre.ca/event/gerry-dee/` is the January 23, 2025 "Funny You
+  Should Say That" date and still reads as a live listing. The 2027 show is at
+  `/event/gerry-dee-2/`, which the theatre's own calendar links, and that is the
+  page read today: Saturday February 27, 2027, 8 p.m., 364 Smith St, category
+  Comedy, on sale Friday October 9 at 10 a.m. **No face value, no doors time, no
+  support act, no tour name and no age rule are published for this date, so the
+  post states none of them.**
+- The matinee that makes the day is our own, already a confirmed calendar entry:
+  Broadway Sings with Rainbow Stage, 2 p.m. at the Centennial Concert Hall, Juliane
+  Gallant conducting, sold by the orchestra at $27 to $97 with children at $15.71.
+- Hargrave St. Market's **Saturday** hours, 9 a.m. to 11 p.m. and closed Sunday,
+  were read on `hargravestmarket.com` today and are new to our notes; the
+  Monday-to-Friday figure already on file does not cover a Saturday.
+- **No walk time in minutes between the two venues is on the page.** OSRM's public
+  server answers every profile with the driving one, so only the routed street
+  distance, just under a kilometre, and the direction are stated. The only
+  home-to-venue figure is the verified table's own, 4.3 km and about ten minutes by
+  car to the Concert Hall; the Burt is not in that table and nothing is claimed for
+  it.
+- Image: `images/gerry-dee-microphone-stage.jpg`, a new download, checked unused
+  across `articles-data.js`, `articles_data.json` and `blog.html`, and viewed before
+  use.
+- Ledger: no new business. `Burton Cummings Theatre`, `Hargrave St. Market` and
+  `True North Square` gained this filename.
+
+**Part 2b, events calendar.** `update-events.py --check` reported no problems, only
+26 stale entries, none of them yet more than 30 days past (the oldest ended
+2026-12-03, 27 days ago), so none was removed and none was due a post refresh this
+run. The three `typical` entries starting inside 60 days (the Nestaweya River Trail
+season, the snow maze and the Warming Huts) were checked and left typical:
+`theforks.com` answers a bot-verification page to `WebFetch`, so no published date
+could be read, and the playbook forbids setting `confirmed` without one. One entry
+added for today's post: Gerry Dee, 2027-02-27, 8 p.m., Burton Cummings Theatre,
+confirmed. `events.html` regenerated, `<lastmod>` moved to today.
+
+**Nothing added to the events queue this run, and that is a finding rather than a
+skip.** Everything the two-to-eight-week window turned up already has a post or a
+queue entry: the Burt's own calendar holds nothing between February 27 and March 9;
+the arena's calendar shows only the Harlem Globetrotters on January 5, which is
+already covered; Beetlejuice (Jan 29-31), Hilary Duff (Jan 30) and Simple Plan
+(Feb 2) all have posts; Festival du Voyageur, Real to Reel and the Banff Mountain
+Film Festival are all on the calendar.
+
+**For a later run, not done today (one post per run).** CTV reports that Festival du
+Voyageur has moved its 2027 park passes to electronic admission in place of physical
+wristbands. `blog-festival-du-voyageur.html` has not been checked against that and
+may describe wristbands; it is worth a refresh run with the festival's own site as
+the source.
+
+**Pages changed:** `blog-gerry-dee-winnipeg.html` (new),
+`blog-winterruption-winnipeg.html`, `blog.html`, `index.html`, `events.html`,
+`articles-data.js`, `articles_data.json`, `events-data.js`, `sitemap.xml`,
+`llms.txt`, and the four maintenance files. `check-blog-listing.py` prints OK at 230
+posts; `apply-chrome.py --check` prints OK.
+
+---
+
 ## 2026-12-29
 
 **Part 1, businesses verified (6, the stalest batch: the six oldest `2026-11-21`

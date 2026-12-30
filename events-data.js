@@ -866,6 +866,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Gerry Dee",
+      "url": "/blog-gerry-dee-winnipeg.html",
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "time": "8 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Jets six-game homestand",
       "url": "/blog-winnipeg-jets.html",
       "start": "2027-03-01",
