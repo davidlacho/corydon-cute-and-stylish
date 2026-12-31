@@ -118,6 +118,22 @@ North Square, Cityplace and Winnipeg Square.
   19). wcc.mb.ca returned no event list. The queue still holds three entries.
 - `events.html` regenerated and its sitemap `<lastmod>` moved to 2026-12-31.
 
+**Part 3, pa11y and deploy.** Pushed to `main` as `ffbfc9e`; the GitHub Pages
+"pages build and deployment" run for that commit completed successfully and all four
+changed pages return 200. `pa11y --standard WCAG2AA` run on the four pages this run
+touched, all four clean, 0 errors:
+
+| Page | Result |
+| --- | --- |
+| `https://staywinnipeg.ca/blog-air-supply-winnipeg.html` | No issues found |
+| `https://staywinnipeg.ca/blog.html` | No issues found |
+| `https://staywinnipeg.ca/events.html` | No issues found |
+| `https://staywinnipeg.ca/` | No issues found |
+
+Live checks: the new card appears in the `blog.html` grid and the Air Supply entry
+appears on `events.html`. No remote branches other than `main` exist, so none needed
+deleting.
+
 ---
 
 ## 2026-12-30
