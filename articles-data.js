@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-air-supply-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2026-12-31",
+    "title": "Air Supply Winnipeg 2027: Feb 28 Tickets and Parking",
+    "image": "images/air-supply-two-microphones-stage.jpg",
+    "imageAlt": "Two microphones on tall stands lit red and purple against a dark stage",
+    "description": "Air Supply play Canada Life Centre, 300 Portage Ave, on Sunday, February 28, 2027 at 7:30 p.m. Doors, the heated parkade, the BLUE line and bag rules.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>5 min read</span>\n                                <span>December 31, 2026</span>"
+  },
+  {
     "url": "/blog-gerry-dee-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-30",

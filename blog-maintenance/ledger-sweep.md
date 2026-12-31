@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-st-vital-guide.html
 - blog-winnipeg-three-city-halls.html
 - blog-winnipeg-thrift-vintage-shopping.html
 - blog-winnipeg-transit-basics-getting-downtown-from-corydon.html
@@ -55,6 +54,8 @@ last because they are partly covered.
 - blog-winnipeg-vietnamese-pho-guide.html
 
 ## Swept
+
+- blog-winnipeg-st-vital-guide.html (2026-12-31). Two businesses, both already in the ledger, with this filename appended to their `pages`: Harth Mozza & Wine Bar on St Anne's Road and St. Vital Centre. Everything else it names is an institution: Riel House National Historic Site, St. Vital Park, Parks Canada and the Manitoba Historical Society.
 
 - blog-winnipeg-spring-river-thaw.html (2026-12-30). No ledger entries needed: the post names no commercial business. Everything it names is an institution or a public body, the Red and Assiniboine rivers, Manitoba's Hydrologic Forecast Centre, the Red River Floodway, the City of Winnipeg's seasonal patio program and The Forks riverwalk. Its patio and restaurant references are generic, with no establishment named.
 - blog-winnipeg-snow-clearing-map.html (2026-12-29). No ledger entries needed: the post names no commercial business. Everything it names is a City of Winnipeg service or channel (the snow clearing map, the Know Your Zone app, 311, the City's email notifications and social accounts), none of which the ledger tracks.

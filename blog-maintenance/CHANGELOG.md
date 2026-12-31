@@ -7,6 +7,119 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2026-12-31
+
+**Part 1, businesses verified (6, the stalest batch: the six `2026-11-23` entries).**
+All six confirmed trading. None had closed, moved or been renamed, so no page needed
+a correction. All six stamped 2026-12-31.
+
+- **Canad Inns: open.** Verified through the event the page actually names. Red River
+  Exhibition Park's own event listing gives Canad Inns Winter Wonderland as Friday
+  November 27, 2026 to Saturday January 2, 2027, which matches
+  `blog-winnipeg-christmas-lights-tour.html` exactly, closing date included. The show
+  is running as this entry is written, with two nights left.
+- **Smokin' Hawg BBQ, 1867 Springfield Rd: open, with a caveat.** Current listings at
+  the address on MapQuest and Tripadvisor carry no permanently-closed flag, and no
+  news item reports a closure. Two things are worth recording for the next run. The
+  operator's own domain, smokinhawgbbqco.com, does not resolve from this environment,
+  and Yelp's 2026 Winnipeg barbecue roundups list the business in Oakbank and North
+  Kildonan without naming the Springfield Road room. The page's existing claim that
+  the dining room closes for the winter while catering and the banquet room keep going
+  was therefore left exactly as written rather than tightened or dropped. A Texas
+  "Smokin' Hawg BBQ" reported permanently closed, and a Grunthal, Manitoba listing
+  marked closed in winter, were both checked and are not this business.
+- **SquarePeg Tours: open.** Travel Manitoba's directory listing is live and carries a
+  current programme: the Naughty Bawdy, Murder Mystery and Mayhem, Wicked Winnipeg and
+  Under the Golden Boy tours, the October-only Exchange District Ghost Walk and Haunted
+  Winnipeg Bus Tour, and the December-only Winnipeg Winter Bus Tours. The ledger
+  address was blank and is now filled from that listing: Via Rail Station, 123 Main St.
+- **St. Norbert Farmers' Market, 3514 Pembina Hwy: open.** The market's own site says
+  winter hours are in effect, Saturdays 10 a.m. to 2 p.m., running October 17, 2026 to
+  May 15, 2027. Nothing on `blog-winnipeg-farmers-markets-guide.html`,
+  `blog-winnipeg-food-trucks.html` or `blog-winnipeg-free-things-to-do.html` contradicts
+  that, so none was touched.
+- **Tall Grass Prairie Bread Co., 1 Forks Market Rd: open.** Carried on The Forks' own
+  tenant directory with a phone number. Third-party listings disagree on whether it
+  closes at 6:30 or 7 p.m., so no hours were added to
+  `blog-winnipeg-bakeries-artisan-bread.html`.
+- **Teekca's Aboriginal Boutique, 1 Forks Market Rd: open.** On The Forks' own shop
+  directory with phone, fax and email. The directory gives only the market's general
+  shop hours, not the boutique's own, and none were added to
+  `blog-indigenous-winnipeg.html`.
+
+**Part 1, backfill sweep.** `blog-winnipeg-st-vital-guide.html` swept and moved to
+"Swept". Two businesses, both already in the ledger, with the filename appended to
+their `pages`: Harth Mozza & Wine Bar on St Anne's Road and St. Vital Centre.
+Everything else the post names is an institution (Riel House National Historic Site,
+St. Vital Park, Parks Canada, the Manitoba Historical Society), so no new entry was
+created.
+
+**Part 2, new post: `blog-air-supply-winnipeg.html`,** "Air Supply Winnipeg 2027: Feb
+28 Tickets and Parking". First entry of the Events queue, taken as written. No rollover
+was due and the Refresh queue is empty, so the every-third-run refresh rule was skipped.
+
+Form is **comparison**, chosen by the rotation rule: the last three posts were
+explainer, host's notes and one-day plan. The two options set against each other are
+the heated True North Square parkade and the BLUE line, on the axes that actually
+decide a 7:30 p.m. Sunday in late February: cost, cold exposure at each end, and
+getting home on a night when transit runs thinner than it does on a Friday. Two
+subject-specific headings, one `.info-box`, and the "Where to stay" section the event
+rules allow.
+
+Facts and their limits:
+
+- The arena's own calendar, read today, gives Sunday February 28, 2027 at 7:30 p.m.
+  at Canada Life Centre, 300 Portage Ave. It prints no face value and no doors time,
+  so the post quotes neither; doors are given as an hour before the posted start,
+  which is the arena's standing rule as already set out in `blog-winnipeg-jets.html`.
+- The Canadian leg is billed as the A Matter of Time Canada Tour with Glass Tiger as
+  special guest, which comes from Destination Toronto's listing for the March 6
+  Toronto date. The Winnipeg listing names only the headliner, and the post says so
+  rather than asserting the support act for this date. Resale asking prices found in
+  search ($84 to $107) are deliberately not on the page.
+- Daylight for February 28, 2027: sunset 6:09 p.m., usable light to about 6:41,
+  10 hours 55 minutes in the day. Consistent with the 6:07 p.m. figure already on the
+  Gerry Dee post for the day before.
+- Arena door, bag and ticket rules and the parkade geography are linked to
+  `blog-winnipeg-jets.html` rather than repeated or re-sourced; fares come from
+  `blog-transportation.html`. The walk from the house to the Osborne Village BLUE line
+  stops is not in the verified distance table, so the post says only "a short walk"
+  and states no figure.
+
+Image: Unsplash `photo-1683304554885-656332c636a9`, two microphones on stands under red
+and purple light, saved as `images/air-supply-two-microphones-stage.jpg`. New to the
+site, and chosen because the act is a duo; the existing stage photographs all show a
+single microphone or a crowd.
+
+Ledger additions from the post: **Canada Life Centre, 300 Portage Ave** added as a new
+entry, verified today. `blog-air-supply-winnipeg.html` appended to the `pages` of True
+North Square, Cityplace and Winnipeg Square.
+
+**Part 2b, events calendar.**
+
+- `update-events.py --check` reported no data problems. One entry added: **Air Supply,
+  2027-02-28, 7:30 p.m., Canada Life Centre, 300 Portage Ave, confirmed**, pointing at
+  the new post. 143 entries, 116 upcoming.
+- 27 stale entries, all of them one-off concerts, games and holiday shows whose end
+  dates fall between 2026-12-03 and 2026-12-30. None is yet more than 30 days past, so
+  none was removed; the oldest, "WSO: Handel's Messiah" (ended 2026-12-03), becomes
+  removable on the 2027-01-03 run.
+- Typical entries starting within 60 days, all three checked and all three left
+  typical: the **Nestaweya River Trail** skating season (The Forks publishes no 2027
+  opening date and says timing depends on ice), the **snow maze at A Maze in Corn**
+  (cornmaze.ca says "mid-January 2027" with no firm date, which is what the entry
+  already holds), and the **Warming Huts** (The Forks aims for the third week of
+  January, weather permitting). No date was promoted to confirmed.
+- **Nothing added to the events queue this run.** The two-to-eight-week window,
+  January 14 to February 25, 2027, is already fully covered. The Canada Life Centre
+  calendar for January 25 to February 25 holds six events and every one is already on
+  the calendar; the Burton Cummings Theatre calendar for the same window holds six and
+  every one is on the calendar or already queued (Dropkick Murphys, February 18 and
+  19). wcc.mb.ca returned no event list. The queue still holds three entries.
+- `events.html` regenerated and its sitemap `<lastmod>` moved to 2026-12-31.
+
+---
+
 ## 2026-12-30
 
 **Part 1, businesses verified (6, the stalest batch: the six `2026-11-22` entries,

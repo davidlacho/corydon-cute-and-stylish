@@ -875,6 +875,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Air Supply",
+      "url": "/blog-air-supply-winnipeg.html",
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "time": "7:30 p.m.",
+      "venue": "Canada Life Centre, 300 Portage Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Winnipeg Jets six-game homestand",
       "url": "/blog-winnipeg-jets.html",
       "start": "2027-03-01",

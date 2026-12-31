@@ -16,6 +16,46 @@ Newest first.
 
 ---
 
+## blog-air-supply-winnipeg.html, published 2026-12-31
+
+- **Date, start time and venue.** `canadalifecentre.ca/events`, read 2026-12-31:
+  Air Supply, Feb 28, 2027, 7:30 p.m., Canada Life Centre. The calendar carries no
+  doors time, no support act and no face value, only a Ticketmaster link, which is
+  why the post quotes no price. February 28, 2027 is a Sunday.
+- **Tour billing and support act.** Destination Toronto's events listing for the
+  March 6, 2027 Toronto date, read 2026-12-31, names the run "Air Supply, A Matter
+  Of Time Canada Tour" with Glass Tiger as special guest. Resale aggregators list
+  Glass Tiger on the Winnipeg date as well, but the arena's own listing does not,
+  so the post says the Canadian leg is billed that way and that the Winnipeg
+  listing names only the headliner. Resale asking prices seen in search results
+  ($84 to $107) are deliberately not on the page.
+- **Arena doors, bags, tickets and parking geography.** Not re-sourced this run.
+  Reused from `blog-winnipeg-jets.html`, which the post links: gates an hour before
+  the posted start, metal detector before the ticket scan, small bags only and
+  inspected, no bag check on site, phone tickets that a screenshot will not scan;
+  True North Square parkade at 242 Hargrave St with the vehicle entrance on Carlton
+  St and a walkway to the arena, Cityplace at Hargrave and St. Mary, Winnipeg
+  Square and the Millennium Library lots on the same walkway system, event rates in
+  the arena's own fan-guide parking page.
+- **Transit.** From `blog-transportation.html`: BLUE line on the Southwest
+  Transitway and then Portage Avenue, 2026 adult fare $3.45 cash or $3.10 peggo
+  e-cash, 90-minute transfer. The claim that Sunday evening service runs thinner is
+  written as a reason to check Navigo rather than as a schedule, because no Sunday
+  timetable was read.
+- **Daylight.** sunrise-sunset.org for Winnipeg, February 2027, read 2026-12-31.
+  Its table renders at UTC-5; converted to CST, February 28, 2027 gives sunrise
+  7:13 a.m., sunset 6:09 p.m., civil dusk about 6:41 p.m. and 10 h 55 min of
+  daylight. This is consistent with the 6:07 p.m. and 10 h 52 min already on
+  `blog-gerry-dee-winnipeg.html` for February 27.
+- **Festival du Voyageur, February 12 to 21, 2027.** From the confirmed entry
+  already in `events-data.js` and `blog-festival-du-voyageur.html`; not re-sourced.
+- **House facts.** Three bedrooms, 10 min / 3.9 km drive to Canada Life Centre and
+  about ten minutes on foot south to Corydon Avenue, all from the verified table in
+  `AGENT-INSTRUCTIONS.md`. The walk to the Osborne Village BLUE line stops is not in
+  that table, so the post says only "a short walk" and states no figure.
+
+---
+
 ## blog-gerry-dee-winnipeg.html, published 2026-12-30
 
 **The show itself** comes from the Burton Cummings Theatre's own listing at

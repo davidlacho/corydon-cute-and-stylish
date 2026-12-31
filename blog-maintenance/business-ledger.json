@@ -597,7 +597,8 @@
       "pages": [
         "blog-best-places-nearby-winnipeg.html",
         "blog-restaurants.html",
-        "blog-winnipeg-wine-bars-guide.html"
+        "blog-winnipeg-wine-bars-guide.html",
+        "blog-winnipeg-st-vital-guide.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -969,12 +970,12 @@
     },
     {
       "name": "SquarePeg Tours",
-      "address": "",
+      "address": "Via Rail Station, 123 Main St",
       "pages": [
         "blog-winnipeg-tours.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-31"
     },
     {
       "name": "St. Boniface Golf Club",
@@ -994,7 +995,7 @@
         "blog-winnipeg-free-things-to-do.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-31"
     },
     {
       "name": "Stella's Café & Bakery",
@@ -1026,7 +1027,7 @@
         "blog-winnipeg-bakeries-artisan-bread.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-31"
     },
     {
       "name": "Teekca's Aboriginal Boutique",
@@ -1035,7 +1036,7 @@
         "blog-indigenous-winnipeg.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-31"
     },
     {
       "name": "The Beer Can",
@@ -1268,7 +1269,7 @@
         "blog-winnipeg-steakhouses-bbq.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-31"
     },
     {
       "name": "Carnaval Brazilian BBQ",
@@ -1449,7 +1450,8 @@
       "address": "1225 St. Mary's Rd",
       "pages": [
         "blog-classic107-spring-break-winnipeg.html",
-        "blog-winnipeg-shopping-districts.html"
+        "blog-winnipeg-shopping-districts.html",
+        "blog-winnipeg-st-vital-guide.html"
       ],
       "status": "open",
       "last_verified": "2026-11-25"
@@ -2159,7 +2161,7 @@
         "blog-winnipeg-christmas-lights-tour.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-31"
     },
     {
       "name": "Merchant Kitchen",
@@ -2980,7 +2982,8 @@
         "blog-winnipeg-jets.html",
         "blog-guns-n-hoses-winnipeg.html",
         "blog-phoebe-bridgers-winnipeg.html",
-        "blog-gerry-dee-winnipeg.html"
+        "blog-gerry-dee-winnipeg.html",
+        "blog-air-supply-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-19"
@@ -2989,7 +2992,8 @@
       "name": "Cityplace",
       "address": "333 St Mary Ave at Hargrave St",
       "pages": [
-        "blog-winnipeg-jets.html"
+        "blog-winnipeg-jets.html",
+        "blog-air-supply-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-19"
@@ -2998,7 +3002,8 @@
       "name": "Winnipeg Square",
       "address": "360 Main St, underground at Portage and Main",
       "pages": [
-        "blog-winnipeg-jets.html"
+        "blog-winnipeg-jets.html",
+        "blog-air-supply-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-19"
@@ -3153,6 +3158,15 @@
       ],
       "status": "open",
       "last_verified": "2026-12-28"
+    },
+    {
+      "name": "Canada Life Centre",
+      "address": "300 Portage Ave",
+      "pages": [
+        "blog-air-supply-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-12-31"
     }
   ]
 }
