@@ -137,6 +137,22 @@ institutions and stay out, as they have been throughout.
   entries. Royal MTC's What's On page returns 404 and was not a source.
 - `events.html` regenerated and its sitemap `<lastmod>` moved to 2027-01-01.
 
+**Part 3, pa11y and deploy.** Pushed to `main` as `c38bc1a`; the GitHub Pages
+"pages build and deployment" run for that commit completed successfully and all four
+changed pages return 200. `pa11y --standard WCAG2AA` run on the four pages this run
+touched, all four clean, 0 errors:
+
+| Page | Result |
+| --- | --- |
+| `https://staywinnipeg.ca/blog-dropkick-murphys-winnipeg.html` | No issues found |
+| `https://staywinnipeg.ca/blog.html` | No issues found |
+| `https://staywinnipeg.ca/events.html` | No issues found |
+| `https://staywinnipeg.ca/` | No issues found |
+
+Live checks: the new card appears in the `blog.html` grid and both Dropkick Murphys
+nights appear on `events.html`. No remote branches other than `main` exist, so none
+needed deleting.
+
 ---
 
 ## 2026-12-31
