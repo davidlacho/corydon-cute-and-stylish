@@ -16,6 +16,50 @@ Newest first.
 
 ---
 
+## blog-dropkick-murphys-winnipeg.html, published 2027-01-01
+
+- **Dates, times and venue.** The theatre's own events calendar at
+  `burtoncummingstheatre.ca/events/`, read 2027-01-01: Dropkick Murphys, Thursday
+  February 18 and Friday February 19, 2027, both listed at 8:00 pm, Burton Cummings
+  Theatre, 364 Smith St. The same calendar lists nothing in the room between Dexter
+  and the Moonrocks on February 13 and these two nights, and nothing again until WAR
+  on the Catwalk on February 22, which is what the post states.
+- **Do not trust `/event/dropkick-murphys/`.** That page is the October 19, 2024 date
+  with Pennywise and The Scratch and reads as current, the same trap recorded for
+  Gerry Dee and WAR on the Catwalk. Use the calendar listing.
+- **No face value.** The calendar carries only a Find Tickets link for each date and
+  prints no price, so the post quotes none. A TicketSmarter resale page for February
+  18 gives a 7:00 pm start; it was rejected in favour of the venue's own 8 p.m.
+- **Tour framing, support and on-sale.** JamBase's announcement of the 2027 St.
+  Patrick's Day tour: opens February 5 at Revel in Albuquerque, closes March 11 at the
+  State Theatre in Portland, Maine; Home Front and Spiritual Cramp billed on the run;
+  tickets on sale Friday October 2 at 10 a.m. local. The Winnipeg listing names only
+  the headliner, so the post calls the support billed for the run rather than
+  confirmed for these nights. Aggregators disagree: one lists Spiritual Cramp alone
+  for both Winnipeg nights, another lists both acts for February 18.
+- **Daylight.** `api.sunrise-sunset.org` for 49.8951, -97.1384, read from the UTC
+  fields per the daylight-saving correction below: February 18, 2027 sunset
+  23:51:59Z and civil twilight end 00:24:55Z, which is 5:52 p.m. and about 6:24 p.m.
+  CST, day length 10 h 19 min; February 19, sunset 23:53:41Z and civil twilight end
+  00:26:33Z, 5:53 p.m. and about 6:26 p.m. CST, day length 10 h 22 min.
+- **Not re-sourced, linked instead.** The 1907 Walker history, the roughly 1,600
+  seats, the flat floor, the balcony stairs with no lift, the accessible main floor
+  and the Loge 1 and 2 phone booking through Ticketmaster all come from
+  `blog-trooper-burton-cummings-winnipeg.html` and `blog-nurse-john-winnipeg.html`.
+  Transit routes and fares come from `blog-transportation.html`, the festival from
+  `blog-festival-du-voyageur.html`, and the February 19 Concert Hall clash from
+  `blog-wso-symphonic-floyd-winnipeg.html`, all of which are already on our calendar.
+- **Distances.** Only the verified table's own figure is stated, Canada Life Centre
+  3.9 km and about ten minutes by car. No walk time between 364 Smith St and 555 Main
+  St is given, because that leg is not in the table; the post says "a short walk".
+- **Image.** Unsplash `photo-1654329903889-e2b4e642c2de` by Sean Mullen, a kilted
+  piper's hands on the chanter, photographed in Glasgow. Downloaded at 1600 px wide,
+  cropped from portrait to 1200x800 and saved as
+  `images/dropkick-murphys-bagpipe-chanter.jpg`. Checked unused across
+  `articles-data.js`, `articles_data.json` and `blog.html` before use.
+
+---
+
 ## blog-air-supply-winnipeg.html, published 2026-12-31
 
 - **Date, start time and venue.** `canadalifecentre.ca/events`, read 2026-12-31:

@@ -3,6 +3,16 @@
 // On blog.html (with JavaScript), entries with date after the visitor's local calendar day are omitted from the grid until that day.
 const ARTICLES_DATA = [
   {
+    "url": "/blog-dropkick-murphys-winnipeg.html",
+    "category": "winnipeg",
+    "date": "2027-01-01",
+    "title": "Dropkick Murphys Winnipeg 2027: Feb 18 and 19 Tickets",
+    "image": "images/dropkick-murphys-bagpipe-chanter.jpg",
+    "imageAlt": "Piper in a kilt with both hands on the chanter, the bag under one arm and the drones over the shoulder",
+    "description": "Dropkick Murphys play the Burton Cummings Theatre, 364 Smith Street, on February 18 and 19, 2027, both nights at 8 p.m. Tickets, which night to take, transit and seats.",
+    "metaHtml": "<span>Winnipeg Guides</span>\n                                <span>6 min read</span>\n                                <span>January 1, 2027</span>"
+  },
+  {
     "url": "/blog-air-supply-winnipeg.html",
     "category": "winnipeg",
     "date": "2026-12-31",

@@ -812,6 +812,24 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Dropkick Murphys",
+      "url": "/blog-dropkick-murphys-winnipeg.html",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "time": "8 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
+      "title": "Dropkick Murphys",
+      "url": "/blog-dropkick-murphys-winnipeg.html",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "time": "8 p.m.",
+      "venue": "Burton Cummings Theatre, 364 Smith St",
+      "status": "confirmed"
+    },
+    {
       "title": "Symphonic Floyd",
       "url": "/blog-wso-symphonic-floyd-winnipeg.html",
       "start": "2027-02-19",

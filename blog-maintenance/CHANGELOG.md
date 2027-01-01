@@ -7,6 +7,138 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2027-01-01
+
+**Part 1, businesses verified (6, the stalest batch: the one `2026-11-23` entry and
+five of the `2026-11-24` ones).** No closure, move or rename was found, so no page
+needed a correction. All six stamped 2027-01-01.
+
+- **The Good Lands Cafe, 679 Sargent Ave: still closed, and now properly sourced.**
+  The entry was already marked closed; this run found the evidence behind it. HappyCow
+  carries the listing flagged CLOSED, Yellow Pages marks the merchant permanently
+  closed, and a Penticton Herald piece on commercial rents reports the plant-based
+  Middle Eastern cafe at 679 Sargent shutting on December 21, 2024, with the landlord
+  wanting a higher rent. Third-party listings that still show it open (Tripadvisor,
+  Restaurant Guru, MenuPix, the CTV Buy Local page) are stale and were disregarded.
+  No page on the site names it; its `pages` array is a historical record only.
+- **The Grove Pub & Restaurant, 164 Stafford St: open.** `thegrovepub.ca` does not
+  resolve from this environment, so the check rests on third-party evidence: a Yelp
+  listing updated December 2026 at the address with about 30 reviews, Tripadvisor
+  reviews through 2026 at 4.1 from roughly 224, and no permanently-closed flag or news
+  item anywhere. A CTV story about a car driving into The Grove is from the COVID
+  winter of 2020 and is not current. No hours were added to any page, because the
+  directories disagree on them.
+- **The Indigenous Kitchen (food truck): open.** Manitoba Inc.'s profile of owner and
+  chef Tara Hall has the truck trading, based at the Oodena gas station at Taylor
+  Avenue and Kenaston Boulevard when it is not at a festival, with bannock and a
+  bannock bison burger as the sellers. The same piece reports a planned permanent
+  restaurant in a new retail development at Kenaston and Taylor, but it is undated and
+  says only "this fall", so nothing about a bricks-and-mortar location went on any
+  page and the ledger address stays blank: a truck's pitch is not an address.
+- **The Toad in the Hole Pub, 112 Osborne St: open, and the address confirmed.**
+  Songkick's venue page gives 112 Osborne St and lists Dr. Rocktopus playing the room
+  on December 31, 2026, the day before this run, after dates in July and September.
+  A mainmenus aggregator listing puts the pub at 155 Osborne Street; that is wrong and
+  was not used. The ledger address was already right.
+- **G G Gelati, 705 Corydon Ave: open.** Tourism Winnipeg still carries the listing,
+  and Tripadvisor has reviews from July and September 2026, one of them noting a price
+  rise to $6 for a two-flavour cup. That price is not on any page of ours and was not
+  added. An order.online page showing "Online ordering hours: Closed" is a snapshot of
+  a delivery window, not a closure, and a mainmenus review about indoor dining being
+  shut is roughly two years old.
+- **G.J. Andrews, 384 Academy Rd: open.** The shop's own site is live at the address
+  with hours of Monday to Saturday 9 a.m. to 8 p.m., Sunday noon to 5 p.m., closed on
+  statutory holidays, plus a current notice that the store was closed December 25 to
+  28 with online orders filled on December 29. That notice is this season's, which is
+  the strongest evidence of the six. No page on the site names the shop.
+
+**Part 1, backfill sweep.** `blog-winnipeg-three-city-halls.html` swept and moved to
+"Swept". No ledger entries needed: the post names no commercial business a visitor can
+walk into. Everything in it is an institution or a historical party, the City of
+Winnipeg, the City Archives and its History in Focus database, the Council Building and
+the Susan A. Thompson Building, the police and fire services, and the long-dead builders
+of the 1886 and 1964 halls.
+
+**Part 2, new post: `blog-dropkick-murphys-winnipeg.html`,** "Dropkick Murphys Winnipeg
+2027: Feb 18 and 19 Tickets". First entry of the Events queue, taken as written. No
+rollover was due and the Refresh queue is empty, so the every-third-run refresh rule was
+skipped.
+
+Form is **explainer**, chosen by the rotation rule: the last three posts were host's
+notes (12-29), one-day plan (12-30) and comparison (12-31), so walk, question and
+answer, ranked short list and explainer were open. Explainer was picked because the
+queue entry's own angle is a mechanism a visitor has to understand before choosing,
+two consecutive nights in one 1,600-seat room, and because the obvious alternative
+shape, setting the two nights against each other, is a comparison, which had just run.
+Two subject-specific headings, one `.info-box`, and the "Where to stay" section the
+event rules allow.
+
+Facts and their limits:
+
+- The theatre's own events calendar, read today, gives Thursday February 18 and Friday
+  February 19, 2027, both at 8 p.m., at 364 Smith St. **The trap the last two Burt runs
+  hit is here too**: `burtoncummingstheatre.ca/event/dropkick-murphys/` is the October
+  19, 2024 date with Pennywise and The Scratch and reads as current. The calendar
+  listing is the authority.
+- **No face value is published**, only a Find Tickets link, so the post quotes none.
+  A TicketSmarter resale page gives a 7 p.m. start for February 18; the venue's 8 p.m.
+  was used instead.
+- The 2027 St. Patrick's Day tour framing comes from JamBase: February 5 in Albuquerque
+  to March 11 in Portland, Maine, with Home Front and Spiritual Cramp billed for most of
+  the run and an October 2, 2026 on-sale. The Winnipeg listing names only the headliner,
+  and the post says the support is billed for the tour rather than confirmed for these
+  nights, because the aggregators disagree about which act plays Winnipeg.
+- Daylight for the two nights: sunset 5:52 p.m. and civil twilight ending about 6:24
+  p.m. on February 18, 5:53 and 6:26 on February 19, with 10 hours 20 minutes of light.
+- The room's history, seat count, stairs, accessible seating and the first-balcony
+  recommendation are linked to `blog-trooper-burton-cummings-winnipeg.html` and
+  `blog-nurse-john-winnipeg.html` rather than repeated; fares and routes to
+  `blog-transportation.html`; the festival to `blog-festival-du-voyageur.html`; the
+  February 19 Concert Hall clash to `blog-wso-symphonic-floyd-winnipeg.html`.
+- **No walk time between 364 Smith St and 555 Main St is stated**, because that leg is
+  not in the verified distance table; the post says "a short walk". The only
+  home-to-venue figure is the table's own 3.9 km and about ten minutes by car.
+
+Image: Unsplash `photo-1654329903889-e2b4e642c2de` by Sean Mullen, a kilted piper's
+hands on the chanter, cropped from portrait to 1200x800 and saved as
+`images/dropkick-murphys-bagpipe-chanter.jpg`. New to the site, checked unused first,
+and chosen because the pipes are the band's own signature rather than a generic stage
+shot, of which the site now has seven.
+
+Ledger additions from the post: none. The post names no new commercial business;
+`blog-dropkick-murphys-winnipeg.html` was appended to the `pages` of Burton Cummings
+Theatre and Canada Life Centre. The Centennial Concert Hall and Whittier Park are
+institutions and stay out, as they have been throughout.
+
+**Part 2b, events calendar.**
+
+- `update-events.py --check` reported no data problems. Two entries added, one per
+  night: **Dropkick Murphys, 2027-02-18 and 2027-02-19, 8 p.m., Burton Cummings
+  Theatre, 364 Smith St, confirmed**, both pointing at the new post. 145 entries, 115
+  upcoming.
+- 30 stale entries. The oldest, "WSO: Handel's Messiah", ended 2026-12-03 and is 29
+  days past, so nothing is yet removable; it becomes so on the 2027-01-03 run. The
+  rest are dated concerts, games and holiday shows from December, and the Jets and
+  Moose season posts already carry confirmed entries through April, so no game needed
+  rolling forward.
+- Typical entries starting within 60 days, all four checked and all four left typical.
+  cornmaze.ca still says the snow maze "Opens: mid January 2027" with no firm date,
+  which is what the entry holds. theforks.com publishes no opening date for the
+  Nestaweya River Trail skating season and says only that a fresh collection of
+  Warming Huts is coming this winter; its Arctic Glacier Winter Park page returns 404,
+  so nothing was promoted to confirmed.
+- **Two events added to the events queue**, both found on Prairie Theatre Exchange's
+  own site, which no previous run had checked: **Gaslight, January 19 to 31, 2027**
+  and **Behind the Moon, February 23 to March 7, 2027**, both at PTE, 3rd Floor,
+  Portage Place, Unit Y300-393 Portage Avenue. The site publishes the run dates and
+  the box office number but no show times and no prices, which the queue entries say.
+  Gaslight goes to the top of the queue on the chronological rule, ahead of Men
+  Without Hats on January 30; Behind the Moon sits last. The queue now holds four
+  entries. Royal MTC's What's On page returns 404 and was not a source.
+- `events.html` regenerated and its sitemap `<lastmod>` moved to 2027-01-01.
+
+---
+
 ## 2026-12-31
 
 **Part 1, businesses verified (6, the stalest batch: the six `2026-11-23` entries).**
