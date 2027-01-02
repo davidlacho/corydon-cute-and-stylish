@@ -16,6 +16,90 @@ Newest first.
 
 ---
 
+## blog-pte-gaslight-winnipeg.html, published 2027-01-02
+
+Read on 2027-01-02. Prairie Theatre Exchange redirects `https://pte.mb.ca` to
+`http://www.pte.mb.ca`, so every fetch below used the `www` host over http.
+
+- **`pte.mb.ca/gaslight`.** Run January 19 to 31, 2027. Preview Tuesday January 19,
+  opening Wednesday January 20. Based on the play by Patrick Hamilton, adapted by
+  Johnna Wright and Patty Jamieson. Director Marie Farsi; cast Mallory James,
+  Courtney Ch'ng Lancaster, Darren Martens, Glynis Ranney. Billed as a revival of the
+  Capitol Theatre, Port Hope production. Relaxed performance and ASL interpretation
+  both Friday January 29 at 7:30 p.m.; audio description Saturday January 30 at
+  7:30 p.m.; assistive listening hearing loop and hearing assist headsets.
+  **No running time and no content advisory are published for this production**, so
+  the post states neither. The Shaw Festival, Canada, US and Australia history is the
+  theatre's own claim in the artistic director's note and is attributed to the theatre
+  on the page.
+- **The calendar on the same page** is the only source for which dates are ticketed:
+  January 19 to 24 and 26 to 31, with Monday January 25 dark. January 23 and 30 link
+  to an availability list rather than a single seating chart, which is how a two-show
+  day appears there; the post does not assert a Saturday double and gives the
+  theatre's standing time pattern instead.
+- **`pte.mb.ca/tickets/things-to-know`.** Performance times Tuesday to Saturday
+  7:30 p.m., Saturday and Sunday 2:00 p.m. Last Call: up to 15 per show, in person at
+  the box office 30 minutes before showtime, first come first served, one per person.
+  Group discount 15% for 7 or more through the box office. All sales final, exchange
+  to another date of the same show up to 24 hours before at $5 a ticket. Talkback
+  Tuesday after the 2nd Tuesday performance; Wine Wednesday with a wine expert from
+  The Winehouse before the show on the 2nd Wednesday, $15 a person, ticket holders
+  only, 204-925-5256. Box office hours and the Unit Y300, 393 Portage Avenue address.
+  **The second Tuesday and Wednesday of this run are January 26 and 27**, which the
+  post states as dates.
+- **`pte.mb.ca/files/image/6a39ade1eb4ca/display/Single-Ticket-Map--Prices.jpg`.** The
+  price grid is published only as an image, so it was downloaded and read. Cherry
+  Karpyshin Mainstage Theatre, five bands (Premium+, Premium, Prime, Select, Super
+  Value): adult $63/$58/$48/$45/$40; senior $54/$49/$41/$39/$34; student
+  $54/$49/$15/$15/$15; Preview Tuesday $36/$34/$30/$28/$28; arts worker same as
+  student; 30 Below $18 in Prime, Select and Super Value only; Last Call $10 in every
+  band. The image does not say whether fees and taxes are included, so the post does
+  not claim either way.
+- **`pte.mb.ca/tickets/30-below`.** $18 seats for anyone 30 or under, ID required from
+  every person using one, a coupon for a $5 beverage, and a $5 seat upgrade at the box
+  office half an hour before curtain. **This page also quotes a parking coupon taking
+  parking "from $15 to $8", which does not match the $7 on the parking page.** Neither
+  pair of numbers was published; the post gives the parking page's $7 and says a
+  higher event price applies on some nights, which is the parking page's own wording.
+- **`pte.mb.ca/plan-your-visit/parking` and `pte.mb.ca/portage-place-updates-for-pte-patrons`.**
+  Heated underground parkade, zone 46615, entered southbound from Vaughan Street; the
+  Carlton Street entrance is permanently closed and northbound access to Vaughan from
+  Portage is closed during construction, detour north on Colony, east on Ellice, south
+  on Vaughan. Blue pillars by elevator 6, yellow pillars by elevators 4 and 5; pay
+  before going up at the machines by plate number or through ParkMobile. Regular charge
+  $7 for non-subscribers plus an unstated "event price". New street-level entrance on
+  Portage Avenue midway between Edmonton and Kennedy into a lobby with elevators 4 and
+  5, security guard inside, Downtown Community Safety Patrol outside offering walks to
+  cars and watching the bus stop. All elevators reach the third floor but only for PTE
+  season performances; elevator 6 opens on PTE's side, 4 and 5 open onto a yellow line
+  leading to the theatre, and the theatre recommends 4 and 5 because 6 backs up.
+  Sidewalks closed on Portage between Kennedy and Vaughan and on Vaughan beside the
+  mall. The walkway to the arena is closed, which the theatre says has freed parkade
+  spaces, and it still asks for extra time when Canada Life Centre has an event. Bike
+  rack inside the lobby doors, locked once the show starts; lobby lounge and café open
+  an hour before.
+- **Our own `events-data.js`** supplies the four arena collisions, all already confirmed
+  entries: Jets vs Minnesota 7 p.m. January 19, Jets vs New York Rangers 7 p.m.
+  January 21, Jets vs Buffalo 3 p.m. January 24, Hilary Duff 7:30 p.m. January 30. Also
+  Winterruption WPG January 20 to 24, the WSO's Beethoven and Sibelius on January 23 and
+  24, and Beetlejuice from January 29. All linked rather than re-described.
+- **The D19's Kennedy Street terminal** and the $3.45 cash / $3.10 peggo fare with a
+  90-minute transfer come from our own `blog-transportation.html`, which recorded the
+  June 21, 2026 terminal move.
+- **Daylight** from `api.sunrise-sunset.org` for 49.8951, -97.1384, read from the UTC
+  fields and converted to CST: January 19 sunset 5:01 p.m., civil twilight ending
+  5:37 p.m., 8 h 44 min of light; January 31 sunset 5:21 p.m., civil twilight ending
+  5:55 p.m., 9 h 18 min.
+- **No home-to-venue figure for 393 Portage Avenue is stated**, because it is not in the
+  verified distance table. Only Canada Life Centre's 3.9 km and about ten minutes by car
+  and the table's ten-minute walk to the Corydon Avenue stop appear on the page.
+- **Image:** Unsplash `photo-1769117522976-d75e752ebcce` by Nastia Petruk, a fringed
+  vintage table lamp lit in a dark room. Downloaded at 1600 px, centre-cropped to
+  1200x800 as `images/gaslight-pte-vintage-lamp.jpg`, checked unused across
+  `articles-data.js`, `articles_data.json` and `blog.html`, and viewed before use.
+
+---
+
 ## blog-dropkick-murphys-winnipeg.html, published 2027-01-01
 
 - **Dates, times and venue.** The theatre's own events calendar at

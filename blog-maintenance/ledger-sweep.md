@@ -12,7 +12,6 @@ last because they are partly covered.
 
 ## Not yet swept (top-down)
 
-- blog-winnipeg-thrift-vintage-shopping.html
 - blog-winnipeg-transit-basics-getting-downtown-from-corydon.html
 - blog-winnipeg-transit-history.html
 - blog-winnipeg-west-end-guide.html
@@ -54,6 +53,7 @@ last because they are partly covered.
 
 ## Swept
 
+- blog-winnipeg-thrift-vintage-shopping.html (2027-01-02). Six shops added unverified: Ragpickers Antifashion Emporium (90 Annabella St, 3rd floor), Clothing Bakery (70 Arthur St), Shop Take Care (109 Osborne St), the two MCC Thrift Shops (644 Burnell St and 445 Chalmers Ave) and Things (911 and 913 Corydon Ave). Old Gold Vintage Vinyl was already listed and gained this filename. The Royal Winnipeg Ballet itself is an institution and was not added.
 - blog-winnipeg-three-city-halls.html (2027-01-01). No ledger entries needed: the post names no commercial business a visitor can walk into. Everything it names is an institution or a historical party, the City of Winnipeg, the City of Winnipeg Archives and its History in Focus database, the Council Building and the Susan A. Thompson Building, the Winnipeg Police Service and the Winnipeg Fire Paramedic Service, and the long-dead builders of the 1886 hall (Barber and Barber, Robert Dewar) and the 1964 one (Green Blankstein Russell Associates).
 
 - blog-winnipeg-st-vital-guide.html (2026-12-31). Two businesses, both already in the ledger, with this filename appended to their `pages`: Harth Mozza & Wine Bar on St Anne's Road and St. Vital Centre. Everything else it names is an institution: Riel House National Historic Site, St. Vital Park, Parks Canada and the Manitoba Historical Society.

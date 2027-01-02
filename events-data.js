@@ -566,6 +566,15 @@ const EVENTS_DATA = [
       "status": "confirmed"
     },
     {
+      "title": "Gaslight at Prairie Theatre Exchange",
+      "url": "/blog-pte-gaslight-winnipeg.html",
+      "start": "2027-01-19",
+      "end": "2027-01-31",
+      "time": "7:30 p.m. Tuesday to Saturday, 2 p.m. Saturday and Sunday, dark January 25",
+      "venue": "Prairie Theatre Exchange, 3rd Floor, Portage Place, Unit Y300-393 Portage Ave",
+      "status": "confirmed"
+    },
+    {
       "title": "Winterruption WPG",
       "url": "/blog-winterruption-winnipeg.html",
       "start": "2027-01-20",

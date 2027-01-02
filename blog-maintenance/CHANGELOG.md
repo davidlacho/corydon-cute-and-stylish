@@ -7,6 +7,123 @@ recent entries to avoid repeating work.
 
 ---
 
+## 2027-01-02
+
+**Part 1, businesses verified (6, the stalest batch: the one `2026-11-24` entry and
+five of the `2026-11-25` ones, all on Corydon Avenue).** No closure, move or rename
+was found, so no page needed a correction. All six stamped 2027-01-02.
+
+- **Mr. Calzone, 653 Corydon Ave: open, with one stale flag disregarded.** A MapQuest
+  listing for the Corydon branch reads "Closed", but it carries no date or explanation
+  and is as likely to be a closed-for-now hours label. Against it: the Uber Eats store
+  page for Mr. Calzone (Corydon) is live at 653 Corydon Ave, an Access Winnipeg piece
+  names 653 Corydon among the chain's locations while reporting a new Northgate branch
+  opening in April 2025, and no Winnipeg closure roundup mentions the chain. No page on
+  the site names it; its `pages` array is empty.
+- **Passero Restaurant, 774 Corydon Ave: open.** `passero.ca` does not resolve from this
+  environment, so the check rests on third-party listings: Atmosfy carries the restaurant
+  at 774 Corydon Ave with opening hours, Wanderlog records the move from The Forks to
+  Little Italy, and a business directory describes it trading on Corydon. Several
+  aggregators still carry the old Forks Market address, which is what a move looks like
+  in directory data. No permanently-closed flag anywhere. No hours were added to any
+  page, because the listings disagree.
+- **Colosseo Ristorante Italiano, 670 Corydon Ave: open.** Yellow Pages, Restaurantji and
+  Tripadvisor all carry the address with current hours (closed Mondays), and the review
+  counts are large and recent: about 4.2 from 812 on Google, 3.9 from 146 on Restaurantji.
+  No hours went on any page; one listing still shows an older Thursday schedule.
+- **Santa Lucia Pizza, 905 Corydon Ave: open.** Live OpenTable, AAA TripCanvas, DoorDash
+  and Yellow Pages listings at the Corydon address, with a lounge that runs late. The
+  sources disagree about closing time by up to an hour, so no hours were added.
+- **Saperavi Georgian Cuisine, 709 Corydon Ave: open.** OpenTable carries the restaurant
+  at 709 Corydon Ave with a Tuesday-to-Sunday schedule and no Monday service, and the
+  address and phone number match the ledger. Three listings give three different sets of
+  hours, so none was published.
+- **Sugar + Salt Bakeshoppe, 897 Corydon Ave Unit 103: open.** A bakery directory carries
+  the full address with a current hours table, and no closure flag appeared anywhere. The
+  table is truncated after Tuesday, so nothing about hours went on the eight pages that
+  name the shop.
+
+**Part 1, backfill sweep: `blog-winnipeg-thrift-vintage-shopping.html`.** Six shops it
+names were missing from the ledger and were added unverified (`last_verified`
+`2026-01-01`, per the sweep rule): Ragpickers Antifashion Emporium (90 Annabella St, 3rd
+floor), Clothing Bakery (70 Arthur St), Shop Take Care (109 Osborne St), the two MCC
+Thrift Shops (644 Burnell St and 445 Chalmers Ave) and Things (911 and 913 Corydon Ave).
+Old Gold Vintage Vinyl was already listed and gained this filename. The Royal Winnipeg
+Ballet, whose volunteer committee runs Things, is an institution and was not added. The
+ledger now holds 339 businesses.
+
+**Part 2, new post: `blog-pte-gaslight-winnipeg.html`,** "Gaslight Winnipeg 2027: Jan 19
+to 31 Tickets and Parking". First entry of the Events queue, taken as written. No rollover
+was due and the Refresh queue is empty, so the every-third-run refresh rule was skipped.
+
+Form is **question and answer**, chosen by the rotation rule: the last three posts were
+one-day plan (12-30), comparison (12-31) and explainer (01-01), leaving walk, question and
+answer, ranked short list and host's notes open. Question and answer was picked because the
+queue entry's own angle is an access problem rather than a route or a mechanism: a theatre
+on the third floor of a mall whose sidewalks, entrance and parkade ramp have all moved.
+Seven question headings, one `.info-box`, and the "Where to stay" section the event rules
+allow.
+
+Facts and their limits:
+
+- The theatre's own site, read today, gives January 19 to 31, 2027, a Tuesday January 19
+  preview and a Wednesday January 20 opening, 7:30 p.m. Tuesday to Saturday and 2 p.m.
+  Saturday and Sunday, with Monday January 25 the only dark day on its calendar.
+- **The single ticket prices are published only as an image**, so the grid was downloaded
+  and read: adult $63 to $40 across the five bands, Preview Tuesday $36 to $28, student and
+  arts worker $15 in the bottom three bands, 30 Below $18, Last Call $10 with fifteen seats
+  per show sold in person half an hour before curtain.
+- **No running time and no content advisory are published for this production**, so the
+  post states neither and points at the box office, which is what PTE itself asks for.
+- **Two PTE pages disagree about parking.** The parking page gives a $7 regular charge plus
+  an unstated event price; the 30 Below page quotes a coupon taking parking "from $15 to
+  $8". The post uses the parking page's figure and the theatre's own "event price" wording,
+  and quotes neither of the other two numbers.
+- Four dates in the run collide with Canada Life Centre, two blocks east: Jets home games on
+  January 19, 21 and 24 and Hilary Duff on January 30. All four are already confirmed
+  entries on our own calendar and are linked rather than re-described, as are Winterruption,
+  the WSO and Beetlejuice.
+- The venue geography, the Vaughan Street ramp and the third-floor elevators are linked to
+  `blog-munschbusters-prairie-theatre-exchange.html` rather than repeated; fares and the
+  D19's Kennedy Street terminal to `blog-transportation.html`.
+- Daylight: sunset 5:01 p.m. and civil twilight ending 5:37 on January 19, 5:21 and 5:55 on
+  January 31, with the day growing from 8 h 44 min to 9 h 18 min.
+- **No home-to-PTE drive or walk figure is stated**, because 393 Portage Avenue is not in
+  the verified distance table. Only Canada Life Centre's 3.9 km and about ten minutes, and
+  the table's ten-minute walk to the Corydon Avenue stop.
+
+Image: Unsplash `photo-1769117522976-d75e752ebcce` by Nastia Petruk, a fringed vintage table
+lamp lit in a dark room, centre-cropped to 1200x800 as
+`images/gaslight-pte-vintage-lamp.jpg`. New to the site, checked unused first, and chosen
+because the thing the play turns on is a lamp that dims, not a stage.
+
+Ledger: The Winehouse added (the wine expert's business behind PTE's Wine Wednesday);
+Portage Place and Canada Life Centre gained this filename.
+
+**Part 2b, events calendar.**
+
+- `update-events.py --check` reported no data problems. One entry added: **Gaslight at
+  Prairie Theatre Exchange, 2027-01-19 to 2027-01-31, confirmed**, pointing at the new post.
+  146 entries, 114 upcoming.
+- 32 stale entries. The oldest, "WSO: Handel's Messiah", ended 2026-12-03 and is exactly 30
+  days past, so nothing is removable yet; it becomes so on the next run. The rest are dated
+  concerts, games and holiday shows from December, and the Jets and Moose season posts carry
+  confirmed entries through April, so no game needed rolling forward.
+- Typical entries starting within 60 days, all three checked and all three left typical.
+  cornmaze.ca still says the snow maze "Opens: mid January 2027" with no firm date.
+  theforks.com publishes no opening date for the Nestaweya River Trail skating season, and
+  its trail conditions page shows no section as open and does not mention the 2027 Warming
+  Huts at all.
+- **No events added to the events queue this run.** canadalifecentre.ca and
+  burtoncummingstheatre.ca were both read for the two-to-eight-week window, January 16 to
+  February 28. Every event either venue lists in it already has a post and a calendar entry:
+  Simple Plan, the Ram Motorsports Spectacular, Guns N' Hoses, Phoebe Bridgers, Hilary Duff
+  and Air Supply at the arena, and Nurse John, Dexter and the Moonrocks, Dropkick Murphys,
+  WAR on the Catwalk and Gerry Dee at the Burt. The queue keeps its three remaining entries.
+- `events.html` regenerated and its sitemap `<lastmod>` moved to 2027-01-02.
+
+---
+
 ## 2027-01-01
 
 **Part 1, businesses verified (6, the stalest batch: the one `2026-11-23` entry and

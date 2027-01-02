@@ -12,7 +12,7 @@
         "blog-rainy-afternoon-on-corydon.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-25"
+      "last_verified": "2027-01-02"
     },
     {
       "name": "Forgotten Flavours",
@@ -35,7 +35,7 @@
         "blog-little-italy-half-day-walking-loop.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-25"
+      "last_verified": "2027-01-02"
     },
     {
       "name": "Bar Italia",
@@ -87,7 +87,7 @@
         "blog-winnipeg-pizza-guide.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-25"
+      "last_verified": "2027-01-02"
     },
     {
       "name": "Saperavi Georgian Cuisine",
@@ -100,7 +100,7 @@
         "blog-winnipeg-best-new-food-spots.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-25"
+      "last_verified": "2027-01-02"
     },
     {
       "name": "Starbucks",
@@ -126,7 +126,7 @@
         "blog-rainy-afternoon-on-corydon.html"
       ],
       "status": "open",
-      "last_verified": "2026-11-25"
+      "last_verified": "2027-01-02"
     },
     {
       "name": "Sunshine Chinese Restaurant",
@@ -762,7 +762,8 @@
       "name": "Old Gold Vintage Vinyl",
       "address": "187 Osborne St",
       "pages": [
-        "blog-winnipeg-osborne-village-guide.html"
+        "blog-winnipeg-osborne-village-guide.html",
+        "blog-winnipeg-thrift-vintage-shopping.html"
       ],
       "status": "open",
       "last_verified": "2026-12-23"
@@ -1509,7 +1510,7 @@
       "address": "653 Corydon Ave",
       "pages": [],
       "status": "open",
-      "last_verified": "2026-11-24"
+      "last_verified": "2027-01-02"
     },
     {
       "name": "Warehouse Artworks",
@@ -1961,7 +1962,8 @@
       "name": "Portage Place",
       "address": "393 Portage Ave",
       "pages": [
-        "blog-munschbusters-prairie-theatre-exchange.html"
+        "blog-munschbusters-prairie-theatre-exchange.html",
+        "blog-pte-gaslight-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-27"
@@ -3165,10 +3167,74 @@
       "address": "300 Portage Ave",
       "pages": [
         "blog-air-supply-winnipeg.html",
-        "blog-dropkick-murphys-winnipeg.html"
+        "blog-dropkick-murphys-winnipeg.html",
+        "blog-pte-gaslight-winnipeg.html"
       ],
       "status": "open",
       "last_verified": "2026-12-31"
+    },
+    {
+      "name": "Ragpickers Antifashion Emporium",
+      "address": "90 Annabella St, 3rd floor",
+      "pages": [
+        "blog-winnipeg-thrift-vintage-shopping.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Clothing Bakery",
+      "address": "70 Arthur St",
+      "pages": [
+        "blog-winnipeg-thrift-vintage-shopping.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Shop Take Care",
+      "address": "109 Osborne St",
+      "pages": [
+        "blog-winnipeg-thrift-vintage-shopping.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "MCC Thrift Shop (Burnell)",
+      "address": "644 Burnell St",
+      "pages": [
+        "blog-winnipeg-thrift-vintage-shopping.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "MCC Thrift Shop (Chalmers)",
+      "address": "445 Chalmers Ave",
+      "pages": [
+        "blog-winnipeg-thrift-vintage-shopping.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "Things",
+      "address": "911 and 913 Corydon Ave",
+      "pages": [
+        "blog-winnipeg-thrift-vintage-shopping.html"
+      ],
+      "status": "open",
+      "last_verified": "2026-01-01"
+    },
+    {
+      "name": "The Winehouse",
+      "address": "",
+      "pages": [
+        "blog-pte-gaslight-winnipeg.html"
+      ],
+      "status": "open",
+      "last_verified": "2027-01-02"
     }
   ]
 }
