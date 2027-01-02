@@ -122,6 +122,15 @@ Portage Place and Canada Life Centre gained this filename.
   WAR on the Catwalk and Gerry Dee at the Burt. The queue keeps its three remaining entries.
 - `events.html` regenerated and its sitemap `<lastmod>` moved to 2027-01-02.
 
+**Part 3, pa11y and deploy.** `pa11y --standard WCAG2AA` run on the four pages this run
+changed, first against a local server before the push and again against the live site
+after it: `blog-pte-gaslight-winnipeg.html`, `blog.html`, `events.html` and `index.html`.
+No issues found on any of them, 0 errors, 0 warnings, 0 notices. `check-blog-listing.py`
+prints OK for 233 posts and `apply-chrome.py --check` reports header and footer current on
+every page. Pushed to `main` as `0e44903`; the GitHub Pages `pages-build-deployment` run
+for that commit completed successfully, and the new post, its hero image, its card on
+`blog.html` and its entry on `events.html` were all confirmed live on staywinnipeg.ca.
+
 ---
 
 ## 2027-01-01
